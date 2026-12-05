@@ -1,0 +1,2656 @@
+{
+  "ok": true,
+  "plan": "Monticello, the principal floor",
+  "caption": "\"Monticello, the principal floor\" — a 20-room floor plan, 458.13 m² total: Entrance Hall (66.6 m²), Parlour (61.08 m²), North Octagon (22.67 m²), North Square (24.34 m²), Stair (11.57 m²), North Passage (13.51 m²), Closet (13.08 m²), Piazza (26.7 m²), and 12 more; 25 doors, 18 windows, entrances via front, to_garden, and 5 more.",
+  "accTitle": "Monticello's principal floor, after HABS VA-241 sheet 3",
+  "accDescr": "A villa about 110 feet across. A columned portico leads into the entrance hall on the axis, and the hall into the parlour, whose angled bay opens on a second portico. Each side holds two square-ish rooms at the front, a passage, and at the back the dining room and tea room to the north, the bedroom and study cabinet to the south, joined by an open alcove. A piazza and a conservatory close the two ends, with a small porch at each corner.",
+  "units": "mm",
+  "scale": "1:100",
+  "sheet": {
+    "paper": "A2",
+    "orientation": "portrait",
+    "scale_denominator": 100,
+    "scale_auto": false,
+    "fits": true
+  },
+  "bbox": {
+    "w": 32826.96,
+    "h": 25755.600000000002
+  },
+  "bbox_outer": {
+    "w": 33101.280000000006,
+    "h": 26541.984
+  },
+  "instances": [
+    {
+      "name": "north_front",
+      "component": "wing_front",
+      "at": {
+        "x": 16733.52,
+        "y": 0
+      },
+      "rotate": 0
+    },
+    {
+      "name": "south_front",
+      "component": "wing_front",
+      "at": {
+        "x": 16733.52,
+        "y": 0
+      },
+      "rotate": 0,
+      "mirror": "x"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "hall",
+      "label": "Entrance Hall",
+      "uses": [
+        "entry"
+      ],
+      "room_type": "Entrance",
+      "area_m2": 66.6,
+      "net_area_m2": 61.59,
+      "bbox": {
+        "x": 12999.720000000001,
+        "y": 1874.5200000000002,
+        "w": 7467.5999999999985,
+        "h": 8918.447999999999
+      },
+      "floor_polygon": [
+        {
+          "x": 12999.720000000001,
+          "y": 1874.5200000000002
+        },
+        {
+          "x": 20467.32,
+          "y": 1874.5200000000002
+        },
+        {
+          "x": 20467.32,
+          "y": 10792.967999999999
+        },
+        {
+          "x": 12999.720000000001,
+          "y": 10792.967999999999
+        }
+      ],
+      "adjacent": [
+        "parlour",
+        "n_square",
+        "n_stair",
+        "n_passage",
+        "n_closet",
+        "dining",
+        "s_square",
+        "s_stair",
+        "s_passage",
+        "s_closet",
+        "bedroom"
+      ]
+    },
+    {
+      "id": "parlour",
+      "label": "Parlour",
+      "uses": [
+        "living"
+      ],
+      "room_type": "LivingRoom",
+      "area_m2": 61.08,
+      "net_area_m2": 56.06,
+      "bbox": {
+        "x": 12999.720000000001,
+        "y": 10792.967999999999,
+        "w": 7467.5999999999985,
+        "h": 8714.232000000002
+      },
+      "floor_polygon": [
+        {
+          "x": 12999.720000000001,
+          "y": 10792.967999999999
+        },
+        {
+          "x": 20467.32,
+          "y": 10792.967999999999
+        },
+        {
+          "x": 20467.32,
+          "y": 17507.712
+        },
+        {
+          "x": 18467.832000000002,
+          "y": 19507.2
+        },
+        {
+          "x": 14999.208,
+          "y": 19507.2
+        },
+        {
+          "x": 12999.720000000001,
+          "y": 17507.712
+        }
+      ],
+      "adjacent": [
+        "hall"
+      ]
+    },
+    {
+      "id": "octagon",
+      "label": "North Octagon",
+      "uses": [
+        "living"
+      ],
+      "room_type": "LivingRoom",
+      "area_m2": 22.67,
+      "net_area_m2": 19.54,
+      "bbox": {
+        "x": 2816.3520000000008,
+        "y": 137.16,
+        "w": 5090.16,
+        "h": 4779.264
+      },
+      "floor_polygon": [
+        {
+          "x": 4236.719999999999,
+          "y": 137.16
+        },
+        {
+          "x": 7906.512000000001,
+          "y": 137.16
+        },
+        {
+          "x": 7906.512000000001,
+          "y": 4916.424
+        },
+        {
+          "x": 3953.2559999999994,
+          "y": 4916.424
+        },
+        {
+          "x": 2816.3520000000008,
+          "y": 3779.5200000000004
+        },
+        {
+          "x": 2816.3520000000008,
+          "y": 1554.48
+        }
+      ],
+      "adjacent": [
+        "n_square",
+        "n_stair",
+        "piazza"
+      ]
+    },
+    {
+      "id": "n_square",
+      "label": "North Square",
+      "uses": [
+        "bedroom"
+      ],
+      "room_type": "MasterRoom",
+      "area_m2": 24.34,
+      "net_area_m2": 21.09,
+      "bbox": {
+        "x": 7906.512000000001,
+        "y": 137.16,
+        "w": 5093.2080000000005,
+        "h": 4779.264
+      },
+      "floor_polygon": [
+        {
+          "x": 7906.512000000001,
+          "y": 137.16
+        },
+        {
+          "x": 12999.720000000001,
+          "y": 137.16
+        },
+        {
+          "x": 12999.720000000001,
+          "y": 4916.424
+        },
+        {
+          "x": 7906.512000000001,
+          "y": 4916.424
+        }
+      ],
+      "adjacent": [
+        "hall",
+        "octagon",
+        "n_stair"
+      ]
+    },
+    {
+      "id": "n_stair",
+      "label": "Stair",
+      "uses": [
+        "circulation"
+      ],
+      "room_type": "Entrance",
+      "area_m2": 11.57,
+      "net_area_m2": 9.12,
+      "bbox": {
+        "x": 4511.039999999999,
+        "y": 4916.424,
+        "w": 8488.680000000002,
+        "h": 1362.456000000001
+      },
+      "floor_polygon": [
+        {
+          "x": 4511.039999999999,
+          "y": 4916.424
+        },
+        {
+          "x": 12999.720000000001,
+          "y": 4916.424
+        },
+        {
+          "x": 12999.720000000001,
+          "y": 6278.880000000001
+        },
+        {
+          "x": 4511.039999999999,
+          "y": 6278.880000000001
+        }
+      ],
+      "adjacent": [
+        "hall",
+        "octagon",
+        "n_square",
+        "n_passage",
+        "piazza"
+      ]
+    },
+    {
+      "id": "n_passage",
+      "label": "North Passage",
+      "uses": [
+        "circulation"
+      ],
+      "room_type": "Entrance",
+      "area_m2": 13.51,
+      "net_area_m2": 11.12,
+      "bbox": {
+        "x": 4511.039999999999,
+        "y": 6278.880000000001,
+        "w": 8488.680000000002,
+        "h": 1591.0559999999996
+      },
+      "floor_polygon": [
+        {
+          "x": 4511.039999999999,
+          "y": 6278.880000000001
+        },
+        {
+          "x": 12999.720000000001,
+          "y": 6278.880000000001
+        },
+        {
+          "x": 12999.720000000001,
+          "y": 7869.936000000001
+        },
+        {
+          "x": 4511.039999999999,
+          "y": 7869.936000000001
+        }
+      ],
+      "adjacent": [
+        "hall",
+        "n_stair",
+        "n_closet",
+        "piazza"
+      ]
+    },
+    {
+      "id": "n_closet",
+      "label": "Closet",
+      "uses": [
+        "storage"
+      ],
+      "room_type": "Storage",
+      "area_m2": 13.08,
+      "net_area_m2": 10.46,
+      "bbox": {
+        "x": 4511.039999999999,
+        "y": 7869.936000000001,
+        "w": 8488.680000000002,
+        "h": 1883.6639999999998
+      },
+      "floor_polygon": [
+        {
+          "x": 4511.039999999999,
+          "y": 7869.936000000001
+        },
+        {
+          "x": 12999.720000000001,
+          "y": 7869.936000000001
+        },
+        {
+          "x": 12999.720000000001,
+          "y": 9296.4
+        },
+        {
+          "x": 6629.4,
+          "y": 9296.4
+        },
+        {
+          "x": 6629.4,
+          "y": 9753.6
+        },
+        {
+          "x": 4511.039999999999,
+          "y": 9753.6
+        }
+      ],
+      "adjacent": [
+        "hall",
+        "n_passage",
+        "piazza",
+        "tea",
+        "dining"
+      ]
+    },
+    {
+      "id": "piazza",
+      "label": "Piazza",
+      "uses": [
+        "circulation"
+      ],
+      "room_type": "Entrance",
+      "area_m2": 26.7,
+      "net_area_m2": 23.96,
+      "bbox": {
+        "x": 320.0400000000009,
+        "y": 3779.5200000000004,
+        "w": 4190.999999999998,
+        "h": 6955.536
+      },
+      "floor_polygon": [
+        {
+          "x": 320.0400000000009,
+          "y": 3779.5200000000004
+        },
+        {
+          "x": 2816.3520000000008,
+          "y": 3779.5200000000004
+        },
+        {
+          "x": 3953.2559999999994,
+          "y": 4916.424
+        },
+        {
+          "x": 4511.039999999999,
+          "y": 4916.424
+        },
+        {
+          "x": 4511.039999999999,
+          "y": 9753.6
+        },
+        {
+          "x": 3810,
+          "y": 9753.6
+        },
+        {
+          "x": 2828.544,
+          "y": 10735.056
+        },
+        {
+          "x": 320.0400000000009,
+          "y": 10735.056
+        }
+      ],
+      "adjacent": [
+        "octagon",
+        "n_stair",
+        "n_passage",
+        "n_closet",
+        "tea"
+      ]
+    },
+    {
+      "id": "tea",
+      "label": "Tea Room",
+      "uses": [
+        "living"
+      ],
+      "room_type": "LivingRoom",
+      "area_m2": 17.2,
+      "net_area_m2": 14.51,
+      "bbox": {
+        "x": 2828.544,
+        "y": 9753.6,
+        "w": 3800.8559999999998,
+        "h": 4861.560000000001
+      },
+      "floor_polygon": [
+        {
+          "x": 6629.4,
+          "y": 9753.6
+        },
+        {
+          "x": 3810,
+          "y": 9753.6
+        },
+        {
+          "x": 2828.544,
+          "y": 10735.056
+        },
+        {
+          "x": 2828.544,
+          "y": 13350.24
+        },
+        {
+          "x": 4093.464,
+          "y": 14615.160000000002
+        },
+        {
+          "x": 6629.4,
+          "y": 14615.160000000002
+        }
+      ],
+      "adjacent": [
+        "n_closet",
+        "piazza",
+        "dining"
+      ]
+    },
+    {
+      "id": "dining",
+      "label": "Dining Room",
+      "uses": [
+        "dining"
+      ],
+      "room_type": "DiningRoom",
+      "area_m2": 36.16,
+      "net_area_m2": 31.51,
+      "bbox": {
+        "x": 6629.4,
+        "y": 9296.4,
+        "w": 6370.3200000000015,
+        "h": 5897.880000000001
+      },
+      "floor_polygon": [
+        {
+          "x": 12999.720000000001,
+          "y": 9296.4
+        },
+        {
+          "x": 12999.720000000001,
+          "y": 10792.967999999999
+        },
+        {
+          "x": 12679.68,
+          "y": 10792.967999999999
+        },
+        {
+          "x": 12679.68,
+          "y": 15194.28
+        },
+        {
+          "x": 6629.4,
+          "y": 15194.28
+        },
+        {
+          "x": 6629.4,
+          "y": 9296.4
+        }
+      ],
+      "adjacent": [
+        "hall",
+        "n_closet",
+        "tea"
+      ]
+    },
+    {
+      "id": "library",
+      "label": "Library",
+      "uses": [
+        "office"
+      ],
+      "room_type": "StudyRoom",
+      "area_m2": 22.67,
+      "net_area_m2": 19.54,
+      "bbox": {
+        "x": 25560.528,
+        "y": 137.16,
+        "w": 5090.1600000000035,
+        "h": 4779.264
+      },
+      "floor_polygon": [
+        {
+          "x": 29230.32,
+          "y": 137.16
+        },
+        {
+          "x": 30650.688000000002,
+          "y": 1554.48
+        },
+        {
+          "x": 30650.688000000002,
+          "y": 3779.5200000000004
+        },
+        {
+          "x": 29513.784,
+          "y": 4916.424
+        },
+        {
+          "x": 25560.528,
+          "y": 4916.424
+        },
+        {
+          "x": 25560.528,
+          "y": 137.16
+        }
+      ],
+      "adjacent": [
+        "s_square",
+        "s_stair",
+        "annex",
+        "conservatory"
+      ]
+    },
+    {
+      "id": "s_square",
+      "label": "South Square",
+      "uses": [
+        "bedroom"
+      ],
+      "room_type": "MasterRoom",
+      "area_m2": 24.34,
+      "net_area_m2": 21.09,
+      "bbox": {
+        "x": 20467.32,
+        "y": 137.16,
+        "w": 5093.207999999999,
+        "h": 4779.264
+      },
+      "floor_polygon": [
+        {
+          "x": 20467.32,
+          "y": 137.16
+        },
+        {
+          "x": 25560.528,
+          "y": 137.16
+        },
+        {
+          "x": 25560.528,
+          "y": 4916.424
+        },
+        {
+          "x": 20467.32,
+          "y": 4916.424
+        }
+      ],
+      "adjacent": [
+        "hall",
+        "library",
+        "s_stair"
+      ]
+    },
+    {
+      "id": "s_stair",
+      "label": "Stair",
+      "uses": [
+        "circulation"
+      ],
+      "room_type": "Entrance",
+      "area_m2": 7.14,
+      "net_area_m2": 5.54,
+      "bbox": {
+        "x": 20467.32,
+        "y": 4916.424,
+        "w": 5239.512000000002,
+        "h": 1362.456000000001
+      },
+      "floor_polygon": [
+        {
+          "x": 20467.32,
+          "y": 4916.424
+        },
+        {
+          "x": 25706.832000000002,
+          "y": 4916.424
+        },
+        {
+          "x": 25706.832000000002,
+          "y": 6278.880000000001
+        },
+        {
+          "x": 20467.32,
+          "y": 6278.880000000001
+        }
+      ],
+      "adjacent": [
+        "hall",
+        "library",
+        "s_square",
+        "s_passage",
+        "annex"
+      ]
+    },
+    {
+      "id": "s_passage",
+      "label": "South Passage",
+      "uses": [
+        "circulation"
+      ],
+      "room_type": "Entrance",
+      "area_m2": 8.06,
+      "net_area_m2": 6.48,
+      "bbox": {
+        "x": 20467.32,
+        "y": 6278.880000000001,
+        "w": 5239.512000000002,
+        "h": 1539.2399999999989
+      },
+      "floor_polygon": [
+        {
+          "x": 20467.32,
+          "y": 6278.880000000001
+        },
+        {
+          "x": 25706.832000000002,
+          "y": 6278.880000000001
+        },
+        {
+          "x": 25706.832000000002,
+          "y": 7818.12
+        },
+        {
+          "x": 20467.32,
+          "y": 7818.12
+        }
+      ],
+      "adjacent": [
+        "hall",
+        "s_stair",
+        "s_closet",
+        "annex"
+      ]
+    },
+    {
+      "id": "s_closet",
+      "label": "Closet",
+      "uses": [
+        "storage"
+      ],
+      "room_type": "Storage",
+      "area_m2": 7.75,
+      "net_area_m2": 6.13,
+      "bbox": {
+        "x": 20467.32,
+        "y": 7818.12,
+        "w": 5239.512000000002,
+        "h": 1478.2799999999997
+      },
+      "floor_polygon": [
+        {
+          "x": 20467.32,
+          "y": 7818.12
+        },
+        {
+          "x": 25706.832000000002,
+          "y": 7818.12
+        },
+        {
+          "x": 25706.832000000002,
+          "y": 9296.4
+        },
+        {
+          "x": 20467.32,
+          "y": 9296.4
+        }
+      ],
+      "adjacent": [
+        "hall",
+        "s_passage",
+        "annex",
+        "privy",
+        "bedroom",
+        "study"
+      ]
+    },
+    {
+      "id": "annex",
+      "label": "Library Annex",
+      "uses": [
+        "office"
+      ],
+      "room_type": "StudyRoom",
+      "area_m2": 11.76,
+      "net_area_m2": 10.14,
+      "bbox": {
+        "x": 25706.832000000002,
+        "y": 4916.424,
+        "w": 3316.2239999999983,
+        "h": 3544.8240000000014
+      },
+      "floor_polygon": [
+        {
+          "x": 25706.832000000002,
+          "y": 4916.424
+        },
+        {
+          "x": 29023.056,
+          "y": 4916.424
+        },
+        {
+          "x": 29023.056,
+          "y": 8461.248000000001
+        },
+        {
+          "x": 25706.832000000002,
+          "y": 8461.248000000001
+        }
+      ],
+      "adjacent": [
+        "library",
+        "s_stair",
+        "s_passage",
+        "s_closet",
+        "privy",
+        "conservatory"
+      ]
+    },
+    {
+      "id": "privy",
+      "label": "Privy",
+      "uses": [
+        "utility"
+      ],
+      "room_type": "Storage",
+      "area_m2": 2.77,
+      "net_area_m2": 1.82,
+      "bbox": {
+        "x": 25706.832000000002,
+        "y": 8461.248000000001,
+        "w": 3316.2239999999983,
+        "h": 835.1519999999982
+      },
+      "floor_polygon": [
+        {
+          "x": 25706.832000000002,
+          "y": 8461.248000000001
+        },
+        {
+          "x": 29023.056,
+          "y": 8461.248000000001
+        },
+        {
+          "x": 29023.056,
+          "y": 9296.4
+        },
+        {
+          "x": 25706.832000000002,
+          "y": 9296.4
+        }
+      ],
+      "adjacent": [
+        "s_closet",
+        "annex",
+        "conservatory",
+        "study"
+      ]
+    },
+    {
+      "id": "conservatory",
+      "label": "Conservatory",
+      "uses": [
+        "circulation"
+      ],
+      "room_type": "Entrance",
+      "area_m2": 26.38,
+      "net_area_m2": 23.65,
+      "bbox": {
+        "x": 29023.056,
+        "y": 3779.5200000000004,
+        "w": 4123.9439999999995,
+        "h": 6955.536
+      },
+      "floor_polygon": [
+        {
+          "x": 29023.056,
+          "y": 4916.424
+        },
+        {
+          "x": 29513.784,
+          "y": 4916.424
+        },
+        {
+          "x": 30650.688000000002,
+          "y": 3779.5200000000004
+        },
+        {
+          "x": 33147,
+          "y": 3779.5200000000004
+        },
+        {
+          "x": 33147,
+          "y": 10735.056
+        },
+        {
+          "x": 30638.496,
+          "y": 10735.056
+        },
+        {
+          "x": 29657.04,
+          "y": 9753.6
+        },
+        {
+          "x": 29023.056,
+          "y": 9753.6
+        }
+      ],
+      "adjacent": [
+        "library",
+        "annex",
+        "privy",
+        "study"
+      ]
+    },
+    {
+      "id": "bedroom",
+      "label": "Bedroom",
+      "uses": [
+        "bedroom"
+      ],
+      "room_type": "MasterRoom",
+      "area_m2": 27.8,
+      "net_area_m2": 23.61,
+      "bbox": {
+        "x": 20467.32,
+        "y": 9296.4,
+        "w": 4953,
+        "h": 5897.880000000001
+      },
+      "floor_polygon": [
+        {
+          "x": 20467.32,
+          "y": 9296.4
+        },
+        {
+          "x": 25420.32,
+          "y": 9296.4
+        },
+        {
+          "x": 25420.32,
+          "y": 15194.28
+        },
+        {
+          "x": 20787.36,
+          "y": 15194.28
+        },
+        {
+          "x": 20787.36,
+          "y": 10792.967999999999
+        },
+        {
+          "x": 20467.32,
+          "y": 10792.967999999999
+        }
+      ],
+      "adjacent": [
+        "hall",
+        "s_closet",
+        "study"
+      ]
+    },
+    {
+      "id": "study",
+      "label": "Study Cabinet",
+      "uses": [
+        "office"
+      ],
+      "room_type": "StudyRoom",
+      "area_m2": 26.55,
+      "net_area_m2": 23.24,
+      "bbox": {
+        "x": 25420.32,
+        "y": 9296.4,
+        "w": 5218.1759999999995,
+        "h": 5897.880000000001
+      },
+      "floor_polygon": [
+        {
+          "x": 25420.32,
+          "y": 9296.4
+        },
+        {
+          "x": 29023.056,
+          "y": 9296.4
+        },
+        {
+          "x": 29023.056,
+          "y": 9753.6
+        },
+        {
+          "x": 29657.04,
+          "y": 9753.6
+        },
+        {
+          "x": 30638.496,
+          "y": 10735.056
+        },
+        {
+          "x": 30638.496,
+          "y": 13350.24
+        },
+        {
+          "x": 29373.576,
+          "y": 14615.160000000002
+        },
+        {
+          "x": 26837.64,
+          "y": 14615.160000000002
+        },
+        {
+          "x": 26837.64,
+          "y": 15194.28
+        },
+        {
+          "x": 25420.32,
+          "y": 15194.28
+        }
+      ],
+      "adjacent": [
+        "s_closet",
+        "privy",
+        "conservatory",
+        "bedroom"
+      ]
+    }
+  ],
+  "doors": [
+    {
+      "id": "front",
+      "between": [
+        "exterior",
+        "hall"
+      ],
+      "width": 1428.75,
+      "kind": "double"
+    },
+    {
+      "id": "to_parlour",
+      "between": [
+        "hall",
+        "parlour"
+      ],
+      "width": 1524,
+      "kind": "double"
+    },
+    {
+      "id": "to_garden",
+      "between": [
+        "exterior",
+        "parlour"
+      ],
+      "width": 1533.4488,
+      "kind": "double"
+    },
+    {
+      "id": "door_4",
+      "between": [
+        "hall",
+        "n_passage"
+      ],
+      "width": 914.4000000000001
+    },
+    {
+      "id": "door_5",
+      "between": [
+        "hall",
+        "n_square"
+      ],
+      "width": 1066.8
+    },
+    {
+      "id": "door_6",
+      "between": [
+        "hall",
+        "dining"
+      ],
+      "width": 838.2
+    },
+    {
+      "id": "door_7",
+      "between": [
+        "n_passage",
+        "piazza"
+      ],
+      "width": 914.4000000000001
+    },
+    {
+      "id": "door_8",
+      "between": [
+        "n_stair",
+        "n_passage"
+      ],
+      "width": 914.4000000000001
+    },
+    {
+      "id": "door_9",
+      "between": [
+        "n_passage",
+        "n_closet"
+      ],
+      "width": 914.4000000000001
+    },
+    {
+      "id": "door_10",
+      "between": [
+        "octagon",
+        "n_stair"
+      ],
+      "width": 914.4000000000001
+    },
+    {
+      "id": "door_11",
+      "between": [
+        "tea",
+        "dining"
+      ],
+      "width": 1066.8
+    },
+    {
+      "id": "door_12",
+      "between": [
+        "exterior",
+        "octagon"
+      ],
+      "width": 914.4000000000001
+    },
+    {
+      "id": "door_13",
+      "between": [
+        "exterior",
+        "piazza"
+      ],
+      "width": 914.4000000000001
+    },
+    {
+      "id": "door_14",
+      "between": [
+        "hall",
+        "s_passage"
+      ],
+      "width": 914.4000000000001
+    },
+    {
+      "id": "door_15",
+      "between": [
+        "hall",
+        "s_square"
+      ],
+      "width": 1066.8
+    },
+    {
+      "id": "door_16",
+      "between": [
+        "hall",
+        "bedroom"
+      ],
+      "width": 838.2
+    },
+    {
+      "id": "door_17",
+      "between": [
+        "s_stair",
+        "s_passage"
+      ],
+      "width": 914.4000000000001
+    },
+    {
+      "id": "door_18",
+      "between": [
+        "s_passage",
+        "s_closet"
+      ],
+      "width": 914.4000000000001
+    },
+    {
+      "id": "door_19",
+      "between": [
+        "s_passage",
+        "annex"
+      ],
+      "width": 914.4000000000001
+    },
+    {
+      "id": "door_20",
+      "between": [
+        "library",
+        "annex"
+      ],
+      "width": 914.4000000000001
+    },
+    {
+      "id": "door_21",
+      "between": [
+        "annex",
+        "privy"
+      ],
+      "width": 914.4000000000001
+    },
+    {
+      "id": "door_22",
+      "between": [
+        "annex",
+        "conservatory"
+      ],
+      "width": 1066.8
+    },
+    {
+      "id": "door_23",
+      "between": [
+        "exterior",
+        "library"
+      ],
+      "width": 914.4000000000001
+    },
+    {
+      "id": "door_24",
+      "between": [
+        "exterior",
+        "study"
+      ],
+      "width": 914.4000000000001
+    },
+    {
+      "id": "door_25",
+      "between": [
+        "exterior",
+        "conservatory"
+      ],
+      "width": 914.4000000000001
+    }
+  ],
+  "windows": [
+    {
+      "id": "window_1",
+      "room": "octagon",
+      "width": 965.3016,
+      "facing": "E",
+      "facingPage": "N"
+    },
+    {
+      "id": "window_2",
+      "room": "n_square",
+      "width": 968.3496,
+      "facing": "E",
+      "facingPage": "N"
+    },
+    {
+      "id": "window_3",
+      "room": "s_square",
+      "width": 968.3496,
+      "facing": "E",
+      "facingPage": "N"
+    },
+    {
+      "id": "window_4",
+      "room": "library",
+      "width": 971.5500000000001,
+      "facing": "E",
+      "facingPage": "N"
+    },
+    {
+      "id": "window_5",
+      "room": "hall",
+      "width": 1317.6504000000002,
+      "facing": "E",
+      "facingPage": "N"
+    },
+    {
+      "id": "window_6",
+      "room": "hall",
+      "width": 1314.45,
+      "facing": "E",
+      "facingPage": "N"
+    },
+    {
+      "id": "window_7",
+      "room": "tea",
+      "width": 965.3016,
+      "facing": "W",
+      "facingPage": "S"
+    },
+    {
+      "id": "window_8",
+      "room": "dining",
+      "width": 968.3496,
+      "facing": "W",
+      "facingPage": "S"
+    },
+    {
+      "id": "window_9",
+      "room": "bedroom",
+      "width": 977.7984000000001,
+      "facing": "W",
+      "facingPage": "S"
+    },
+    {
+      "id": "window_10",
+      "room": "study",
+      "width": 997.0008,
+      "facing": "W",
+      "facingPage": "S"
+    },
+    {
+      "id": "window_11",
+      "room": "parlour",
+      "width": 965.3016,
+      "facing": "N",
+      "facingPage": "W"
+    },
+    {
+      "id": "window_12",
+      "room": "parlour",
+      "width": 965.3016,
+      "facing": "S",
+      "facingPage": "E"
+    },
+    {
+      "id": "window_13",
+      "room": "piazza",
+      "width": 965.3016,
+      "facing": "N",
+      "facingPage": "W"
+    },
+    {
+      "id": "window_14",
+      "room": "conservatory",
+      "width": 965.3016,
+      "facing": "S",
+      "facingPage": "E"
+    },
+    {
+      "id": "window_15",
+      "room": "piazza",
+      "width": 965.3016,
+      "facing": "N",
+      "facingPage": "W"
+    },
+    {
+      "id": "window_16",
+      "room": "conservatory",
+      "width": 965.3016,
+      "facing": "S",
+      "facingPage": "E"
+    },
+    {
+      "id": "window_17",
+      "room": "piazza",
+      "width": 965.3016,
+      "facing": "N",
+      "facingPage": "W"
+    },
+    {
+      "id": "window_18",
+      "room": "conservatory",
+      "width": 965.3016,
+      "facing": "S",
+      "facingPage": "E"
+    }
+  ],
+  "openings": [
+    {
+      "id": "alcove",
+      "between": [
+        "bedroom",
+        "study"
+      ],
+      "width": 1981.2
+    }
+  ],
+  "furniture": [],
+  "outdoor": [
+    {
+      "id": "entrance_portico",
+      "kind": "patio",
+      "label": "Entrance Portico",
+      "area_m2": 47.65,
+      "bbox": {
+        "x": 12199.619999999999,
+        "y": -3877.0560000000005,
+        "w": 9067.800000000003,
+        "h": 5614.416000000001
+      }
+    },
+    {
+      "id": "garden_portico",
+      "kind": "patio",
+      "label": "Garden Portico",
+      "area_m2": 39.6,
+      "bbox": {
+        "x": 12225.528,
+        "y": 17983.2,
+        "w": 9015.984000000002,
+        "h": 5358.383999999998
+      }
+    },
+    {
+      "id": "entrance_steps",
+      "kind": "paving",
+      "area_m2": 13.21,
+      "bbox": {
+        "x": 12199.619999999999,
+        "y": -5334,
+        "w": 9067.800000000001,
+        "h": 1456.9440000000002
+      }
+    },
+    {
+      "id": "garden_steps",
+      "kind": "paving",
+      "area_m2": 24.73,
+      "bbox": {
+        "x": 12225.528,
+        "y": 23341.584,
+        "w": 9015.984,
+        "h": 2743.2000000000003
+      }
+    },
+    {
+      "id": "porch_ne",
+      "kind": "paving",
+      "label": "Porch",
+      "area_m2": 5.95,
+      "bbox": {
+        "x": -12.191999999999098,
+        "y": 1432.5600000000004,
+        "w": 2691.384,
+        "h": 2209.8
+      }
+    },
+    {
+      "id": "porch_nw",
+      "kind": "paving",
+      "label": "Porch",
+      "area_m2": 6.01,
+      "bbox": {
+        "x": 0,
+        "y": 10872.216,
+        "w": 2691.384,
+        "h": 2234.184
+      }
+    },
+    {
+      "id": "porch_se",
+      "kind": "paving",
+      "label": "Porch",
+      "area_m2": 5.91,
+      "bbox": {
+        "x": 30787.847999999998,
+        "y": 1380.7440000000004,
+        "w": 2615.184,
+        "h": 2261.616
+      }
+    },
+    {
+      "id": "porch_sw",
+      "kind": "paving",
+      "label": "Porch",
+      "area_m2": 5.98,
+      "bbox": {
+        "x": 30775.656000000003,
+        "y": 10872.216,
+        "w": 2615.184,
+        "h": 2286
+      }
+    }
+  ],
+  "access": {
+    "entrances": [
+      "front",
+      "to_garden",
+      "door_12",
+      "door_13",
+      "door_23",
+      "door_24",
+      "door_25"
+    ],
+    "hasEntrance": true,
+    "edges": [
+      {
+        "doorId": "front",
+        "kind": "door",
+        "between": [
+          "exterior",
+          "hall"
+        ],
+        "nominalWidth": 1428.75,
+        "estimatedClearWidth": 654.375,
+        "hostCategory": "exterior",
+        "hostWallId": "shell",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "to_parlour",
+        "kind": "door",
+        "between": [
+          "hall",
+          "parlour"
+        ],
+        "nominalWidth": 1524,
+        "estimatedClearWidth": 702,
+        "hostCategory": "partition",
+        "hostWallId": "hall_parlour",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "to_garden",
+        "kind": "door",
+        "between": [
+          "exterior",
+          "parlour"
+        ],
+        "nominalWidth": 1533.4488,
+        "estimatedClearWidth": 706.7244,
+        "hostCategory": "exterior",
+        "hostWallId": "shell",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "door_4",
+        "kind": "door",
+        "between": [
+          "hall",
+          "n_passage"
+        ],
+        "nominalWidth": 914.4000000000001,
+        "estimatedClearWidth": 854.4000000000001,
+        "hostCategory": "partition",
+        "hostWallId": "hall_n",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "door_5",
+        "kind": "door",
+        "between": [
+          "hall",
+          "n_square"
+        ],
+        "nominalWidth": 1066.8,
+        "estimatedClearWidth": 1006.8,
+        "hostCategory": "partition",
+        "hostWallId": "hall_n",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "door_6",
+        "kind": "door",
+        "between": [
+          "hall",
+          "dining"
+        ],
+        "nominalWidth": 838.2,
+        "estimatedClearWidth": 778.2,
+        "hostCategory": "partition",
+        "hostWallId": "hall_n",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "door_7",
+        "kind": "door",
+        "between": [
+          "n_passage",
+          "piazza"
+        ],
+        "nominalWidth": 914.4000000000001,
+        "estimatedClearWidth": 854.4000000000001,
+        "hostCategory": "partition",
+        "hostWallId": "n_piazza",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "door_8",
+        "kind": "door",
+        "between": [
+          "n_stair",
+          "n_passage"
+        ],
+        "nominalWidth": 914.4000000000001,
+        "estimatedClearWidth": 854.4000000000001,
+        "hostCategory": "partition",
+        "hostWallId": "n_pass_top",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "door_9",
+        "kind": "door",
+        "between": [
+          "n_passage",
+          "n_closet"
+        ],
+        "nominalWidth": 914.4000000000001,
+        "estimatedClearWidth": 854.4000000000001,
+        "hostCategory": "partition",
+        "hostWallId": "n_pass_bot",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "door_10",
+        "kind": "door",
+        "between": [
+          "octagon",
+          "n_stair"
+        ],
+        "nominalWidth": 914.4000000000001,
+        "estimatedClearWidth": 854.4000000000001,
+        "hostCategory": "partition",
+        "hostWallId": "north_front.partition_2",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "door_11",
+        "kind": "door",
+        "between": [
+          "tea",
+          "dining"
+        ],
+        "nominalWidth": 1066.8,
+        "estimatedClearWidth": 1006.8,
+        "hostCategory": "partition",
+        "hostWallId": "n_tea_dining",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "door_12",
+        "kind": "door",
+        "between": [
+          "exterior",
+          "octagon"
+        ],
+        "nominalWidth": 914.4000000000001,
+        "estimatedClearWidth": 854.4000000000001,
+        "hostCategory": "exterior",
+        "hostWallId": "shell",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "door_13",
+        "kind": "door",
+        "between": [
+          "exterior",
+          "piazza"
+        ],
+        "nominalWidth": 914.4000000000001,
+        "estimatedClearWidth": 854.4000000000001,
+        "hostCategory": "exterior",
+        "hostWallId": "shell",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "door_14",
+        "kind": "door",
+        "between": [
+          "hall",
+          "s_passage"
+        ],
+        "nominalWidth": 914.4000000000001,
+        "estimatedClearWidth": 854.4000000000001,
+        "hostCategory": "partition",
+        "hostWallId": "hall_s",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "door_15",
+        "kind": "door",
+        "between": [
+          "hall",
+          "s_square"
+        ],
+        "nominalWidth": 1066.8,
+        "estimatedClearWidth": 1006.8,
+        "hostCategory": "partition",
+        "hostWallId": "hall_s",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "door_16",
+        "kind": "door",
+        "between": [
+          "hall",
+          "bedroom"
+        ],
+        "nominalWidth": 838.2,
+        "estimatedClearWidth": 778.2,
+        "hostCategory": "partition",
+        "hostWallId": "hall_s",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "door_17",
+        "kind": "door",
+        "between": [
+          "s_stair",
+          "s_passage"
+        ],
+        "nominalWidth": 914.4000000000001,
+        "estimatedClearWidth": 854.4000000000001,
+        "hostCategory": "partition",
+        "hostWallId": "s_pass_top",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "door_18",
+        "kind": "door",
+        "between": [
+          "s_passage",
+          "s_closet"
+        ],
+        "nominalWidth": 914.4000000000001,
+        "estimatedClearWidth": 854.4000000000001,
+        "hostCategory": "partition",
+        "hostWallId": "s_pass_bot",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "door_19",
+        "kind": "door",
+        "between": [
+          "s_passage",
+          "annex"
+        ],
+        "nominalWidth": 914.4000000000001,
+        "estimatedClearWidth": 854.4000000000001,
+        "hostCategory": "partition",
+        "hostWallId": "s_annex_w",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "door_20",
+        "kind": "door",
+        "between": [
+          "library",
+          "annex"
+        ],
+        "nominalWidth": 914.4000000000001,
+        "estimatedClearWidth": 854.4000000000001,
+        "hostCategory": "partition",
+        "hostWallId": "south_front.partition_2",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "door_21",
+        "kind": "door",
+        "between": [
+          "annex",
+          "privy"
+        ],
+        "nominalWidth": 914.4000000000001,
+        "estimatedClearWidth": 854.4000000000001,
+        "hostCategory": "partition",
+        "hostWallId": "s_annex_back",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "door_22",
+        "kind": "door",
+        "between": [
+          "annex",
+          "conservatory"
+        ],
+        "nominalWidth": 1066.8,
+        "estimatedClearWidth": 1006.8,
+        "hostCategory": "partition",
+        "hostWallId": "s_conserv",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "door_23",
+        "kind": "door",
+        "between": [
+          "exterior",
+          "library"
+        ],
+        "nominalWidth": 914.4000000000001,
+        "estimatedClearWidth": 854.4000000000001,
+        "hostCategory": "exterior",
+        "hostWallId": "shell",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "door_24",
+        "kind": "door",
+        "between": [
+          "exterior",
+          "study"
+        ],
+        "nominalWidth": 914.4000000000001,
+        "estimatedClearWidth": 854.4000000000001,
+        "hostCategory": "exterior",
+        "hostWallId": "shell",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "door_25",
+        "kind": "door",
+        "between": [
+          "exterior",
+          "conservatory"
+        ],
+        "nominalWidth": 914.4000000000001,
+        "estimatedClearWidth": 854.4000000000001,
+        "hostCategory": "exterior",
+        "hostWallId": "shell",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "alcove",
+        "kind": "opening",
+        "between": [
+          "bedroom",
+          "study"
+        ],
+        "nominalWidth": 1981.2,
+        "estimatedClearWidth": 1981.2,
+        "hostCategory": "partition",
+        "hostWallId": "s_alcove",
+        "exterior": false,
+        "ambiguous": false
+      }
+    ],
+    "rooms": [
+      {
+        "id": "hall",
+        "depthFromEntrance": 1,
+        "reachable": true,
+        "bottleneckClearWidth": 854.4000000000001
+      },
+      {
+        "id": "parlour",
+        "depthFromEntrance": 1,
+        "reachable": true,
+        "bottleneckClearWidth": 706.7244
+      },
+      {
+        "id": "octagon",
+        "depthFromEntrance": 1,
+        "reachable": true,
+        "bottleneckClearWidth": 854.4000000000001
+      },
+      {
+        "id": "n_square",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 854.4000000000001
+      },
+      {
+        "id": "n_stair",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 854.4000000000001
+      },
+      {
+        "id": "n_passage",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 854.4000000000001
+      },
+      {
+        "id": "n_closet",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 854.4000000000001
+      },
+      {
+        "id": "piazza",
+        "depthFromEntrance": 1,
+        "reachable": true,
+        "bottleneckClearWidth": 854.4000000000001
+      },
+      {
+        "id": "tea",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 778.2
+      },
+      {
+        "id": "dining",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 778.2
+      },
+      {
+        "id": "library",
+        "depthFromEntrance": 1,
+        "reachable": true,
+        "bottleneckClearWidth": 854.4000000000001
+      },
+      {
+        "id": "s_square",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 854.4000000000001
+      },
+      {
+        "id": "s_stair",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 854.4000000000001
+      },
+      {
+        "id": "s_passage",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 854.4000000000001
+      },
+      {
+        "id": "s_closet",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 854.4000000000001
+      },
+      {
+        "id": "annex",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 854.4000000000001
+      },
+      {
+        "id": "privy",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 854.4000000000001
+      },
+      {
+        "id": "conservatory",
+        "depthFromEntrance": 1,
+        "reachable": true,
+        "bottleneckClearWidth": 854.4000000000001
+      },
+      {
+        "id": "bedroom",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 854.4000000000001
+      },
+      {
+        "id": "study",
+        "depthFromEntrance": 1,
+        "reachable": true,
+        "bottleneckClearWidth": 854.4000000000001
+      }
+    ],
+    "mainEntrance": {
+      "door": null,
+      "basis": "tie",
+      "candidates": [
+        "front",
+        "to_garden",
+        "door_12",
+        "door_13",
+        "door_23",
+        "door_24",
+        "door_25"
+      ]
+    }
+  },
+  "circulation": {
+    "entranceId": "front",
+    "cellSizeMm": 100,
+    "bodyRadiusMm": 300,
+    "rooms": [
+      {
+        "roomId": "hall",
+        "walkDistanceMm": 4200,
+        "bottleneckClearWidthMm": 854,
+        "detourRatio": 1,
+        "entranceId": "front"
+      },
+      {
+        "roomId": "parlour",
+        "walkDistanceMm": 4400,
+        "bottleneckClearWidthMm": 707,
+        "detourRatio": 1,
+        "entranceId": "to_garden"
+      },
+      {
+        "roomId": "octagon",
+        "walkDistanceMm": 2500,
+        "bottleneckClearWidthMm": 854,
+        "detourRatio": 1,
+        "entranceId": "door_12"
+      },
+      {
+        "roomId": "n_square",
+        "walkDistanceMm": 7300,
+        "bottleneckClearWidthMm": 854,
+        "detourRatio": 1.16,
+        "entranceId": "front"
+      },
+      {
+        "roomId": "n_stair",
+        "walkDistanceMm": 8800,
+        "bottleneckClearWidthMm": 854,
+        "detourRatio": 1.35,
+        "entranceId": "door_12"
+      },
+      {
+        "roomId": "n_passage",
+        "walkDistanceMm": 10800,
+        "bottleneckClearWidthMm": 854,
+        "detourRatio": 1.33,
+        "entranceId": "door_13"
+      },
+      {
+        "roomId": "n_closet",
+        "walkDistanceMm": 14900,
+        "bottleneckClearWidthMm": 854,
+        "detourRatio": 1.41,
+        "entranceId": "front"
+      },
+      {
+        "roomId": "piazza",
+        "walkDistanceMm": 4100,
+        "bottleneckClearWidthMm": 854,
+        "detourRatio": 1.21,
+        "entranceId": "door_13"
+      },
+      {
+        "roomId": "tea",
+        "walkDistanceMm": 22000,
+        "bottleneckClearWidthMm": 778,
+        "detourRatio": 1.41,
+        "entranceId": "front"
+      },
+      {
+        "roomId": "dining",
+        "walkDistanceMm": 17200,
+        "bottleneckClearWidthMm": 778,
+        "detourRatio": 1.39,
+        "entranceId": "front"
+      },
+      {
+        "roomId": "library",
+        "walkDistanceMm": 2500,
+        "bottleneckClearWidthMm": 854,
+        "detourRatio": 1,
+        "entranceId": "door_23"
+      },
+      {
+        "roomId": "s_square",
+        "walkDistanceMm": 7200,
+        "bottleneckClearWidthMm": 854,
+        "detourRatio": 1.16,
+        "entranceId": "front"
+      },
+      {
+        "roomId": "s_stair",
+        "walkDistanceMm": 12200,
+        "bottleneckClearWidthMm": 854,
+        "detourRatio": 1.69,
+        "entranceId": "front"
+      },
+      {
+        "roomId": "s_passage",
+        "walkDistanceMm": 11300,
+        "bottleneckClearWidthMm": 854,
+        "detourRatio": 1.4,
+        "entranceId": "front"
+      },
+      {
+        "roomId": "s_closet",
+        "walkDistanceMm": 12800,
+        "bottleneckClearWidthMm": 854,
+        "detourRatio": 1.41,
+        "entranceId": "front"
+      },
+      {
+        "roomId": "annex",
+        "walkDistanceMm": 7200,
+        "bottleneckClearWidthMm": 854,
+        "detourRatio": 1.4,
+        "entranceId": "door_23"
+      },
+      {
+        "roomId": "privy",
+        "walkDistanceMm": 9400,
+        "bottleneckClearWidthMm": 854,
+        "detourRatio": 1.34,
+        "entranceId": "door_23"
+      },
+      {
+        "roomId": "conservatory",
+        "walkDistanceMm": 4100,
+        "bottleneckClearWidthMm": 854,
+        "detourRatio": 1.21,
+        "entranceId": "door_25"
+      },
+      {
+        "roomId": "bedroom",
+        "walkDistanceMm": 7500,
+        "bottleneckClearWidthMm": 854,
+        "detourRatio": 1.01,
+        "entranceId": "door_24"
+      },
+      {
+        "roomId": "study",
+        "walkDistanceMm": 2700,
+        "bottleneckClearWidthMm": 854,
+        "detourRatio": 1,
+        "entranceId": "door_24"
+      }
+    ],
+    "routes": []
+  },
+  "totals": {
+    "rooms": 20,
+    "doors": 25,
+    "windows": 18,
+    "floor_area_m2": 458.13,
+    "gross_internal_area_m2": 446.96,
+    "gross_internal_area_all_levels_m2": 446.96,
+    "net_floor_area_m2": 400.2,
+    "outdoor_area_m2": 149.04
+  },
+  "input_graph": {
+    "hall": [
+      "parlour",
+      "n_square",
+      "n_passage",
+      "dining",
+      "s_square",
+      "s_passage",
+      "bedroom"
+    ],
+    "parlour": [
+      "hall"
+    ],
+    "octagon": [
+      "n_stair"
+    ],
+    "n_square": [
+      "hall"
+    ],
+    "n_stair": [
+      "octagon",
+      "n_passage"
+    ],
+    "n_passage": [
+      "hall",
+      "n_stair",
+      "n_closet",
+      "piazza"
+    ],
+    "n_closet": [
+      "n_passage"
+    ],
+    "piazza": [
+      "n_passage"
+    ],
+    "tea": [
+      "dining"
+    ],
+    "dining": [
+      "hall",
+      "tea"
+    ],
+    "library": [
+      "annex"
+    ],
+    "s_square": [
+      "hall"
+    ],
+    "s_stair": [
+      "s_passage"
+    ],
+    "s_passage": [
+      "hall",
+      "s_stair",
+      "s_closet",
+      "annex"
+    ],
+    "s_closet": [
+      "s_passage"
+    ],
+    "annex": [
+      "library",
+      "s_passage",
+      "privy",
+      "conservatory"
+    ],
+    "privy": [
+      "annex"
+    ],
+    "conservatory": [
+      "annex"
+    ],
+    "bedroom": [
+      "hall",
+      "study"
+    ],
+    "study": [
+      "bedroom"
+    ]
+  },
+  "freedom": {
+    "rooms": {
+      "total": 20,
+      "absolute": 20,
+      "relational": 0,
+      "strip": 0
+    },
+    "openings": {
+      "total": 44,
+      "attached": 0,
+      "absolute": 44
+    },
+    "furniture": {
+      "total": 0,
+      "anchored": 0,
+      "againstWall": 0,
+      "absolute": 0
+    },
+    "elements": [
+      {
+        "id": "hall",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "parlour",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "octagon",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "n_square",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "n_stair",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "n_passage",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "n_closet",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "piazza",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "tea",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "dining",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "library",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "s_square",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "s_stair",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "s_passage",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "s_closet",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "annex",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "privy",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "conservatory",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "bedroom",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "study",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "front",
+        "kind": "door",
+        "placement": "absolute"
+      },
+      {
+        "id": "to_parlour",
+        "kind": "door",
+        "placement": "absolute"
+      },
+      {
+        "id": "to_garden",
+        "kind": "door",
+        "placement": "absolute"
+      },
+      {
+        "id": "door_4",
+        "kind": "door",
+        "placement": "absolute"
+      },
+      {
+        "id": "door_5",
+        "kind": "door",
+        "placement": "absolute"
+      },
+      {
+        "id": "door_6",
+        "kind": "door",
+        "placement": "absolute"
+      },
+      {
+        "id": "door_7",
+        "kind": "door",
+        "placement": "absolute"
+      },
+      {
+        "id": "door_8",
+        "kind": "door",
+        "placement": "absolute"
+      },
+      {
+        "id": "door_9",
+        "kind": "door",
+        "placement": "absolute"
+      },
+      {
+        "id": "door_10",
+        "kind": "door",
+        "placement": "absolute"
+      },
+      {
+        "id": "door_11",
+        "kind": "door",
+        "placement": "absolute"
+      },
+      {
+        "id": "door_12",
+        "kind": "door",
+        "placement": "absolute"
+      },
+      {
+        "id": "door_13",
+        "kind": "door",
+        "placement": "absolute"
+      },
+      {
+        "id": "door_14",
+        "kind": "door",
+        "placement": "absolute"
+      },
+      {
+        "id": "door_15",
+        "kind": "door",
+        "placement": "absolute"
+      },
+      {
+        "id": "door_16",
+        "kind": "door",
+        "placement": "absolute"
+      },
+      {
+        "id": "door_17",
+        "kind": "door",
+        "placement": "absolute"
+      },
+      {
+        "id": "door_18",
+        "kind": "door",
+        "placement": "absolute"
+      },
+      {
+        "id": "door_19",
+        "kind": "door",
+        "placement": "absolute"
+      },
+      {
+        "id": "door_20",
+        "kind": "door",
+        "placement": "absolute"
+      },
+      {
+        "id": "door_21",
+        "kind": "door",
+        "placement": "absolute"
+      },
+      {
+        "id": "door_22",
+        "kind": "door",
+        "placement": "absolute"
+      },
+      {
+        "id": "door_23",
+        "kind": "door",
+        "placement": "absolute"
+      },
+      {
+        "id": "door_24",
+        "kind": "door",
+        "placement": "absolute"
+      },
+      {
+        "id": "door_25",
+        "kind": "door",
+        "placement": "absolute"
+      },
+      {
+        "id": "window_1",
+        "kind": "window",
+        "placement": "absolute"
+      },
+      {
+        "id": "window_2",
+        "kind": "window",
+        "placement": "absolute"
+      },
+      {
+        "id": "window_3",
+        "kind": "window",
+        "placement": "absolute"
+      },
+      {
+        "id": "window_4",
+        "kind": "window",
+        "placement": "absolute"
+      },
+      {
+        "id": "window_5",
+        "kind": "window",
+        "placement": "absolute"
+      },
+      {
+        "id": "window_6",
+        "kind": "window",
+        "placement": "absolute"
+      },
+      {
+        "id": "window_7",
+        "kind": "window",
+        "placement": "absolute"
+      },
+      {
+        "id": "window_8",
+        "kind": "window",
+        "placement": "absolute"
+      },
+      {
+        "id": "window_9",
+        "kind": "window",
+        "placement": "absolute"
+      },
+      {
+        "id": "window_10",
+        "kind": "window",
+        "placement": "absolute"
+      },
+      {
+        "id": "window_11",
+        "kind": "window",
+        "placement": "absolute"
+      },
+      {
+        "id": "window_12",
+        "kind": "window",
+        "placement": "absolute"
+      },
+      {
+        "id": "window_13",
+        "kind": "window",
+        "placement": "absolute"
+      },
+      {
+        "id": "window_14",
+        "kind": "window",
+        "placement": "absolute"
+      },
+      {
+        "id": "window_15",
+        "kind": "window",
+        "placement": "absolute"
+      },
+      {
+        "id": "window_16",
+        "kind": "window",
+        "placement": "absolute"
+      },
+      {
+        "id": "window_17",
+        "kind": "window",
+        "placement": "absolute"
+      },
+      {
+        "id": "window_18",
+        "kind": "window",
+        "placement": "absolute"
+      },
+      {
+        "id": "alcove",
+        "kind": "opening",
+        "placement": "absolute"
+      }
+    ]
+  },
+  "schedule": [
+    {
+      "no": "01",
+      "id": "hall",
+      "name": "Entrance Hall",
+      "area_m2": 66.6,
+      "net_area_m2": 61.59
+    },
+    {
+      "no": "02",
+      "id": "parlour",
+      "name": "Parlour",
+      "area_m2": 61.08,
+      "net_area_m2": 56.06
+    },
+    {
+      "no": "03",
+      "id": "octagon",
+      "name": "North Octagon",
+      "area_m2": 22.67,
+      "net_area_m2": 19.54
+    },
+    {
+      "no": "04",
+      "id": "n_square",
+      "name": "North Square",
+      "area_m2": 24.34,
+      "net_area_m2": 21.09
+    },
+    {
+      "no": "05",
+      "id": "n_stair",
+      "name": "Stair",
+      "area_m2": 11.57,
+      "net_area_m2": 9.12
+    },
+    {
+      "no": "06",
+      "id": "n_passage",
+      "name": "North Passage",
+      "area_m2": 13.51,
+      "net_area_m2": 11.12
+    },
+    {
+      "no": "07",
+      "id": "n_closet",
+      "name": "Closet",
+      "area_m2": 13.08,
+      "net_area_m2": 10.46
+    },
+    {
+      "no": "08",
+      "id": "piazza",
+      "name": "Piazza",
+      "area_m2": 26.7,
+      "net_area_m2": 23.96
+    },
+    {
+      "no": "09",
+      "id": "tea",
+      "name": "Tea Room",
+      "area_m2": 17.2,
+      "net_area_m2": 14.51
+    },
+    {
+      "no": "10",
+      "id": "dining",
+      "name": "Dining Room",
+      "area_m2": 36.16,
+      "net_area_m2": 31.51
+    },
+    {
+      "no": "11",
+      "id": "library",
+      "name": "Library",
+      "area_m2": 22.67,
+      "net_area_m2": 19.54
+    },
+    {
+      "no": "12",
+      "id": "s_square",
+      "name": "South Square",
+      "area_m2": 24.34,
+      "net_area_m2": 21.09
+    },
+    {
+      "no": "13",
+      "id": "s_stair",
+      "name": "Stair",
+      "area_m2": 7.14,
+      "net_area_m2": 5.54
+    },
+    {
+      "no": "14",
+      "id": "s_passage",
+      "name": "South Passage",
+      "area_m2": 8.06,
+      "net_area_m2": 6.48
+    },
+    {
+      "no": "15",
+      "id": "s_closet",
+      "name": "Closet",
+      "area_m2": 7.75,
+      "net_area_m2": 6.13
+    },
+    {
+      "no": "16",
+      "id": "annex",
+      "name": "Library Annex",
+      "area_m2": 11.76,
+      "net_area_m2": 10.14
+    },
+    {
+      "no": "17",
+      "id": "privy",
+      "name": "Privy",
+      "area_m2": 2.77,
+      "net_area_m2": 1.82
+    },
+    {
+      "no": "18",
+      "id": "conservatory",
+      "name": "Conservatory",
+      "area_m2": 26.38,
+      "net_area_m2": 23.65
+    },
+    {
+      "no": "19",
+      "id": "bedroom",
+      "name": "Bedroom",
+      "area_m2": 27.8,
+      "net_area_m2": 23.61
+    },
+    {
+      "no": "20",
+      "id": "study",
+      "name": "Study Cabinet",
+      "area_m2": 26.55,
+      "net_area_m2": 23.24
+    }
+  ],
+  "zones": [
+    {
+      "id": "north_front",
+      "path": "north_front",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "south_front",
+      "path": "south_front",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    }
+  ],
+  "diagnostics": []
+}

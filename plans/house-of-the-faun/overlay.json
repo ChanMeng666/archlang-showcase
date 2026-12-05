@@ -1,0 +1,111 @@
+{
+  "highlights": [
+    {
+      "rect": [
+        9600,
+        6400,
+        14800,
+        9000
+      ],
+      "color": "#8052ff"
+    },
+    {
+      "rect": [
+        13300,
+        20000,
+        11100,
+        10400
+      ],
+      "color": "#8052ff"
+    },
+    {
+      "rect": [
+        30000,
+        1900,
+        19600,
+        23400
+      ],
+      "color": "#8052ff"
+    },
+    {
+      "rect": [
+        55300,
+        1900,
+        34600,
+        32700
+      ],
+      "color": "#8052ff"
+    }
+  ],
+  "markers": [
+    {
+      "at": [
+        21800,
+        13300
+      ],
+      "n": 1,
+      "color": "#8052ff"
+    },
+    {
+      "at": [
+        22700,
+        29000
+      ],
+      "n": 2,
+      "color": "#8052ff"
+    },
+    {
+      "at": [
+        32200,
+        23500
+      ],
+      "n": 3,
+      "color": "#8052ff"
+    },
+    {
+      "at": [
+        57700,
+        31800
+      ],
+      "n": 4,
+      "color": "#8052ff"
+    },
+    {
+      "at": [
+        3000,
+        39500
+      ],
+      "n": 1,
+      "text": "Tuscan atrium",
+      "color": "#8052ff"
+    },
+    {
+      "at": [
+        21500,
+        39500
+      ],
+      "n": 2,
+      "text": "tetrastyle atrium",
+      "color": "#8052ff"
+    },
+    {
+      "at": [
+        44000,
+        39500
+      ],
+      "n": 3,
+      "text": "peristyle G, 28 columns",
+      "color": "#8052ff"
+    },
+    {
+      "at": [
+        72000,
+        39500
+      ],
+      "n": 4,
+      "text": "peristyle K",
+      "color": "#8052ff"
+    }
+  ],
+  "note": "Drawn after Fig. 137 in August Mau, Pompeii: Its Life and Art, tr. F. W. Kelsey, revised edition (1902). Every size is scaled off the figure by its printed scale of metres. 1: Mau gives the Tuscan atrium as about 53 by 33 ft; the figure gives 14.8 by 9.0 m. 2: the small atrium's four columns are one component placed by a for loop. 3: peristyle G, seven columns across each end and nine down each side, as the figure draws them. 4: peristyle K, which Mau says occupies more than a third of the block. The rooms tile the block, and one walls-from-rooms statement walls all fifty. North is to the right."
+}

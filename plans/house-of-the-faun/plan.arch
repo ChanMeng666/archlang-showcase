@@ -1,0 +1,212 @@
+# The House of the Faun, Pompeii (VI.xii). Drawn after August Mau, Pompeii: Its Life and Art,
+# translated by Francis W. Kelsey, revised edition (1902), chapter XXXVI, Fig. 137, "Plan of the house of the
+# Faun", and after Mau's text on the house:
+#
+#   the block (VI.xii)        "approximately 315 by 115 feet"
+#   the Tuscan atrium, B      "approximately 53 feet" long, "the breadth 33"
+#   the peristyle G           its depth "equals the width of the large and half that of the
+#                             small atrium"
+#   the peristyle K           "occupying more than a third of the block"
+#
+# Fig. 137 prints a scale of metres, 0 to 20, and every size below is scaled off the figure
+# by that bar: this drawing's reading. Scaled so, the block comes out about 92 by 33 m, a
+# little under Mau's 315 by 115 feet (96 by 35 m), and the atrium, wall to wall, about 14.8
+# by 9.0 m against his 53 by 33 feet; both of his figures are "approximately". The rooms
+# carry the names of Mau's legend; a room his legend leaves unnamed, or too small for its
+# name (the broad niche v), carries its letter, and the two peristyles are called by theirs.
+# The figure prints no north point. Mau's text puts "the street at the north end of the
+# insula" at the rear of the second peristyle, so north is to the right, as the sheet shows.
+#
+# THE METHOD. The rooms tile the block, each drawn to its walls' centrelines, and one
+# `walls from rooms` statement walls them: 600 mm outside, 450 mm between rooms. A Roman
+# house opens room to room through doorways and wide openings, so every connection is an
+# `open`, a gap with no leaf. The columns of the two peristyles and of the small atrium are
+# one component placed by `for` loops.
+#
+# LIBERTIES. The street fronts run at a slant on the figure; here each room's front is
+# square to the block, so the fronts step. Walls are drawn at two even thicknesses. Not
+# drawn: the impluvia, the peristyles' gardens and gutters, the stairs, the bath's fittings
+# and the kitchen's hearth. ArchLang's checks for daylight and fittings are written for a
+# modern house, so the bedroom N and the dining room I, lit through their doorways from the
+# peristyle, are classed as halls, and the bath and kitchen as utility rooms.
+plan "The House of the Faun, Pompeii" {
+  units mm
+  paper A2 landscape
+  scale 1:200
+  north right
+  schedule rooms
+  legend
+  notes "Drawn after August Mau, Pompeii: Its Life and Art, tr. F. W. Kelsey, revised edition (1902), ch. XXXVI, Fig. 137." "Every size is scaled off Fig. 137 by its printed scale of metres: this drawing's reading. Mau's text gives the block as about 315 by 115 ft and the Tuscan atrium as about 53 by 33 ft." "Room names follow Mau's legend; a room it leaves unnamed, or too small for its name, carries its letter, and the two peristyles are called G and K." "The street fronts are drawn stepped, square to the block. Not drawn: impluvia, gardens, stairs, fittings."
+  accTitle "The House of the Faun, after Mau's plan"
+  accDescr "A house filling a whole Pompeian block, about 92 by 33 metres. From the street on the left, between four shops, the fauces lead into the large Tuscan atrium and a vestibule into the small tetrastyle atrium beside it. Behind the atria the tablinum opens on a peristyle; beyond it the exedra opens on a larger peristyle, a colonnaded garden filling the rear of the block, with a row of small rooms along its far wall."
+
+  theme from "#5b4636"
+
+  let M = 1000   # one metre, in mm
+
+  # ---- the rooms, street (left) to rear (right) ----------------------------------------------
+  room id=shop1 at (2.4 * M, 1.9 * M) size (7.2 * M)x(7.1 * M) label "Shop 1"
+  room id=fauces at (3.05 * M, 9 * M) size (6.55 * M)x(3.3 * M) label "Fauces"
+  room id=shop2 at (3.6 * M, 12.3 * M) size (6 * M)x(5.3 * M) label "Shop 2"
+  room id=shop3 at (4.3 * M, 17.6 * M) size (5.3 * M)x(6.4 * M) label "Shop 3"
+  room id=vestibule at (4.8 * M, 24 * M) size (8.5 * M)x(2.4 * M) label "Vestibule" uses entry
+  room id=shop4 at (5.45 * M, 26.4 * M) size (4.15 * M)x(8.2 * M) label "Shop 4"
+  room id=f1 at (9.6 * M, 1.9 * M) size (3.5 * M)x(4.5 * M) label "Sleeping room"
+  room id=f2 at (13.1 * M, 1.9 * M) size (3.8 * M)x(4.5 * M) label "Sleeping room"
+  room id=f3 at (16.9 * M, 1.9 * M) size (3.7 * M)x(4.5 * M) label "Sleeping room"
+  room id=ala_w at (20.6 * M, 1.9 * M) size (3.8 * M)x(4.5 * M) label "Ala"
+  room id=atrium at (9.6 * M, 6.4 * M) size (14.8 * M)x(9 * M) label "Tuscan atrium"
+  room id=f4 at (9.6 * M, 15.4 * M) size (3.7 * M)x(4.6 * M) label "Sleeping room"
+  room id=f5 at (13.3 * M, 15.4 * M) size (4.1 * M)x(4.6 * M) label "Sleeping room"
+  room id=ala_c at (17.4 * M, 15.4 * M) size (4.1 * M)x(4.6 * M) label "Ala"
+  room id=ala_e at (21.5 * M, 15.4 * M) size (2.9 * M)x(4.6 * M) label "Ala"
+  room id=store at (9.6 * M, 20 * M) size (3.7 * M)x(4 * M) label "Storeroom"
+  room id=tetra at (13.3 * M, 20 * M) size (11.1 * M)x(10.4 * M) label "Tetrastyle atrium"
+  room id=g at (9.6 * M, 26.4 * M) size (3.7 * M)x(4 * M) label "Room g"
+  room id=h at (9.6 * M, 30.4 * M) size (3.7 * M)x(4.2 * M) label "Room h"
+  room id=h2 at (13.3 * M, 30.4 * M) size (4.1 * M)x(4.2 * M) label "Room h'"
+  room id=ala_c2 at (17.4 * M, 30.4 * M) size (2.9 * M)x(4.2 * M) label "Ala"
+  room id=i at (20.3 * M, 30.4 * M) size (5.7 * M)x(4.2 * M) label "Room i"
+  room id=dining_e at (24.4 * M, 1.9 * M) size (5.6 * M)x(5.7 * M) label "Dining room"
+  room id=tablinum at (24.4 * M, 7.6 * M) size (5.6 * M)x(5.7 * M) label "Tablinum"
+  room id=dining_f at (24.4 * M, 13.3 * M) size (5.6 * M)x(6.7 * M) label "Dining room"
+  room id=k at (24.4 * M, 20 * M) size (5.6 * M)x(2.5 * M) label "Room k"
+  room id=l at (24.4 * M, 22.5 * M) size (5.6 * M)x(2.8 * M) label "Room l"
+  room id=d at (24.4 * M, 25.3 * M) size (5.6 * M)x(5.1 * M) label "Room d"
+  room id=d2 at (26 * M, 30.4 * M) size (4 * M)x(4.2 * M) label "Room d'"
+  room id=peristyle1 at (30 * M, 1.9 * M) size (19.6 * M)x(23.4 * M) label "Peristyle G"
+  room id=m at (30 * M, 25.3 * M) size (19.6 * M)x(2 * M) label "Room m"
+  room id=n2 at (30 * M, 27.3 * M) size (3.4 * M)x(7.3 * M) label "n'"
+  room id=n at (33.4 * M, 27.3 * M) size (2.2 * M)x(7.3 * M) label "n"
+  room id=bath at (35.6 * M, 27.3 * M) size (3 * M)x(3.7 * M) label "Bath" uses utility
+  room id=bath2 at (35.6 * M, 31 * M) size (3 * M)x(3.6 * M) label "Bath" uses utility
+  room id=kitchen at (38.6 * M, 27.3 * M) size (9 * M)x(7.3 * M) label "Kitchen" uses utility
+  room id=cellar at (47.6 * M, 27.3 * M) size (7.7 * M)x(7.3 * M) label "Wine cellar" uses storage
+  room id=dining_j at (49.6 * M, 1.9 * M) size (5.7 * M)x(5.2 * M) label "Dining room"
+  room id=exedra at (49.6 * M, 7.1 * M) size (5.7 * M)x(7.8 * M) label "Exedra"
+  room id=dining_i at (49.6 * M, 14.9 * M) size (5.7 * M)x(6.1 * M) label "Dining room" uses hall
+  room id=p at (49.6 * M, 21 * M) size (5.7 * M)x(2.3 * M) label "Room p"
+  room id=bedroom at (49.6 * M, 23.3 * M) size (5.7 * M)x(4 * M) label "Bedroom" uses hall
+  room id=w at (89.9 * M, 10.2 * M) size (1.8 * M)x(3.4 * M) label "w"
+  room id=niche at (89.9 * M, 13.6 * M) size (2.3 * M)x(5 * M) label "v"
+  room id=u at (89.9 * M, 18.6 * M) size (2.7 * M)x(2.9 * M) label "u"
+  room id=t at (89.9 * M, 21.5 * M) size (3 * M)x(3.5 * M) label "t"
+  room id=s at (89.9 * M, 25 * M) size (3.3 * M)x(2.6 * M) label "s"
+  room id=doorkeeper at (89.9 * M, 27.6 * M) size (3.6 * M)x(3 * M) label "Doorkeeper"
+  room id=gardener at (89.9 * M, 30.6 * M) size (3.9 * M)x(4 * M) label "Gardener"
+  room id=peristyle2 polygon (55.3 * M, 1.9 * M) (90.9 * M, 1.9 * M) (90.9 * M, 10.2 * M) (89.9 * M, 10.2 * M) (89.9 * M, 34.6 * M) (55.3 * M, 34.6 * M) label "Peristyle K"
+
+  walls from rooms exterior 600 partition 450 {
+    open between fauces and atrium width 2.2 * M
+    open between f1 and atrium width 1.2 * M
+    open between f2 and atrium width 1.2 * M
+    open between f3 and atrium width 1.2 * M
+    open between ala_w and atrium width 2.8 * M
+    open between f4 and atrium width 1.2 * M
+    open between f5 and atrium width 1.2 * M
+    open between ala_e and atrium width 2.0 * M
+    open between tablinum and atrium width 4.0 * M
+    open between dining_e and peristyle1 width 1.0 * M
+    open between dining_e and ala_w width 1.0 * M
+    open between dining_f and ala_e width 1.0 * M
+    open between ala_c and tetra width 3.0 * M
+    open between store and tetra width 1.0 * M
+    open between vestibule and tetra width 1.4 * M
+    open between g and tetra width 1.0 * M
+    open between h and g width 1.0 * M
+    open between h2 and tetra width 1.0 * M
+    open between ala_c2 and tetra width 2.0 * M
+    open between i and tetra width 1.2 * M
+    open between k and tetra width 1.0 * M
+    open between l and tetra width 1.0 * M
+    open between d and tetra width 1.5 * M
+    open between d2 and d width 1.0 * M
+    open between d and m width 1.0 * M
+    open between peristyle1 and m width 4.0 * M
+    open between n2 and m width 1.0 * M
+    open between n and m width 0.9 * M
+    open between bath and m width 0.9 * M
+    open between bath2 and bath width 0.9 * M
+    open between kitchen and m width 1.2 * M
+    open between cellar and m width 1.0 * M
+    open between cellar and peristyle2 width 1.5 * M
+    open between bedroom and peristyle2 width 1.0 * M
+    open between dining_j and peristyle2 width 1.0 * M
+    open between exedra and peristyle1 width 4.0 * M
+    open between dining_i and peristyle2 width 5.0 * M
+    open between p and peristyle1 width 1.0 * M
+    open between w and niche width 0.8 * M
+    open between niche and peristyle2 width 3.5 * M
+    open between u and peristyle2 width 1.0 * M
+    open between t and peristyle2 width 1.0 * M
+    open between s and peristyle2 width 1.2 * M
+    open between doorkeeper and peristyle2 width 1.0 * M
+    open between gardener and peristyle2 width 1.0 * M
+  }
+
+  # ---- the windows Mau's text describes ----------------------------------------------------
+  # The tablinum's "broad window" on the peristyle G; the "large windows" of the dining
+  # rooms E and F on it; the "large window in the rear wall" of the ala C', into the small
+  # atrium; the exedra's window "extending almost from side to side" on the peristyle K;
+  # and the two windows beside the narrow door of the dining room J. Their widths are this
+  # drawing's reading of the figure.
+  window at (30 * M, 10.45 * M) width 4 * M wall partition
+  window at (30 * M, 6.4 * M) width 1.2 * M wall partition
+  window at (30 * M, 16.65 * M) width 3 * M wall partition
+  window at (22.95 * M, 20 * M) width 1.8 * M wall partition
+  window at (55.3 * M, 11 * M) width 6.8 * M wall partition
+  window at (55.3 * M, 2.95 * M) width 1 * M wall partition
+  window at (55.3 * M, 6.05 * M) width 1 * M wall partition
+
+  # ---- the street doors --------------------------------------------------------------------
+  opening id=main_door on fauces.left at center width 2 * M
+  opening id=side_door on vestibule.left at center width 1.2 * M
+  opening id=rear_door on s.right at center width 1.4 * M
+  opening on shop1.left at center width 3.6 * M
+  opening on shop2.left at center width 3.2 * M
+  opening on shop3.left at center width 3.2 * M
+  opening on shop4.left at center width 3.2 * M
+
+  # ---- the columns -------------------------------------------------------------------------
+  component pillar(cx, cy, d) {
+    wall partition thickness d / 2 material poche {
+      (cx + d / 4, cy) arc (cx - d / 4, cy) radius d / 4 arc (cx + d / 4, cy) radius d / 4
+    }
+  }
+  # The small atrium's four.
+  for i in 0..2 {
+    for j in 0..2 {
+      pillar((16.4 + 4.8 * i) * M, (23.8 + 3.3 * j) * M, 0.6 * M)
+    }
+  }
+  # The peristyle G, as Fig. 137 draws it: seven across each end, nine down each long side,
+  # corners shared.
+  for i in 0..7 {
+    pillar((34.4 + 12.2 * i / 6) * M, 5.8 * M, 0.45 * M)
+    pillar((34.4 + 12.2 * i / 6) * M, 21.7 * M, 0.45 * M)
+  }
+  for j in 1..8 {
+    pillar(34.4 * M, (5.8 + 15.9 * j / 8) * M, 0.45 * M)
+    pillar(46.6 * M, (5.8 + 15.9 * j / 8) * M, 0.45 * M)
+  }
+  # The peristyle K: thirteen across each end, eleven down each long side.
+  for i in 0..13 {
+    pillar((60.0 + 27.1 * i / 12) * M, 6.2 * M, 0.5 * M)
+    pillar((60.0 + 27.1 * i / 12) * M, 29.0 * M, 0.5 * M)
+  }
+  for j in 1..10 {
+    pillar(60.0 * M, (6.2 + 22.8 * j / 10) * M, 0.5 * M)
+    pillar(87.1 * M, (6.2 + 22.8 * j / 10) * M, 0.5 * M)
+  }
+
+  # ---- dimensions --------------------------------------------------------------------------
+  # Along the whole block, from the front of shop 1 to the back of the rear rooms, and across
+  # it at the rear: this drawing's readings, printed to the nearest tenth of a metre.
+  dim (2.1 * M, -1.2 * M)->(94.1 * M, -1.2 * M) offset 0 text "92.0 m"
+  dim (96 * M, 1.6 * M)->(96 * M, 34.9 * M) offset 0 text "33.3 m"
+
+  title {
+    project "The House of the Faun"
+    drawn_by "ArchLang"
+  }
+}

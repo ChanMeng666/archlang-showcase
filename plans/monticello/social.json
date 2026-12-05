@@ -1,0 +1,14 @@
+{
+  "title": "Monticello",
+  "hook": "Every wall of Jefferson's house is written in feet from one axis: xn(u) on the north side, xs(u) on the south.",
+  "headline": ["Every wall in feet,", "from one axis."],
+  "features": "{rooms} · {area} · after HABS VA-241 · {lint}",
+  "url": "archlang.uk/showcase",
+  "codeLines": [53, 55],
+  "planCrop": {
+    "x": 0.1084,
+    "y": 0.15923,
+    "w": 0.81429,
+    "h": 0.54377
+  }
+}

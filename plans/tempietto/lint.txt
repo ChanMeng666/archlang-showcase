@@ -1,0 +1,2 @@
+  lint coverage: skipped enclosure checks (too many point tests to measure).
+✓ ok

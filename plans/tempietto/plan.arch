@@ -1,0 +1,222 @@
+# The Tempietto of San Pietro in Montorio, Rome: Donato Bramante, begun about 1502. The plan,
+# drawn after the woodcut Andrea Palladio published in I quattro libri dell'architettura (1570),
+# Book IV, chapter XVII, page 65. Palladio set it among the ancient temples, for Bramante had
+# brought good architecture back to light.
+#
+# Book IV gives every temple in Vicentine feet of twelve inches (once), each inch of four
+# minutes. The plate prints, in those feet:
+#
+#   the cella, across inside   12 1/2
+#   the niche on its axis       4 feet 1 inch wide
+#
+# Beside the wall and the columns it prints a few smaller figures without marking what each
+# one spans: 1 foot 10 inches inside each of the two shallow niches in the wall's outer face,
+# 8 1/2 inches three times, 20 1/2 inches by the niche on the right, and "2 m 3 1/2" by two columns.
+# This drawing does not use them.
+#
+# Everything else is this drawing's reading, scaled off the plate against those 12 1/2 feet:
+# the wall (1 1/2 feet), the four smaller niches (2 1/2 feet wide), the ring of sixteen columns
+# (on a circle 22 1/2 feet across, each column 1 1/4 feet) and the three circles of the steps
+# (24, 26 and 28 feet across). The door is drawn 2 1/2 feet wide; the plate draws it nearer 2,
+# narrower than the 700 mm clear way `lint` asks of a way in. One Vicentine foot is drawn as
+# 357 mm, as in the villa-rotonda plan in this repository.
+#
+# THE SYMMETRY. The temple is round, so the source writes one piece of each kind and turns it.
+# A component is placed at quarter turns, so the eight pieces of wall between the
+# niches are one piece placed six times by rotation and reflection, plus the arc over the door.
+# The columns and the steps are found from one table of sines.
+#
+# LIBERTIES. The plate draws pilasters on the outer face of the wall and two shallow niches in
+# it; neither is drawn. The niches are drawn as semicircles; their backs run out past the outer
+# face of the wall, where the plate puts the pilasters. The plate prints no north point, so
+# this sheet draws none (`north up hidden`); it keeps the plate's orientation, door at the
+# bottom.
+plan "The Tempietto, San Pietro in Montorio" {
+  units mm
+  paper A3 portrait
+  scale 1:50
+  north up hidden
+  schedule rooms
+  legend
+  notes "Drawn after Andrea Palladio, I quattro libri dell'architettura (1570), Book IV, ch. XVII, p. 65." "Printed on the plate, in Vicentine feet: the cella 12 1/2 feet across inside, the niche on its axis 4 feet 1 inch wide. One foot is drawn as 357 mm." "Read off the plate by this drawing: the wall (1 1/2 ft), the smaller niches (2 1/2 ft), the column ring (22 1/2 ft across), the columns (1 1/4 ft) and the steps (24, 26 and 28 ft across). The plate's smaller figures, which do not mark what they span, are not used." "The door is drawn 2 1/2 ft wide, wider than the plate's, so that it passes a 700 mm clear way. The pilasters and the two shallow niches on the outer face of the wall are not drawn."
+  accTitle "The Tempietto, after Palladio's plate"
+  accDescr "A round cella 12 1/2 Vicentine feet (4.5 m) across inside, its wall hollowed by three large niches on the axes and four smaller ones on the diagonals, with the door on the fourth axis. Sixteen columns stand in a ring round it, and three circles of steps surround the whole, 28 feet (10 m) across."
+
+  # Sepia ink, as on the villa: one hex value becomes the whole palette.
+  theme from "#5b4636"
+
+  # ---- the foot, and the cella -----------------------------------------------------------
+  # The plan is centred on (0, 0). North is -y.
+  let F    = 357              # one Vicentine foot, in mm
+  let RI   = 12.5 * F / 2     # the cella's inner face: 12 1/2 feet across (printed)
+  let RO   = RI + 1.5 * F     # its outer face: a wall 1 1/2 feet thick (reading)
+  let RC   = (RI + RO) / 2    # the wall's centreline
+  let T    = RO - RI
+  let SKIN = 0.35 * F         # the back of a niche
+  let A    = 49 * F / 24      # half the axial niche: 4 feet 1 inch wide (printed)
+  let B    = 1.25 * F         # half a diagonal niche: 2 1/2 feet wide (reading)
+  let RA   = A + SKIN / 2     # a niche's back, on its centreline
+  let RB   = B + SKIN / 2
+  let s    = sqrt(2) / 2      # sine and cosine of 45 degrees
+  # Where the wall's centreline meets the edge of each niche, counted from the niche's axis.
+  let HA   = sqrt(RC * RC - A * A)
+  let HB   = sqrt(RC * RC - B * B)
+  # A wall's free end is drawn squared off, half its thickness on along the arc's tangent, so
+  # a piece of the ring stops short: (WA, HA2) and (WB, HB2) are where it must end for its
+  # squared end to fall A or B from the niche's axis.
+  let G2   = RC * RC + T * T / 4
+  let WA   = RC * (A * RC + sqrt(G2 - A * A) * T / 2) / G2
+  let HA2  = RC * (sqrt(G2 - A * A) * RC - A * T / 2) / G2
+  let WB   = RC * (B * RC + sqrt(G2 - B * B) * T / 2) / G2
+  let HB2  = RC * (sqrt(G2 - B * B) * RC - B * T / 2) / G2
+  # The same for a niche's back: its ends stop SKIN / 2 short of the inner face.
+  let EA   = sqrt(RA * RA - SKIN * SKIN / 4)
+  let EB   = sqrt(RB * RB - SKIN * SKIN / 4)
+  let RE   = RI + SKIN / 2
+
+  # Sines of every 5 5/8 degrees from 0 to 90: the columns stand on every fourth, from 11 1/4.
+  let Q = [0, 0.098017, 0.195090, 0.290285, 0.382683, 0.471397, 0.555570, 0.634393, 0.707107, 0.773010, 0.831470, 0.881921, 0.923880, 0.956940, 0.980785, 0.995185, 1]
+
+  # ---- one piece of the wall, from the niche at the top to the one at the upper right -----------------
+  # Drawn clockwise round the centre, so each arc is `cw`.
+  component ring_piece() {
+    wall exterior thickness T material brick {
+      (WA, 0 - HA2) arc (s * (HB2 - WB), 0 - s * (WB + HB2)) radius RC cw
+    }
+  }
+  # A niche is a semicircle on the inner face, its back a thin arc of wall.
+  component axial_niche() {
+    wall exterior thickness SKIN material brick {
+      (0 - EA, 0 - RE) arc (EA, 0 - RE) radius RA cw
+    }
+  }
+  component diagonal_niche() {
+    wall exterior thickness SKIN material brick {
+      (s * (RE - EB), 0 - s * (RE + EB)) arc (s * (RE + EB), s * (EB - RE)) radius RB cw
+    }
+  }
+
+  place ring_piece() as top_r at (0, 0)
+  place ring_piece() as top_l at (0, 0) mirror x
+  place ring_piece() as right_t at (0, 0) rotate 90 mirror x
+  place ring_piece() as right_b at (0, 0) rotate 90
+  place ring_piece() as left_t at (0, 0) rotate 270
+  place ring_piece() as left_b at (0, 0) rotate 270 mirror x
+
+  place axial_niche() as niche_top at (0, 0)
+  place axial_niche() as niche_r at (0, 0) rotate 90
+  place axial_niche() as niche_l at (0, 0) rotate 270
+
+  place diagonal_niche() as niche_tr at (0, 0)
+  place diagonal_niche() as niche_br at (0, 0) rotate 90
+  place diagonal_niche() as niche_bl at (0, 0) rotate 180
+  place diagonal_niche() as niche_tl at (0, 0) rotate 270
+
+  # The fourth axis holds the door: one arc from the lower-right niche to the lower-left one.
+  wall id=w_door exterior thickness T material brick {
+    (s * (HB2 - WB), s * (HB2 + WB)) arc (0 - s * (HB2 - WB), s * (HB2 + WB)) radius RC cw
+  }
+  door id=door on w_door at 50% width 2.5 * F swing into cella
+
+  # ---- the cella ---------------------------------------------------------------------------
+  # Like every room it runs to the walls' centrelines, niches included: round the ring at RC,
+  # and into each niche along its back. MA, NA: where an axial niche's back meets the ring,
+  # along the niche's axis and across it; MB, NB the same for a diagonal one. An axial niche
+  # stands out past the wall's outer face, and the room stops there, at OA, OX.
+  let MA = (RC * RC - RA * RA + RI * RI) / (2 * RI)
+  let MB = (RC * RC - RB * RB + RI * RI) / (2 * RI)
+  let NA = sqrt(RC * RC - MA * MA)
+  let NB = sqrt(RC * RC - MB * MB)
+  let OA = (RO * RO - RA * RA + RI * RI) / (2 * RI)
+  let OX = sqrt(RO * RO - OA * OA)
+  room id=cella polygon
+      (0 - NA, 0 - MA) arc (0 - OX, 0 - OA) radius RA cw arc (OX, 0 - OA) radius RO cw arc (NA, 0 - MA) radius RA cw
+      arc (s * (MB - NB), 0 - s * (NB + MB)) radius RC cw arc (s * (NB + MB), s * (NB - MB)) radius RB cw
+      arc (MA, 0 - NA) radius RC cw arc (OA, 0 - OX) radius RA cw arc (OA, OX) radius RO cw arc (MA, NA) radius RA cw
+      arc (s * (NB + MB), s * (MB - NB)) radius RC cw arc (s * (MB - NB), s * (NB + MB)) radius RB cw
+      arc (s * (NB - MB), s * (NB + MB)) radius RC cw arc (0 - s * (NB + MB), s * (MB - NB)) radius RB cw
+      arc (0 - MA, NA) radius RC cw arc (0 - OA, OX) radius RA cw arc (0 - OA, 0 - OX) radius RO cw arc (0 - MA, 0 - NA) radius RA cw
+      arc (0 - s * (NB + MB), s * (NB - MB)) radius RC cw arc (s * (NB - MB), 0 - s * (NB + MB)) radius RB cw
+      arc (0 - NA, 0 - MA) radius RC cw
+      label "Cella" at (0, RI * 0.4) uses hall
+
+  # ---- the peristyle ----------------------------------------------------------------------
+  # Sixteen columns, starting 11 1/4 degrees off the axis; the other quarters by sign. A
+  # column is a closed run of two arcs, its thickness its radius, so its faces close into a
+  # solid disc.
+  let RCOL = 22.5 * F / 2
+  let D    = 1.25 * F
+  let SX   = [1, 1, -1, -1]
+  let SY   = [-1, 1, 1, -1]
+  for q in 0..4 {
+    for i in 0..4 {
+      let cx = SX[q] * RCOL * Q[2 + 4 * i]
+      let cy = SY[q] * RCOL * Q[14 - 4 * i]
+      wall partition thickness D / 2 material brick {
+        (cx + D / 4, cy) arc (cx - D / 4, cy) radius D / 4 arc (cx + D / 4, cy) radius D / 4
+      }
+    }
+  }
+
+  # ---- the steps -----------------------------------------------------------------------------
+  # Three circles: the edge of the floor the columns stand on, and two steps down. Each edge is
+  # a ring of wall one riser high, in brick, as thin as a line.
+  let STEP = [24 * F / 2, 26 * F / 2, 28 * F / 2]
+  for i in 0..3 {
+    wall partition thickness 40 material brick height 170 {
+      (STEP[i], 0) arc (0 - STEP[i], 0) radius STEP[i] arc (STEP[i], 0) radius STEP[i]
+    }
+  }
+  # The ground between the rings is paving: half a ring at a time (a surface has no holes and
+  # no arcs), on a 64-sided polygon whose corners sit on the circles.
+  component half_band(a, b) {
+    outdoor paving polygon
+      (b * Q[16], 0 - b * Q[0]) (b * Q[15], 0 - b * Q[1]) (b * Q[14], 0 - b * Q[2]) (b * Q[13], 0 - b * Q[3])
+      (b * Q[12], 0 - b * Q[4]) (b * Q[11], 0 - b * Q[5]) (b * Q[10], 0 - b * Q[6]) (b * Q[9], 0 - b * Q[7])
+      (b * Q[8], 0 - b * Q[8]) (b * Q[7], 0 - b * Q[9]) (b * Q[6], 0 - b * Q[10]) (b * Q[5], 0 - b * Q[11])
+      (b * Q[4], 0 - b * Q[12]) (b * Q[3], 0 - b * Q[13]) (b * Q[2], 0 - b * Q[14]) (b * Q[1], 0 - b * Q[15])
+      (b * Q[0], 0 - b * Q[16]) (0 - b * Q[1], 0 - b * Q[15]) (0 - b * Q[2], 0 - b * Q[14]) (0 - b * Q[3], 0 - b * Q[13])
+      (0 - b * Q[4], 0 - b * Q[12]) (0 - b * Q[5], 0 - b * Q[11]) (0 - b * Q[6], 0 - b * Q[10]) (0 - b * Q[7], 0 - b * Q[9])
+      (0 - b * Q[8], 0 - b * Q[8]) (0 - b * Q[9], 0 - b * Q[7]) (0 - b * Q[10], 0 - b * Q[6]) (0 - b * Q[11], 0 - b * Q[5])
+      (0 - b * Q[12], 0 - b * Q[4]) (0 - b * Q[13], 0 - b * Q[3]) (0 - b * Q[14], 0 - b * Q[2]) (0 - b * Q[15], 0 - b * Q[1])
+      (0 - b * Q[16], 0 - b * Q[0]) (0 - a * Q[16], 0 - a * Q[0]) (0 - a * Q[15], 0 - a * Q[1]) (0 - a * Q[14], 0 - a * Q[2])
+      (0 - a * Q[13], 0 - a * Q[3]) (0 - a * Q[12], 0 - a * Q[4]) (0 - a * Q[11], 0 - a * Q[5]) (0 - a * Q[10], 0 - a * Q[6])
+      (0 - a * Q[9], 0 - a * Q[7]) (0 - a * Q[8], 0 - a * Q[8]) (0 - a * Q[7], 0 - a * Q[9]) (0 - a * Q[6], 0 - a * Q[10])
+      (0 - a * Q[5], 0 - a * Q[11]) (0 - a * Q[4], 0 - a * Q[12]) (0 - a * Q[3], 0 - a * Q[13]) (0 - a * Q[2], 0 - a * Q[14])
+      (0 - a * Q[1], 0 - a * Q[15]) (a * Q[0], 0 - a * Q[16]) (a * Q[1], 0 - a * Q[15]) (a * Q[2], 0 - a * Q[14])
+      (a * Q[3], 0 - a * Q[13]) (a * Q[4], 0 - a * Q[12]) (a * Q[5], 0 - a * Q[11]) (a * Q[6], 0 - a * Q[10])
+      (a * Q[7], 0 - a * Q[9]) (a * Q[8], 0 - a * Q[8]) (a * Q[9], 0 - a * Q[7]) (a * Q[10], 0 - a * Q[6])
+      (a * Q[11], 0 - a * Q[5]) (a * Q[12], 0 - a * Q[4]) (a * Q[13], 0 - a * Q[3]) (a * Q[14], 0 - a * Q[2])
+      (a * Q[15], 0 - a * Q[1]) (a * Q[16], 0 - a * Q[0])
+  }
+  # The peristyle starts 4 mm out from the wall, so its 64 straight sides stay clear of the
+  # cella's round edge.
+  place half_band(RO + 4, STEP[0]) as peristyle_top at (0, 0)
+  place half_band(RO + 4, STEP[0]) as peristyle_bottom at (0, 0) rotate 180
+  place half_band(STEP[0], STEP[1]) as step1_top at (0, 0)
+  place half_band(STEP[0], STEP[1]) as step1_bottom at (0, 0) rotate 180
+  place half_band(STEP[1], STEP[2]) as step2_top at (0, 0)
+  place half_band(STEP[1], STEP[2]) as step2_bottom at (0, 0) rotate 180
+
+  # The threshold: paving across the door, from 5 mm outside the cella's edge (its straight
+  # sides stay clear of the round edge) out to the wall's face, so no blank band lies between
+  # the cella's floor and the peristyle. Its corners sit on the two circles.
+  let DX = [1.25 * F, 0.625 * F, 0, -0.625 * F, -1.25 * F]
+  let RT = RC + 5
+  outdoor paving id=threshold polygon
+      (DX[0], sqrt(RT * RT - DX[0] * DX[0])) (DX[0], sqrt(RO * RO - DX[0] * DX[0]))
+      (DX[1], sqrt(RO * RO - DX[1] * DX[1])) (DX[2], RO) (DX[3], sqrt(RO * RO - DX[3] * DX[3]))
+      (DX[4], sqrt(RO * RO - DX[4] * DX[4])) (DX[4], sqrt(RT * RT - DX[4] * DX[4]))
+      (DX[3], sqrt(RT * RT - DX[3] * DX[3])) (DX[2], RT) (DX[1], sqrt(RT * RT - DX[1] * DX[1]))
+
+  # ---- dimensions --------------------------------------------------------------------------
+  # The cella, 12 1/2 feet across inside, across the middle as the plate draws it; the whole,
+  # 28 feet across the bottom step (a reading), below the plan. Both print in feet.
+  dim (0 - RI, 0)->(RI, 0) offset 0 text "12 1/2 ft"
+  dim (0 - STEP[2], STEP[2] + 2 * F)->(STEP[2], STEP[2] + 2 * F) offset 0 text "28 ft"
+
+  title {
+    project "The Tempietto, Rome"
+    drawn_by "ArchLang"
+  }
+}

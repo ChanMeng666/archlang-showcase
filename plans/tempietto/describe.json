@@ -1,0 +1,1087 @@
+{
+  "ok": true,
+  "plan": "The Tempietto, San Pietro in Montorio",
+  "caption": "\"The Tempietto, San Pietro in Montorio\" — a 1-room floor plan, 21.44 m² total: Cella (21.44 m²); 1 door, entrance via door.",
+  "accTitle": "The Tempietto, after Palladio's plate",
+  "accDescr": "A round cella 12 1/2 Vicentine feet (4.5 m) across inside, its wall hollowed by three large niches on the axes and four smaller ones on the diagonals, with the door on the fourth axis. Sixteen columns stand in a ring round it, and three circles of steps surround the whole, 28 feet (10 m) across.",
+  "units": "mm",
+  "scale": "1:50",
+  "sheet": {
+    "paper": "A3",
+    "orientation": "portrait",
+    "scale_denominator": 50,
+    "scale_auto": false,
+    "fits": true
+  },
+  "bbox": {
+    "w": 9996,
+    "h": 7878.1555125
+  },
+  "bbox_outer": {
+    "w": 10036,
+    "h": 10036
+  },
+  "instances": [
+    {
+      "name": "top_r",
+      "component": "ring_piece",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 0
+    },
+    {
+      "name": "top_l",
+      "component": "ring_piece",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 0,
+      "mirror": "x"
+    },
+    {
+      "name": "right_t",
+      "component": "ring_piece",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 90,
+      "mirror": "x"
+    },
+    {
+      "name": "right_b",
+      "component": "ring_piece",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 90
+    },
+    {
+      "name": "left_t",
+      "component": "ring_piece",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 270
+    },
+    {
+      "name": "left_b",
+      "component": "ring_piece",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 270,
+      "mirror": "x"
+    },
+    {
+      "name": "niche_top",
+      "component": "axial_niche",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 0
+    },
+    {
+      "name": "niche_r",
+      "component": "axial_niche",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 90
+    },
+    {
+      "name": "niche_l",
+      "component": "axial_niche",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 270
+    },
+    {
+      "name": "niche_tr",
+      "component": "diagonal_niche",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 0
+    },
+    {
+      "name": "niche_br",
+      "component": "diagonal_niche",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 90
+    },
+    {
+      "name": "niche_bl",
+      "component": "diagonal_niche",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 180
+    },
+    {
+      "name": "niche_tl",
+      "component": "diagonal_niche",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 270
+    },
+    {
+      "name": "peristyle_top",
+      "component": "half_band",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 0
+    },
+    {
+      "name": "peristyle_bottom",
+      "component": "half_band",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 180
+    },
+    {
+      "name": "step1_top",
+      "component": "half_band",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 0
+    },
+    {
+      "name": "step1_bottom",
+      "component": "half_band",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 180
+    },
+    {
+      "name": "step2_top",
+      "component": "half_band",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 0
+    },
+    {
+      "name": "step2_bottom",
+      "component": "half_band",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 180
+    }
+  ],
+  "rooms": [
+    {
+      "id": "cella",
+      "label": "Cella",
+      "uses": [
+        "hall"
+      ],
+      "room_type": "Entrance",
+      "area_m2": 21.44,
+      "net_area_m2": 19.04,
+      "bbox": {
+        "x": -2766.75,
+        "y": -2766.75,
+        "w": 5533.5,
+        "h": 5265.75
+      },
+      "floor_polygon": [
+        {
+          "x": -778.2336806205411,
+          "y": -2374.732266666667
+        },
+        {
+          "x": -644.3302019486565,
+          "y": -2690.6772666666666
+        },
+        {
+          "x": 644.3302019486565,
+          "y": -2690.6772666666666
+        },
+        {
+          "x": 778.2336806205411,
+          "y": -2374.732266666667
+        },
+        {
+          "x": 1415.0709946922054,
+          "y": -2059.751217982602
+        },
+        {
+          "x": 2059.751217982602,
+          "y": -1415.0709946922054
+        },
+        {
+          "x": 2374.732266666667,
+          "y": -778.2336806205411
+        },
+        {
+          "x": 2690.6772666666666,
+          "y": -644.3302019486565
+        },
+        {
+          "x": 2690.6772666666666,
+          "y": 644.3302019486565
+        },
+        {
+          "x": 2374.732266666667,
+          "y": 778.2336806205411
+        },
+        {
+          "x": 2059.751217982602,
+          "y": 1415.0709946922054
+        },
+        {
+          "x": 1415.0709946922054,
+          "y": 2059.751217982602
+        },
+        {
+          "x": -1415.0709946922054,
+          "y": 2059.751217982602
+        },
+        {
+          "x": -2059.751217982602,
+          "y": 1415.0709946922054
+        },
+        {
+          "x": -2374.732266666667,
+          "y": 778.2336806205411
+        },
+        {
+          "x": -2690.6772666666666,
+          "y": 644.3302019486565
+        },
+        {
+          "x": -2690.6772666666666,
+          "y": -644.3302019486565
+        },
+        {
+          "x": -2374.732266666667,
+          "y": -778.2336806205411
+        },
+        {
+          "x": -2059.751217982602,
+          "y": -1415.0709946922054
+        },
+        {
+          "x": -1415.0709946922054,
+          "y": -2059.751217982602
+        }
+      ],
+      "floor_arcs": [
+        {
+          "from": {
+            "x": -778.2336806205411,
+            "y": -2374.732266666667
+          },
+          "to": {
+            "x": -644.3302019486565,
+            "y": -2690.6772666666666
+          },
+          "center": {
+            "x": 1.2505552149377763e-12,
+            "y": -2231.2500000000027
+          },
+          "r": 791.35,
+          "sweep": 0.4370963183403788
+        },
+        {
+          "from": {
+            "x": -644.3302019486565,
+            "y": -2690.6772666666666
+          },
+          "to": {
+            "x": 644.3302019486565,
+            "y": -2690.6772666666666
+          },
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "r": 2766.75,
+          "sweep": 0.4700831546961625
+        },
+        {
+          "from": {
+            "x": 644.3302019486565,
+            "y": -2690.6772666666666
+          },
+          "to": {
+            "x": 778.2336806205411,
+            "y": -2374.732266666667
+          },
+          "center": {
+            "x": -1.2505552149377763e-12,
+            "y": -2231.2500000000027
+          },
+          "r": 791.35,
+          "sweep": 0.4370963183403788
+        },
+        {
+          "from": {
+            "x": 778.2336806205411,
+            "y": -2374.732266666667
+          },
+          "to": {
+            "x": 1415.0709946922054,
+            "y": -2059.751217982602
+          },
+          "center": {
+            "x": 4.547473508864641e-13,
+            "y": 4.547473508864641e-13
+          },
+          "r": 2499,
+          "sweep": 0.28527005756332136
+        },
+        {
+          "from": {
+            "x": 1415.0709946922054,
+            "y": -2059.751217982602
+          },
+          "to": {
+            "x": 2059.751217982602,
+            "y": -1415.0709946922054
+          },
+          "center": {
+            "x": 1577.732005522485,
+            "y": -1577.732005522485
+          },
+          "r": 508.725,
+          "sweep": 2.2217117745925306
+        },
+        {
+          "from": {
+            "x": 2059.751217982602,
+            "y": -1415.0709946922054
+          },
+          "to": {
+            "x": 2374.732266666667,
+            "y": -778.2336806205411
+          },
+          "center": {
+            "x": -4.547473508864641e-13,
+            "y": -4.547473508864641e-13
+          },
+          "r": 2499,
+          "sweep": 0.28527005756332136
+        },
+        {
+          "from": {
+            "x": 2374.732266666667,
+            "y": -778.2336806205411
+          },
+          "to": {
+            "x": 2690.6772666666666,
+            "y": -644.3302019486565
+          },
+          "center": {
+            "x": 2231.2500000000027,
+            "y": 1.2505552149377763e-12
+          },
+          "r": 791.35,
+          "sweep": 0.4370963183403788
+        },
+        {
+          "from": {
+            "x": 2690.6772666666666,
+            "y": -644.3302019486565
+          },
+          "to": {
+            "x": 2690.6772666666666,
+            "y": 644.3302019486565
+          },
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "r": 2766.75,
+          "sweep": 0.4700831546961625
+        },
+        {
+          "from": {
+            "x": 2690.6772666666666,
+            "y": 644.3302019486565
+          },
+          "to": {
+            "x": 2374.732266666667,
+            "y": 778.2336806205411
+          },
+          "center": {
+            "x": 2231.2500000000027,
+            "y": -1.2505552149377763e-12
+          },
+          "r": 791.35,
+          "sweep": 0.4370963183403788
+        },
+        {
+          "from": {
+            "x": 2374.732266666667,
+            "y": 778.2336806205411
+          },
+          "to": {
+            "x": 2059.751217982602,
+            "y": 1415.0709946922054
+          },
+          "center": {
+            "x": -4.547473508864641e-13,
+            "y": 4.547473508864641e-13
+          },
+          "r": 2499,
+          "sweep": 0.28527005756332136
+        },
+        {
+          "from": {
+            "x": 2059.751217982602,
+            "y": 1415.0709946922054
+          },
+          "to": {
+            "x": 1415.0709946922054,
+            "y": 2059.751217982602
+          },
+          "center": {
+            "x": 1577.732005522485,
+            "y": 1577.732005522485
+          },
+          "r": 508.725,
+          "sweep": 2.2217117745925306
+        },
+        {
+          "from": {
+            "x": 1415.0709946922054,
+            "y": 2059.751217982602
+          },
+          "to": {
+            "x": -1415.0709946922054,
+            "y": 2059.751217982602
+          },
+          "center": {
+            "x": 0,
+            "y": 4.547473508864641e-13
+          },
+          "r": 2499,
+          "sweep": 1.2039099402616869
+        },
+        {
+          "from": {
+            "x": -1415.0709946922054,
+            "y": 2059.751217982602
+          },
+          "to": {
+            "x": -2059.751217982602,
+            "y": 1415.0709946922054
+          },
+          "center": {
+            "x": -1577.732005522485,
+            "y": 1577.732005522485
+          },
+          "r": 508.725,
+          "sweep": 2.2217117745925306
+        },
+        {
+          "from": {
+            "x": -2059.751217982602,
+            "y": 1415.0709946922054
+          },
+          "to": {
+            "x": -2374.732266666667,
+            "y": 778.2336806205411
+          },
+          "center": {
+            "x": 4.547473508864641e-13,
+            "y": 4.547473508864641e-13
+          },
+          "r": 2499,
+          "sweep": 0.28527005756332136
+        },
+        {
+          "from": {
+            "x": -2374.732266666667,
+            "y": 778.2336806205411
+          },
+          "to": {
+            "x": -2690.6772666666666,
+            "y": 644.3302019486565
+          },
+          "center": {
+            "x": -2231.2500000000027,
+            "y": -1.2505552149377763e-12
+          },
+          "r": 791.35,
+          "sweep": 0.4370963183403788
+        },
+        {
+          "from": {
+            "x": -2690.6772666666666,
+            "y": 644.3302019486565
+          },
+          "to": {
+            "x": -2690.6772666666666,
+            "y": -644.3302019486565
+          },
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "r": 2766.75,
+          "sweep": 0.4700831546961625
+        },
+        {
+          "from": {
+            "x": -2690.6772666666666,
+            "y": -644.3302019486565
+          },
+          "to": {
+            "x": -2374.732266666667,
+            "y": -778.2336806205411
+          },
+          "center": {
+            "x": -2231.2500000000027,
+            "y": 1.2505552149377763e-12
+          },
+          "r": 791.35,
+          "sweep": 0.4370963183403788
+        },
+        {
+          "from": {
+            "x": -2374.732266666667,
+            "y": -778.2336806205411
+          },
+          "to": {
+            "x": -2059.751217982602,
+            "y": -1415.0709946922054
+          },
+          "center": {
+            "x": 4.547473508864641e-13,
+            "y": -4.547473508864641e-13
+          },
+          "r": 2499,
+          "sweep": 0.28527005756332136
+        },
+        {
+          "from": {
+            "x": -2059.751217982602,
+            "y": -1415.0709946922054
+          },
+          "to": {
+            "x": -1415.0709946922054,
+            "y": -2059.751217982602
+          },
+          "center": {
+            "x": -1577.732005522485,
+            "y": -1577.732005522485
+          },
+          "r": 508.725,
+          "sweep": 2.2217117745925306
+        },
+        {
+          "from": {
+            "x": -1415.0709946922054,
+            "y": -2059.751217982602
+          },
+          "to": {
+            "x": -778.2336806205411,
+            "y": -2374.732266666667
+          },
+          "center": {
+            "x": -4.547473508864641e-13,
+            "y": 4.547473508864641e-13
+          },
+          "r": 2499,
+          "sweep": 0.28527005756332136
+        }
+      ],
+      "adjacent": []
+    }
+  ],
+  "doors": [
+    {
+      "id": "door",
+      "between": [
+        "exterior",
+        "cella"
+      ],
+      "width": 892.5,
+      "head": 2100
+    }
+  ],
+  "windows": [],
+  "openings": [],
+  "furniture": [],
+  "outdoor": [
+    {
+      "id": "peristyle_top.paving_1",
+      "kind": "paving",
+      "area_m2": 16.74,
+      "bbox": {
+        "x": -4284,
+        "y": -4284,
+        "w": 8568,
+        "h": 4284
+      }
+    },
+    {
+      "id": "peristyle_bottom.paving_1",
+      "kind": "paving",
+      "area_m2": 16.74,
+      "bbox": {
+        "x": -4284,
+        "y": 0,
+        "w": 8568,
+        "h": 4284
+      }
+    },
+    {
+      "id": "step1_top.paving_1",
+      "kind": "paving",
+      "area_m2": 5,
+      "bbox": {
+        "x": -4641,
+        "y": -4641,
+        "w": 9282,
+        "h": 4641
+      }
+    },
+    {
+      "id": "step1_bottom.paving_1",
+      "kind": "paving",
+      "area_m2": 5,
+      "bbox": {
+        "x": -4641,
+        "y": 0,
+        "w": 9282,
+        "h": 4641
+      }
+    },
+    {
+      "id": "step2_top.paving_1",
+      "kind": "paving",
+      "area_m2": 5.4,
+      "bbox": {
+        "x": -4998,
+        "y": -4998,
+        "w": 9996,
+        "h": 4998
+      }
+    },
+    {
+      "id": "step2_bottom.paving_1",
+      "kind": "paving",
+      "area_m2": 5.4,
+      "bbox": {
+        "x": -4998,
+        "y": 0,
+        "w": 9996,
+        "h": 4998
+      }
+    },
+    {
+      "id": "threshold",
+      "kind": "paving",
+      "area_m2": 0.24,
+      "bbox": {
+        "x": -446.25,
+        "y": 2463.9149614992803,
+        "w": 892.5,
+        "h": 302.83503850071975
+      }
+    }
+  ],
+  "heights": {
+    "storey_height": 3000,
+    "elevation": 0,
+    "walls": [
+      {
+        "id": "top_r.exterior_1",
+        "height": 3000
+      },
+      {
+        "id": "top_l.exterior_1",
+        "height": 3000
+      },
+      {
+        "id": "right_t.exterior_1",
+        "height": 3000
+      },
+      {
+        "id": "right_b.exterior_1",
+        "height": 3000
+      },
+      {
+        "id": "left_t.exterior_1",
+        "height": 3000
+      },
+      {
+        "id": "left_b.exterior_1",
+        "height": 3000
+      },
+      {
+        "id": "niche_top.exterior_1",
+        "height": 3000
+      },
+      {
+        "id": "niche_r.exterior_1",
+        "height": 3000
+      },
+      {
+        "id": "niche_l.exterior_1",
+        "height": 3000
+      },
+      {
+        "id": "niche_tr.exterior_1",
+        "height": 3000
+      },
+      {
+        "id": "niche_br.exterior_1",
+        "height": 3000
+      },
+      {
+        "id": "niche_bl.exterior_1",
+        "height": 3000
+      },
+      {
+        "id": "niche_tl.exterior_1",
+        "height": 3000
+      },
+      {
+        "id": "w_door",
+        "height": 3000
+      },
+      {
+        "id": "partition_2",
+        "height": 3000
+      },
+      {
+        "id": "partition_3",
+        "height": 3000
+      },
+      {
+        "id": "partition_4",
+        "height": 3000
+      },
+      {
+        "id": "partition_5",
+        "height": 3000
+      },
+      {
+        "id": "partition_6",
+        "height": 3000
+      },
+      {
+        "id": "partition_7",
+        "height": 3000
+      },
+      {
+        "id": "partition_8",
+        "height": 3000
+      },
+      {
+        "id": "partition_9",
+        "height": 3000
+      },
+      {
+        "id": "partition_10",
+        "height": 3000
+      },
+      {
+        "id": "partition_11",
+        "height": 3000
+      },
+      {
+        "id": "partition_12",
+        "height": 3000
+      },
+      {
+        "id": "partition_13",
+        "height": 3000
+      },
+      {
+        "id": "partition_14",
+        "height": 3000
+      },
+      {
+        "id": "partition_15",
+        "height": 3000
+      },
+      {
+        "id": "partition_16",
+        "height": 3000
+      },
+      {
+        "id": "partition_17",
+        "height": 3000
+      },
+      {
+        "id": "partition_18",
+        "height": 170
+      },
+      {
+        "id": "partition_19",
+        "height": 170
+      },
+      {
+        "id": "partition_20",
+        "height": 170
+      }
+    ]
+  },
+  "access": {
+    "entrances": [
+      "door"
+    ],
+    "hasEntrance": true,
+    "edges": [
+      {
+        "doorId": "door",
+        "kind": "door",
+        "between": [
+          "exterior",
+          "cella"
+        ],
+        "nominalWidth": 892.5,
+        "estimatedClearWidth": 832.5,
+        "hostCategory": "exterior",
+        "hostWallId": "w_door",
+        "exterior": true,
+        "ambiguous": false
+      }
+    ],
+    "rooms": [
+      {
+        "id": "cella",
+        "depthFromEntrance": 1,
+        "reachable": true,
+        "bottleneckClearWidth": 832.5
+      }
+    ]
+  },
+  "circulation": {
+    "entranceId": "door",
+    "cellSizeMm": 100,
+    "bodyRadiusMm": 300,
+    "rooms": [
+      {
+        "roomId": "cella",
+        "walkDistanceMm": 2200,
+        "bottleneckClearWidthMm": 833,
+        "detourRatio": 1
+      }
+    ],
+    "routes": []
+  },
+  "totals": {
+    "rooms": 1,
+    "doors": 1,
+    "windows": 0,
+    "floor_area_m2": 21.44,
+    "gross_internal_area_m2": 19.48,
+    "gross_internal_area_all_levels_m2": 19.48,
+    "net_floor_area_m2": 19.04,
+    "outdoor_area_m2": 54.52
+  },
+  "input_graph": {
+    "cella": []
+  },
+  "freedom": {
+    "rooms": {
+      "total": 1,
+      "absolute": 1,
+      "relational": 0,
+      "strip": 0
+    },
+    "openings": {
+      "total": 1,
+      "attached": 1,
+      "absolute": 0
+    },
+    "furniture": {
+      "total": 0,
+      "anchored": 0,
+      "againstWall": 0,
+      "absolute": 0
+    },
+    "elements": [
+      {
+        "id": "cella",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "door",
+        "kind": "door",
+        "placement": "attached"
+      }
+    ]
+  },
+  "schedule": [
+    {
+      "no": "01",
+      "id": "cella",
+      "name": "Cella",
+      "area_m2": 21.44,
+      "net_area_m2": 19.04
+    }
+  ],
+  "zones": [
+    {
+      "id": "top_r",
+      "path": "top_r",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "top_l",
+      "path": "top_l",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "right_t",
+      "path": "right_t",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "right_b",
+      "path": "right_b",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "left_t",
+      "path": "left_t",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "left_b",
+      "path": "left_b",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "niche_top",
+      "path": "niche_top",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "niche_r",
+      "path": "niche_r",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "niche_l",
+      "path": "niche_l",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "niche_tr",
+      "path": "niche_tr",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "niche_br",
+      "path": "niche_br",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "niche_bl",
+      "path": "niche_bl",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "niche_tl",
+      "path": "niche_tl",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "peristyle_top",
+      "path": "peristyle_top",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "peristyle_bottom",
+      "path": "peristyle_bottom",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "step1_top",
+      "path": "step1_top",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "step1_bottom",
+      "path": "step1_bottom",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "step2_top",
+      "path": "step2_top",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "step2_bottom",
+      "path": "step2_bottom",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    }
+  ],
+  "diagnostics": []
+}

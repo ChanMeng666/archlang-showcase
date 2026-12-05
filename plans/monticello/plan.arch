@@ -1,0 +1,268 @@
+# Monticello, the principal floor. Drawn after HABS VA-241, sheet 3 of 32, the plan of the
+# principal floor (the sheet's own title is "FIRST FLOOR PLAN"), drawn for the Monticello Recording Project (1989-1992) and held by the
+# Library of Congress. The sheet is drawn with the entrance front to the top, as
+# here; north is to the left.
+#
+# FROM THE SHEET. The size it prints in each room it sizes, feet and inches, inside the walls
+# (the privy is named but not sized, and nor are the stair halls and closets):
+#
+#   Entrance Hall    27'-11" x 23'-9"     Parlour          27'-3" x 23'-8"
+#   North Octagon    14'-10" x 15'-3"     Library          14'-10" x 15'-3"
+#   North Square     14'-10" x 15'-4"     South Square     14'-10" x 15'-4"
+#   North Passage     4'-5"  x 27'-1"     South Passage     4'-3"  x 16'-5"
+#   Tea Room         15'-1"  x 11'-2"     Library Annex    10'-10" x 10'-1"
+#   Dining Room      18'-6"  x 18'-0"     Bedroom          18'-7"  x 13'-5"
+#   Piazza           21'-11" x 12'-11"    Study Cabinet    18'-6"  x 11'-1"
+#   Entrance Portico 18'-5"  x 29'-9"     Conservatory     21'-7"  x 12'-4"
+#   Garden Portico   17'-7"  x 29'-7"     Porches NE 7'-3" x 8'-10", NW 7'-4" x 8'-10",
+#                                                 SE 7'-5" x 8'-7",  SW 7'-6" x 8'-7"
+#
+# Of the two figures, one is the room's depth down the sheet, the other its width across it. Every
+# room below is drawn to those sizes inside its walls, except where a LIBERTY says otherwise.
+#
+# THIS DRAWING'S READING. Where each room sits, the walls' thicknesses, the octagonal corners,
+# the two porticos' columns and steps, and the stair hall and closets the sheet does not size,
+# are read off the sheet by this drawing. One foot is 304.8 mm.
+#
+# THE LAYOUT. Every line is written as a distance u, in feet, either side of the axis through
+# the hall and the parlour: xn(u) on the north side, xs(u) on the south. The front parts of the
+# two wings, the chimney between their square rooms and the octagonal corners, are one
+# component placed twice, the second mirrored.
+#
+# LIBERTIES. The outer walls of the south half are drawn as the mirror of the north half, so the
+# Conservatory comes out 21'-11" x 12'-8" and the Study Cabinet takes in the angled bay beside
+# it. The privy is drawn as a narrow room behind the library annex,
+# without its seat. The stairs' flights, the fireplaces, the closets' shelves
+# and Jefferson's bed in its alcove are not drawn; the alcove is an opening between the
+# Bedroom and the Study Cabinet.
+plan "Monticello, the principal floor" {
+  units mm
+  paper A2 portrait
+  scale 1:100
+  north left
+  schedule rooms
+  legend
+  notes "Drawn after HABS VA-241, sheet 3 of 32, the plan of the principal floor, Monticello Recording Project (1989-1992), Library of Congress." "From the sheet: the size it prints in every room it sizes, the porticos and the porches. One foot is drawn as 304.8 mm." "Read off the sheet by this drawing: where each room sits, the walls' thicknesses, the angled corners, the columns and steps, and the stair hall and closets, which the sheet does not size." "The south half's outer walls are drawn as the mirror of the north half. Not drawn: fireplaces, stairs, fittings, and the bed in its alcove."
+  accTitle "Monticello's principal floor, after HABS VA-241 sheet 3"
+  accDescr "A villa about 110 feet across. A columned portico leads into the entrance hall on the axis, and the hall into the parlour, whose angled bay opens on a second portico. Each side holds two square-ish rooms at the front, a passage, and at the back the dining room and tea room to the north, the bedroom and study cabinet to the south, joined by an open alcove. A piazza and a conservatory close the two ends, with a small porch at each corner."
+
+  theme from "#5b4636"
+
+  # ---- the foot, the axis and the lines -----------------------------------------------------
+  let F  = 304.8
+  let AX = 54.9 * F               # the axis, from the outer edge of the north-east porch
+  let xn(u) = AX - u * F
+  let xs(u) = AX + u * F
+  let yy(v) = v * F               # down the sheet, from the wings' entrance face
+
+  # Across the sheet: distances from the axis, in feet, to wall centrelines.
+  let UH = 12.25    # the hall's and parlour's sides
+  let UD = 13.3     # the fireplace wall of the dining room and the bedroom
+  let UC = 28.96    # the chimney between each square room and its octagon
+  let USP = 29.44   # the end of the south passage, and the library annex's west wall
+  let UB = 28.5     # the wall of the bed alcove
+  let UT = 33.15    # between the dining room and the tea room
+  let UP = 40.1     # the end of the north passage, on the piazza
+  let UA = 40.32    # between the library annex and the conservatory
+  let UO = 45.66    # the octagon's and the library's outer side
+  let UW = 45.62    # the tea room's and the study's outer side
+  let UZ = 53.85    # the piazza's and the conservatory's outer side
+  let UK = UO - 4.66
+  let U2 = UO - 3.73
+  let U3 = UW - 3.22
+  let U4 = UW - 4.15
+  let U5 = 5.69     # half the parlour's bay
+  # Down the sheet: wall centrelines, in feet.
+  let Y0 = 0.45     # the wings' entrance face
+  let YH = 6.15     # the hall's entrance wall
+  let Y1 = 5.1
+  let Y2 = 12.4     # the piazza's end wall, by the north-east porch
+  let Y3 = 16.13    # behind the octagon and the square rooms
+  let Y4 = 20.6     # the passages
+  let Y5N = 25.82
+  let Y5S = 25.65
+  let YA = 27.76    # behind the library annex
+  let Y6 = 30.5     # in front of the dining room and the bedroom
+  let Y7 = 32.0     # in front of the tea room
+  let Y8 = 35.22    # the piazza's end wall, by the north-west porch
+  let YP = 35.41    # between the hall and the parlour
+  let Y9 = 43.8
+  let Y10 = 47.95
+  let Y11 = 49.85   # the wings' garden face
+  let YB = 57.44    # where the parlour's bay starts
+  let YF = 64.0     # the bay's front
+
+  let EXT = 0.9 * F
+  let INT = 0.8 * F
+
+  # ---- the outer wall: one closed ring ------------------------------------------------------
+  wall id=shell exterior thickness EXT material brick {
+    (xs(UH), yy(YH)) (xn(UH), yy(YH)) (xn(UH), yy(Y0)) (xn(UK), yy(Y0)) (xn(UO), yy(Y1))
+    (xn(UO), yy(Y2)) (xn(UZ), yy(Y2)) (xn(UZ), yy(Y8)) (xn(UW), yy(Y8)) (xn(UW), yy(Y9))
+    (xn(U4), yy(Y10)) (xn(UT), yy(Y10)) (xn(UT), yy(Y11)) (xn(UH), yy(Y11)) (xn(UH), yy(YB))
+    (xn(U5), yy(YF)) (xs(U5), yy(YF)) (xs(UH), yy(YB)) (xs(UH), yy(Y11)) (xs(UT), yy(Y11))
+    (xs(UT), yy(Y10)) (xs(U4), yy(Y10)) (xs(UW), yy(Y9)) (xs(UW), yy(Y8)) (xs(UZ), yy(Y8))
+    (xs(UZ), yy(Y2)) (xs(UO), yy(Y2)) (xs(UO), yy(Y1)) (xs(UK), yy(Y0)) (xs(UH), yy(Y0))
+    close
+  }
+
+  # ---- the front of each wing: one component, written for the north and mirrored -----------
+  # In the component, x is minus u: the axis is at 0, the north side to the left.
+  component wing_front() {
+    wall partition thickness 2 * F material brick { (0 - UC * F, yy(Y0)) (0 - UC * F, yy(Y3)) }
+    wall partition thickness INT material brick { (0 - U2 * F, yy(Y3)) (0 - UH * F, yy(Y3)) }
+    wall partition thickness EXT material brick { (0 - UO * F, yy(Y2)) (0 - U2 * F, yy(Y3)) }
+  }
+  place wing_front() as north_front at (AX, 0)
+  place wing_front() as south_front at (AX, 0) mirror x
+
+  # ---- the centre: hall and parlour --------------------------------------------------------
+  wall id=hall_n partition thickness 0.75 * F material brick { (xn(UH), yy(YH)) (xn(UH), yy(YP)) }
+  wall id=hall_s partition thickness 0.75 * F material brick { (xs(UH), yy(YH)) (xs(UH), yy(YP)) }
+  wall id=parl_n partition thickness EXT material brick { (xn(UH), yy(YP)) (xn(UH), yy(Y11)) }
+  wall id=parl_s partition thickness EXT material brick { (xs(UH), yy(YP)) (xs(UH), yy(Y11)) }
+  wall id=hall_parlour partition thickness 1.78 * F material brick { (xn(UH), yy(YP)) (xs(UH), yy(YP)) }
+
+  room id=hall polygon (xn(UH), yy(YH)) (xs(UH), yy(YH)) (xs(UH), yy(YP)) (xn(UH), yy(YP)) label "Entrance Hall" uses entry
+  room id=parlour polygon (xn(UH), yy(YP)) (xs(UH), yy(YP)) (xs(UH), yy(YB)) (xs(U5), yy(YF)) (xn(U5), yy(YF)) (xn(UH), yy(YB)) label "Parlour" uses living
+
+  door id=front double at (AX, yy(YH)) width 4.6875 * F wall shell swing into hall
+  door id=to_parlour double at (AX, yy(YP)) width 5 * F wall hall_parlour swing into parlour
+  door id=to_garden double at (AX, yy(YF)) width 5.031 * F wall shell swing into parlour
+
+  # ---- the north wing ----------------------------------------------------------------------
+  wall id=n_piazza partition thickness INT material brick { (xn(UP), yy(Y3)) (xn(UP), yy(Y7)) }
+  wall id=n_pass_top partition thickness INT material brick { (xn(UP), yy(Y4)) (xn(UH), yy(Y4)) }
+  wall id=n_pass_bot partition thickness INT material brick { (xn(UP), yy(Y5N)) (xn(UH), yy(Y5N)) }
+  wall id=n_dining_top partition thickness INT material brick { (xn(UT), yy(Y6)) (xn(UH), yy(Y6)) }
+  wall id=n_tea_top partition thickness EXT material brick { (xn(UW), yy(Y8)) (xn(U3), yy(Y7)) (xn(UT), yy(Y7)) }
+  wall id=n_tea_dining partition thickness 1.7 * F material brick { (xn(UT), yy(Y6)) (xn(UT), yy(Y10)) }
+  wall id=n_fireplace partition thickness 2 * F material brick { (xn(UD), yy(YP)) (xn(UD), yy(Y11)) }
+
+  room id=octagon polygon (xn(UK), yy(Y0)) (xn(UC), yy(Y0)) (xn(UC), yy(Y3)) (xn(U2), yy(Y3)) (xn(UO), yy(Y2)) (xn(UO), yy(Y1)) label "North Octagon" uses living
+  room id=n_square polygon (xn(UC), yy(Y0)) (xn(UH), yy(Y0)) (xn(UH), yy(Y3)) (xn(UC), yy(Y3)) label "North Square" uses bedroom
+  room id=n_stair polygon (xn(UP), yy(Y3)) (xn(UH), yy(Y3)) (xn(UH), yy(Y4)) (xn(UP), yy(Y4)) label "Stair" uses circulation
+  room id=n_passage polygon (xn(UP), yy(Y4)) (xn(UH), yy(Y4)) (xn(UH), yy(Y5N)) (xn(UP), yy(Y5N)) label "North Passage" uses circulation
+  room id=n_closet polygon (xn(UP), yy(Y5N)) (xn(UH), yy(Y5N)) (xn(UH), yy(Y6)) (xn(UT), yy(Y6)) (xn(UT), yy(Y7)) (xn(UP), yy(Y7)) label "Closet" uses storage
+  room id=piazza polygon (xn(UZ), yy(Y2)) (xn(UO), yy(Y2)) (xn(U2), yy(Y3)) (xn(UP), yy(Y3)) (xn(UP), yy(Y7)) (xn(U3), yy(Y7)) (xn(UW), yy(Y8)) (xn(UZ), yy(Y8)) label "Piazza" uses circulation
+  room id=tea polygon (xn(UT), yy(Y7)) (xn(U3), yy(Y7)) (xn(UW), yy(Y8)) (xn(UW), yy(Y9)) (xn(U4), yy(Y10)) (xn(UT), yy(Y10)) label "Tea Room" uses living
+  room id=dining polygon (xn(UH), yy(Y6)) (xn(UH), yy(YP)) (xn(UD), yy(YP)) (xn(UD), yy(Y11)) (xn(UT), yy(Y11)) (xn(UT), yy(Y6)) label "Dining Room" uses dining
+
+  door at (xn(UH), yy(23.21)) width 3 * F wall hall_n swing into n_passage
+  door at (xn(UH), yy(10.5)) width 3.5 * F wall hall_n swing into n_square
+  door at (xn(UH), yy(32.7)) width 2.75 * F wall hall_n swing into dining
+  door at (xn(UP), yy(23.21)) width 3 * F wall n_piazza swing into piazza
+  door at (xn(22), yy(Y4)) width 3 * F wall n_pass_top swing into n_stair
+  door at (xn(20), yy(Y5N)) width 3 * F wall n_pass_bot swing into n_closet
+  door at (xn(36), yy(Y3)) width 3 * F wall partition swing into n_stair
+  door at (xn(UT), yy(40)) width 3.5 * F wall n_tea_dining swing into tea
+  door at (xn(UO), yy(8.5)) width 3 * F wall shell swing into octagon
+  door at (xn(50), yy(Y8)) width 3 * F wall shell swing into piazza
+
+  # ---- the south wing ----------------------------------------------------------------------
+  wall id=s_pass_top partition thickness INT material brick { (xs(UH), yy(Y4)) (xs(USP), yy(Y4)) }
+  wall id=s_pass_bot partition thickness INT material brick { (xs(UH), yy(Y5S)) (xs(USP), yy(Y5S)) }
+  wall id=s_annex_w partition thickness INT material brick { (xs(USP), yy(Y3)) (xs(USP), yy(Y6)) }
+  wall id=s_annex_back partition thickness INT material brick { (xs(USP), yy(YA)) (xs(UA), yy(YA)) }
+  wall id=s_conserv partition thickness INT material brick { (xs(UA), yy(Y3)) (xs(UA), yy(Y7)) }
+  wall id=s_bed_top partition thickness INT material brick { (xs(UH), yy(Y6)) (xs(UA), yy(Y6)) }
+  wall id=s_study_top partition thickness EXT material brick { (xs(UA), yy(Y7)) (xs(U3), yy(Y7)) (xs(UW), yy(Y8)) }
+  wall id=s_alcove partition thickness 1.56 * F material brick { (xs(UB), yy(Y6)) (xs(UB), yy(Y11)) }
+  wall id=s_fireplace partition thickness 2 * F material brick { (xs(UD), yy(YP)) (xs(UD), yy(Y11)) }
+
+  room id=library polygon (xs(UK), yy(Y0)) (xs(UO), yy(Y1)) (xs(UO), yy(Y2)) (xs(U2), yy(Y3)) (xs(UC), yy(Y3)) (xs(UC), yy(Y0)) label "Library" uses office
+  room id=s_square polygon (xs(UH), yy(Y0)) (xs(UC), yy(Y0)) (xs(UC), yy(Y3)) (xs(UH), yy(Y3)) label "South Square" uses bedroom
+  room id=s_stair polygon (xs(UH), yy(Y3)) (xs(USP), yy(Y3)) (xs(USP), yy(Y4)) (xs(UH), yy(Y4)) label "Stair" uses circulation
+  room id=s_passage polygon (xs(UH), yy(Y4)) (xs(USP), yy(Y4)) (xs(USP), yy(Y5S)) (xs(UH), yy(Y5S)) label "South Passage" uses circulation
+  room id=s_closet polygon (xs(UH), yy(Y5S)) (xs(USP), yy(Y5S)) (xs(USP), yy(Y6)) (xs(UH), yy(Y6)) label "Closet" uses storage
+  room id=annex polygon (xs(USP), yy(Y3)) (xs(UA), yy(Y3)) (xs(UA), yy(YA)) (xs(USP), yy(YA)) label "Library Annex" uses office
+  room id=privy polygon (xs(USP), yy(YA)) (xs(UA), yy(YA)) (xs(UA), yy(Y6)) (xs(USP), yy(Y6)) label "Privy" uses utility
+  room id=conservatory polygon (xs(UA), yy(Y3)) (xs(U2), yy(Y3)) (xs(UO), yy(Y2)) (xs(UZ), yy(Y2)) (xs(UZ), yy(Y8)) (xs(UW), yy(Y8)) (xs(U3), yy(Y7)) (xs(UA), yy(Y7)) label "Conservatory" uses circulation
+  room id=bedroom polygon (xs(UH), yy(Y6)) (xs(UB), yy(Y6)) (xs(UB), yy(Y11)) (xs(UD), yy(Y11)) (xs(UD), yy(YP)) (xs(UH), yy(YP)) label "Bedroom" uses bedroom
+  room id=study polygon (xs(UB), yy(Y6)) (xs(UA), yy(Y6)) (xs(UA), yy(Y7)) (xs(U3), yy(Y7)) (xs(UW), yy(Y8)) (xs(UW), yy(Y9)) (xs(U4), yy(Y10)) (xs(UT), yy(Y10)) (xs(UT), yy(Y11)) (xs(UB), yy(Y11)) label "Study Cabinet" uses office
+
+  door at (xs(UH), yy(23.13)) width 3 * F wall hall_s swing into s_passage
+  door at (xs(UH), yy(10.5)) width 3.5 * F wall hall_s swing into s_square
+  door at (xs(UH), yy(32.7)) width 2.75 * F wall hall_s swing into bedroom
+  door at (xs(20), yy(Y4)) width 3 * F wall s_pass_top swing into s_stair
+  door at (xs(20), yy(Y5S)) width 3 * F wall s_pass_bot swing into s_closet
+  door at (xs(USP), yy(23.13)) width 3 * F wall s_annex_w swing into annex
+  door at (xs(35), yy(Y3)) width 3 * F wall partition swing into annex
+  door at (xs(35), yy(YA)) width 3 * F wall s_annex_back swing into privy
+  door at (xs(UA), yy(22)) width 3.5 * F wall s_conserv swing into conservatory
+  opening id=alcove at (xs(UB), yy(40)) width 6.5 * F wall s_alcove
+  door at (xs(UO), yy(8.5)) width 3 * F wall shell swing into library
+  door at (xs(UW), yy(39.5)) width 3 * F wall shell swing into study
+  door at (xs(50), yy(Y8)) width 3 * F wall shell swing into conservatory
+
+  # ---- windows -----------------------------------------------------------------------------
+  # Where the sheet's dimension strings place them, and as wide as they print (the strings
+  # read feet, inches and eighths): on the entrance front 3'-2" and 3'-2 1/8" in the north
+  # wing, 3'-2 1/8" and 3'-2 1/4" in the south, and 4'-3 7/8" and 4'-3 3/4" either side of
+  # the hall's door, which is 4'-8 1/4"; on the garden front 3'-2" (tea room), 3'-2 1/8" (dining
+  # room), 3'-2 1/2" (bedroom) and 3'-3 1/4" (study cabinet), either side of the parlour's
+  # door, 5'-0 3/8". The windows of the piazza, the conservatory and the parlour's bay are
+  # this drawing's reading.
+  let WN = 3.167 * F
+  window at (xn(37.3), yy(Y0)) width WN wall shell
+  window at (xn(20.8), yy(Y0)) width 3.177 * F wall shell
+  window at (xs(20.9), yy(Y0)) width 3.177 * F wall shell
+  window at (xs(37.3), yy(Y0)) width 3.1875 * F wall shell
+  window at (AX - 7.2 * F, yy(YH)) width 4.323 * F wall shell
+  window at (AX + 7.2 * F, yy(YH)) width 4.3125 * F wall shell
+  window at (xn(37.3), yy(Y10)) width WN wall shell
+  window at (xn(23.7), yy(Y11)) width 3.177 * F wall shell
+  window at (xs(24.3), yy(Y11)) width 3.208 * F wall shell
+  window at (xs(37.7), yy(Y10)) width 3.271 * F wall shell
+  window at (xn(8.97), yy(60.72)) width WN wall shell
+  window at (xs(8.97), yy(60.72)) width WN wall shell
+  for i in 0..3 {
+    window at (xn(UZ), yy(17.5 + 6 * i)) width WN wall shell
+    window at (xs(UZ), yy(17.5 + 6 * i)) width WN wall shell
+  }
+
+  # ---- outside: the porticos and the four porches -------------------------------------------
+  # The porticos as the sheet sizes them, 29'-9" and 29'-7" across, 18'-5" and 17'-7" deep;
+  # each porch the size printed in it, against the wall beside it.
+  let PE = 29.75 / 2
+  let PG = 29.58 / 2
+  let FACE = UH - 0.45
+  outdoor patio id=entrance_portico polygon (xn(PE), yy(-12.72)) (xs(PE), yy(-12.72)) (xs(PE), 0) (xs(FACE), 0)
+      (xs(FACE), yy(5.7)) (xn(FACE), yy(5.7)) (xn(FACE), 0) (xn(PE), 0) label "Entrance Portico"
+  outdoor patio id=garden_portico polygon (xn(PG), yy(59)) (xn(11.33), yy(59)) (xn(5.88), yy(64.45)) (xs(5.88), yy(64.45))
+      (xs(11.33), yy(59)) (xs(PG), yy(59)) (xs(PG), yy(76.58)) (xn(PG), yy(76.58)) label "Garden Portico"
+  outdoor paving id=entrance_steps at (xn(PE), yy(-17.5)) size (2 * PE * F)x(4.78 * F)
+  outdoor paving id=garden_steps at (xn(PG), yy(76.58)) size (2 * PG * F)x(9 * F)
+  outdoor paving id=porch_ne at (xn(UO + 0.45 + 8.83), yy(Y2 - 0.45 - 7.25)) size (8.83 * F)x(7.25 * F) label "Porch"
+  outdoor paving id=porch_nw at (xn(UW + 0.45 + 8.83), yy(Y8 + 0.45)) size (8.83 * F)x(7.33 * F) label "Porch"
+  outdoor paving id=porch_se at (xs(UO + 0.45), yy(Y2 - 0.45 - 7.42)) size (8.58 * F)x(7.42 * F) label "Porch"
+  outdoor paving id=porch_sw at (xs(UW + 0.45), yy(Y8 + 0.45)) size (8.58 * F)x(7.5 * F) label "Porch"
+
+  # The columns, 2'-7" thick (reading): four across the entrance front, and at the garden four
+  # across the front with one more at each back corner.
+  let CD = 2.58 * F
+  component pillar(cx, cy) {
+    wall partition thickness CD / 2 material poche {
+      (cx + CD / 4, cy) arc (cx - CD / 4, cy) radius CD / 4 arc (cx + CD / 4, cy) radius CD / 4
+    }
+  }
+  let CU = [-13.4, -4.45, 4.45, 13.4]
+  for i in 0..4 {
+    pillar(AX + CU[i] * F, yy(-10.1))
+    pillar(AX + CU[i] * F, yy(74.4))
+  }
+  pillar(xn(13.4), yy(65.2))
+  pillar(xs(13.4), yy(65.2))
+
+  # ---- dimensions --------------------------------------------------------------------------
+  # Across the house between the piazza's and the conservatory's outer faces, and down it from
+  # the wings' entrance face to the front of the parlour's bay. Both are this drawing's
+  # readings, printed to the nearest inch.
+  dim (xn(UZ + 0.45), yy(-21))->(xs(UZ + 0.45), yy(-21)) offset 0 text "108 ft 7 in"
+  dim (xn(UZ + 6), 0)->(xn(UZ + 6), yy(YF + 0.45)) offset 0 text "64 ft 5 in"
+
+  title {
+    project "Monticello"
+    drawn_by "ArchLang"
+  }
+}

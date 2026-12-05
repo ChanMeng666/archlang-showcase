@@ -1,0 +1,5887 @@
+{
+  "ok": true,
+  "plan": "The House of the Faun, Pompeii",
+  "caption": "\"The House of the Faun, Pompeii\" — a 50-room floor plan, 2889.05 m² total: Shop 1 (51.12 m²), Fauces (21.62 m²), Shop 2 (31.8 m²), Shop 3 (33.92 m²), Vestibule (20.4 m²), Shop 4 (34.03 m²), Sleeping room (15.75 m²), Sleeping room (17.1 m²), and 42 more; 7 windows, entrances via main_door, side_door, and 5 more.",
+  "accTitle": "The House of the Faun, after Mau's plan",
+  "accDescr": "A house filling a whole Pompeian block, about 92 by 33 metres. From the street on the left, between four shops, the fauces lead into the large Tuscan atrium and a vestibule into the small tetrastyle atrium beside it. Behind the atria the tablinum opens on a peristyle; beyond it the exedra opens on a larger peristyle, a colonnaded garden filling the rear of the block, with a row of small rooms along its far wall.",
+  "units": "mm",
+  "scale": "1:200",
+  "sheet": {
+    "paper": "A2",
+    "orientation": "landscape",
+    "scale_denominator": 200,
+    "scale_auto": false,
+    "fits": true
+  },
+  "bbox": {
+    "w": 91400,
+    "h": 32700
+  },
+  "bbox_outer": {
+    "w": 92000,
+    "h": 33300
+  },
+  "rooms": [
+    {
+      "id": "shop1",
+      "label": "Shop 1",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 51.12,
+      "net_area_m2": 43.84,
+      "bbox": {
+        "x": 2400,
+        "y": 1900,
+        "w": 7200,
+        "h": 7100
+      },
+      "floor_polygon": [
+        {
+          "x": 2400,
+          "y": 1900
+        },
+        {
+          "x": 9600,
+          "y": 1900
+        },
+        {
+          "x": 9600,
+          "y": 9000
+        },
+        {
+          "x": 2400,
+          "y": 9000
+        }
+      ],
+      "adjacent": [
+        "fauces",
+        "f1",
+        "atrium"
+      ]
+    },
+    {
+      "id": "fauces",
+      "label": "Fauces",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 21.62,
+      "net_area_m2": 17.13,
+      "bbox": {
+        "x": 3050,
+        "y": 9000,
+        "w": 6550,
+        "h": 3300
+      },
+      "floor_polygon": [
+        {
+          "x": 3050,
+          "y": 9000
+        },
+        {
+          "x": 9600,
+          "y": 9000
+        },
+        {
+          "x": 9600,
+          "y": 12300
+        },
+        {
+          "x": 3050,
+          "y": 12300
+        }
+      ],
+      "adjacent": [
+        "shop1",
+        "shop2",
+        "atrium"
+      ]
+    },
+    {
+      "id": "shop2",
+      "label": "Shop 2",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 31.8,
+      "net_area_m2": 26.5,
+      "bbox": {
+        "x": 3600,
+        "y": 12300,
+        "w": 6000,
+        "h": 5300
+      },
+      "floor_polygon": [
+        {
+          "x": 3600,
+          "y": 12300
+        },
+        {
+          "x": 9600,
+          "y": 12300
+        },
+        {
+          "x": 9600,
+          "y": 17600
+        },
+        {
+          "x": 3600,
+          "y": 17600
+        }
+      ],
+      "adjacent": [
+        "fauces",
+        "shop3",
+        "atrium",
+        "f4"
+      ]
+    },
+    {
+      "id": "shop3",
+      "label": "Shop 3",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 33.92,
+      "net_area_m2": 28.37,
+      "bbox": {
+        "x": 4300,
+        "y": 17600,
+        "w": 5300,
+        "h": 6400
+      },
+      "floor_polygon": [
+        {
+          "x": 4300,
+          "y": 17600
+        },
+        {
+          "x": 9600,
+          "y": 17600
+        },
+        {
+          "x": 9600,
+          "y": 24000
+        },
+        {
+          "x": 4300,
+          "y": 24000
+        }
+      ],
+      "adjacent": [
+        "shop2",
+        "vestibule",
+        "f4",
+        "store"
+      ]
+    },
+    {
+      "id": "vestibule",
+      "label": "Vestibule",
+      "uses": [
+        "entry"
+      ],
+      "room_type": "Entrance",
+      "area_m2": 20.4,
+      "net_area_m2": 15.5,
+      "bbox": {
+        "x": 4800,
+        "y": 24000,
+        "w": 8500,
+        "h": 2400
+      },
+      "floor_polygon": [
+        {
+          "x": 4800,
+          "y": 24000
+        },
+        {
+          "x": 13300,
+          "y": 24000
+        },
+        {
+          "x": 13300,
+          "y": 26400
+        },
+        {
+          "x": 4800,
+          "y": 26400
+        }
+      ],
+      "adjacent": [
+        "shop3",
+        "shop4",
+        "store",
+        "tetra",
+        "g"
+      ]
+    },
+    {
+      "id": "shop4",
+      "label": "Shop 4",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 34.03,
+      "net_area_m2": 27.82,
+      "bbox": {
+        "x": 5450,
+        "y": 26400,
+        "w": 4150,
+        "h": 8200
+      },
+      "floor_polygon": [
+        {
+          "x": 5450,
+          "y": 26400
+        },
+        {
+          "x": 9600,
+          "y": 26400
+        },
+        {
+          "x": 9600,
+          "y": 34600
+        },
+        {
+          "x": 5450,
+          "y": 34600
+        }
+      ],
+      "adjacent": [
+        "vestibule",
+        "g",
+        "h"
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "Sleeping room",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 15.75,
+      "net_area_m2": 12.12,
+      "bbox": {
+        "x": 9600,
+        "y": 1900,
+        "w": 3500,
+        "h": 4500
+      },
+      "floor_polygon": [
+        {
+          "x": 9600,
+          "y": 1900
+        },
+        {
+          "x": 13100,
+          "y": 1900
+        },
+        {
+          "x": 13100,
+          "y": 6400
+        },
+        {
+          "x": 9600,
+          "y": 6400
+        }
+      ],
+      "adjacent": [
+        "shop1",
+        "f2",
+        "atrium"
+      ]
+    },
+    {
+      "id": "f2",
+      "label": "Sleeping room",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 17.1,
+      "net_area_m2": 13.32,
+      "bbox": {
+        "x": 13100,
+        "y": 1900,
+        "w": 3800,
+        "h": 4500
+      },
+      "floor_polygon": [
+        {
+          "x": 13100,
+          "y": 1900
+        },
+        {
+          "x": 16900,
+          "y": 1900
+        },
+        {
+          "x": 16900,
+          "y": 6400
+        },
+        {
+          "x": 13100,
+          "y": 6400
+        }
+      ],
+      "adjacent": [
+        "f1",
+        "f3",
+        "atrium"
+      ]
+    },
+    {
+      "id": "f3",
+      "label": "Sleeping room",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 16.65,
+      "net_area_m2": 12.92,
+      "bbox": {
+        "x": 16900,
+        "y": 1900,
+        "w": 3700,
+        "h": 4500
+      },
+      "floor_polygon": [
+        {
+          "x": 16900,
+          "y": 1900
+        },
+        {
+          "x": 20600,
+          "y": 1900
+        },
+        {
+          "x": 20600,
+          "y": 6400
+        },
+        {
+          "x": 16900,
+          "y": 6400
+        }
+      ],
+      "adjacent": [
+        "f2",
+        "ala_w",
+        "atrium"
+      ]
+    },
+    {
+      "id": "ala_w",
+      "label": "Ala",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 17.1,
+      "net_area_m2": 13.32,
+      "bbox": {
+        "x": 20600,
+        "y": 1900,
+        "w": 3800,
+        "h": 4500
+      },
+      "floor_polygon": [
+        {
+          "x": 20600,
+          "y": 1900
+        },
+        {
+          "x": 24400,
+          "y": 1900
+        },
+        {
+          "x": 24400,
+          "y": 6400
+        },
+        {
+          "x": 20600,
+          "y": 6400
+        }
+      ],
+      "adjacent": [
+        "f3",
+        "atrium",
+        "dining_e"
+      ]
+    },
+    {
+      "id": "atrium",
+      "label": "Tuscan atrium",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 133.2,
+      "net_area_m2": 122.69,
+      "bbox": {
+        "x": 9600,
+        "y": 6400,
+        "w": 14800,
+        "h": 9000
+      },
+      "floor_polygon": [
+        {
+          "x": 9600,
+          "y": 6400
+        },
+        {
+          "x": 24400,
+          "y": 6400
+        },
+        {
+          "x": 24400,
+          "y": 15400
+        },
+        {
+          "x": 9600,
+          "y": 15400
+        }
+      ],
+      "adjacent": [
+        "shop1",
+        "fauces",
+        "shop2",
+        "f1",
+        "f2",
+        "f3",
+        "ala_w",
+        "f4",
+        "f5",
+        "ala_c",
+        "ala_e",
+        "dining_e",
+        "tablinum",
+        "dining_f"
+      ]
+    },
+    {
+      "id": "f4",
+      "label": "Sleeping room",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 17.02,
+      "net_area_m2": 13.49,
+      "bbox": {
+        "x": 9600,
+        "y": 15400,
+        "w": 3700,
+        "h": 4600
+      },
+      "floor_polygon": [
+        {
+          "x": 9600,
+          "y": 15400
+        },
+        {
+          "x": 13300,
+          "y": 15400
+        },
+        {
+          "x": 13300,
+          "y": 20000
+        },
+        {
+          "x": 9600,
+          "y": 20000
+        }
+      ],
+      "adjacent": [
+        "shop2",
+        "shop3",
+        "atrium",
+        "f5",
+        "store"
+      ]
+    },
+    {
+      "id": "f5",
+      "label": "Sleeping room",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 18.86,
+      "net_area_m2": 15.15,
+      "bbox": {
+        "x": 13300,
+        "y": 15400,
+        "w": 4100,
+        "h": 4600
+      },
+      "floor_polygon": [
+        {
+          "x": 13300,
+          "y": 15400
+        },
+        {
+          "x": 17400,
+          "y": 15400
+        },
+        {
+          "x": 17400,
+          "y": 20000
+        },
+        {
+          "x": 13300,
+          "y": 20000
+        }
+      ],
+      "adjacent": [
+        "atrium",
+        "f4",
+        "ala_c",
+        "tetra"
+      ]
+    },
+    {
+      "id": "ala_c",
+      "label": "Ala",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 18.86,
+      "net_area_m2": 15.15,
+      "bbox": {
+        "x": 17400,
+        "y": 15400,
+        "w": 4100,
+        "h": 4600
+      },
+      "floor_polygon": [
+        {
+          "x": 17400,
+          "y": 15400
+        },
+        {
+          "x": 21500,
+          "y": 15400
+        },
+        {
+          "x": 21500,
+          "y": 20000
+        },
+        {
+          "x": 17400,
+          "y": 20000
+        }
+      ],
+      "adjacent": [
+        "atrium",
+        "f5",
+        "ala_e",
+        "tetra"
+      ]
+    },
+    {
+      "id": "ala_e",
+      "label": "Ala",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 13.34,
+      "net_area_m2": 10.17,
+      "bbox": {
+        "x": 21500,
+        "y": 15400,
+        "w": 2900,
+        "h": 4600
+      },
+      "floor_polygon": [
+        {
+          "x": 21500,
+          "y": 15400
+        },
+        {
+          "x": 24400,
+          "y": 15400
+        },
+        {
+          "x": 24400,
+          "y": 20000
+        },
+        {
+          "x": 21500,
+          "y": 20000
+        }
+      ],
+      "adjacent": [
+        "atrium",
+        "ala_c",
+        "tetra",
+        "dining_f"
+      ]
+    },
+    {
+      "id": "store",
+      "label": "Storeroom",
+      "uses": [
+        "storage"
+      ],
+      "room_type": "Storage",
+      "area_m2": 14.8,
+      "net_area_m2": 11.54,
+      "bbox": {
+        "x": 9600,
+        "y": 20000,
+        "w": 3700,
+        "h": 4000
+      },
+      "floor_polygon": [
+        {
+          "x": 9600,
+          "y": 20000
+        },
+        {
+          "x": 13300,
+          "y": 20000
+        },
+        {
+          "x": 13300,
+          "y": 24000
+        },
+        {
+          "x": 9600,
+          "y": 24000
+        }
+      ],
+      "adjacent": [
+        "shop3",
+        "vestibule",
+        "f4",
+        "tetra"
+      ]
+    },
+    {
+      "id": "tetra",
+      "label": "Tetrastyle atrium",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 115.44,
+      "net_area_m2": 104.84,
+      "bbox": {
+        "x": 13300,
+        "y": 20000,
+        "w": 11100,
+        "h": 10400
+      },
+      "floor_polygon": [
+        {
+          "x": 13300,
+          "y": 20000
+        },
+        {
+          "x": 24400,
+          "y": 20000
+        },
+        {
+          "x": 24400,
+          "y": 30400
+        },
+        {
+          "x": 13300,
+          "y": 30400
+        }
+      ],
+      "adjacent": [
+        "vestibule",
+        "f5",
+        "ala_c",
+        "ala_e",
+        "store",
+        "g",
+        "h2",
+        "ala_c2",
+        "i",
+        "k",
+        "l",
+        "d"
+      ]
+    },
+    {
+      "id": "g",
+      "label": "Room g",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 14.8,
+      "net_area_m2": 11.54,
+      "bbox": {
+        "x": 9600,
+        "y": 26400,
+        "w": 3700,
+        "h": 4000
+      },
+      "floor_polygon": [
+        {
+          "x": 9600,
+          "y": 26400
+        },
+        {
+          "x": 13300,
+          "y": 26400
+        },
+        {
+          "x": 13300,
+          "y": 30400
+        },
+        {
+          "x": 9600,
+          "y": 30400
+        }
+      ],
+      "adjacent": [
+        "vestibule",
+        "shop4",
+        "tetra",
+        "h"
+      ]
+    },
+    {
+      "id": "h",
+      "label": "Room h",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 15.54,
+      "net_area_m2": 11.94,
+      "bbox": {
+        "x": 9600,
+        "y": 30400,
+        "w": 3700,
+        "h": 4200
+      },
+      "floor_polygon": [
+        {
+          "x": 9600,
+          "y": 30400
+        },
+        {
+          "x": 13300,
+          "y": 30400
+        },
+        {
+          "x": 13300,
+          "y": 34600
+        },
+        {
+          "x": 9600,
+          "y": 34600
+        }
+      ],
+      "adjacent": [
+        "shop4",
+        "g",
+        "h2"
+      ]
+    },
+    {
+      "id": "h2",
+      "label": "Room h'",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 17.22,
+      "net_area_m2": 13.41,
+      "bbox": {
+        "x": 13300,
+        "y": 30400,
+        "w": 4100,
+        "h": 4200
+      },
+      "floor_polygon": [
+        {
+          "x": 13300,
+          "y": 30400
+        },
+        {
+          "x": 17400,
+          "y": 30400
+        },
+        {
+          "x": 17400,
+          "y": 34600
+        },
+        {
+          "x": 13300,
+          "y": 34600
+        }
+      ],
+      "adjacent": [
+        "tetra",
+        "h",
+        "ala_c2"
+      ]
+    },
+    {
+      "id": "ala_c2",
+      "label": "Ala",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 12.18,
+      "net_area_m2": 9,
+      "bbox": {
+        "x": 17400,
+        "y": 30400,
+        "w": 2900,
+        "h": 4200
+      },
+      "floor_polygon": [
+        {
+          "x": 17400,
+          "y": 30400
+        },
+        {
+          "x": 20300,
+          "y": 30400
+        },
+        {
+          "x": 20300,
+          "y": 34600
+        },
+        {
+          "x": 17400,
+          "y": 34600
+        }
+      ],
+      "adjacent": [
+        "tetra",
+        "h2",
+        "i"
+      ]
+    },
+    {
+      "id": "i",
+      "label": "Room i",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 23.94,
+      "net_area_m2": 19.29,
+      "bbox": {
+        "x": 20300,
+        "y": 30400,
+        "w": 5700,
+        "h": 4200
+      },
+      "floor_polygon": [
+        {
+          "x": 20300,
+          "y": 30400
+        },
+        {
+          "x": 26000,
+          "y": 30400
+        },
+        {
+          "x": 26000,
+          "y": 34600
+        },
+        {
+          "x": 20300,
+          "y": 34600
+        }
+      ],
+      "adjacent": [
+        "tetra",
+        "ala_c2",
+        "d",
+        "d2"
+      ]
+    },
+    {
+      "id": "dining_e",
+      "label": "Dining room",
+      "uses": [
+        "dining"
+      ],
+      "room_type": "DiningRoom",
+      "area_m2": 31.92,
+      "net_area_m2": 26.65,
+      "bbox": {
+        "x": 24400,
+        "y": 1900,
+        "w": 5600,
+        "h": 5700
+      },
+      "floor_polygon": [
+        {
+          "x": 24400,
+          "y": 1900
+        },
+        {
+          "x": 30000,
+          "y": 1900
+        },
+        {
+          "x": 30000,
+          "y": 7600
+        },
+        {
+          "x": 24400,
+          "y": 7600
+        }
+      ],
+      "adjacent": [
+        "ala_w",
+        "atrium",
+        "tablinum",
+        "peristyle1"
+      ]
+    },
+    {
+      "id": "tablinum",
+      "label": "Tablinum",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 31.92,
+      "net_area_m2": 27.04,
+      "bbox": {
+        "x": 24400,
+        "y": 7600,
+        "w": 5600,
+        "h": 5700
+      },
+      "floor_polygon": [
+        {
+          "x": 24400,
+          "y": 7600
+        },
+        {
+          "x": 30000,
+          "y": 7600
+        },
+        {
+          "x": 30000,
+          "y": 13300
+        },
+        {
+          "x": 24400,
+          "y": 13300
+        }
+      ],
+      "adjacent": [
+        "atrium",
+        "dining_e",
+        "dining_f",
+        "peristyle1"
+      ]
+    },
+    {
+      "id": "dining_f",
+      "label": "Dining room",
+      "uses": [
+        "dining"
+      ],
+      "room_type": "DiningRoom",
+      "area_m2": 37.52,
+      "net_area_m2": 32.19,
+      "bbox": {
+        "x": 24400,
+        "y": 13300,
+        "w": 5600,
+        "h": 6700
+      },
+      "floor_polygon": [
+        {
+          "x": 24400,
+          "y": 13300
+        },
+        {
+          "x": 30000,
+          "y": 13300
+        },
+        {
+          "x": 30000,
+          "y": 20000
+        },
+        {
+          "x": 24400,
+          "y": 20000
+        }
+      ],
+      "adjacent": [
+        "atrium",
+        "ala_e",
+        "tablinum",
+        "k",
+        "peristyle1"
+      ]
+    },
+    {
+      "id": "k",
+      "label": "Room k",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 14,
+      "net_area_m2": 10.56,
+      "bbox": {
+        "x": 24400,
+        "y": 20000,
+        "w": 5600,
+        "h": 2500
+      },
+      "floor_polygon": [
+        {
+          "x": 24400,
+          "y": 20000
+        },
+        {
+          "x": 30000,
+          "y": 20000
+        },
+        {
+          "x": 30000,
+          "y": 22500
+        },
+        {
+          "x": 24400,
+          "y": 22500
+        }
+      ],
+      "adjacent": [
+        "tetra",
+        "dining_f",
+        "l",
+        "peristyle1"
+      ]
+    },
+    {
+      "id": "l",
+      "label": "Room l",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 15.68,
+      "net_area_m2": 12.1,
+      "bbox": {
+        "x": 24400,
+        "y": 22500,
+        "w": 5600,
+        "h": 2800
+      },
+      "floor_polygon": [
+        {
+          "x": 24400,
+          "y": 22500
+        },
+        {
+          "x": 30000,
+          "y": 22500
+        },
+        {
+          "x": 30000,
+          "y": 25300
+        },
+        {
+          "x": 24400,
+          "y": 25300
+        }
+      ],
+      "adjacent": [
+        "tetra",
+        "k",
+        "d",
+        "peristyle1"
+      ]
+    },
+    {
+      "id": "d",
+      "label": "Room d",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 28.56,
+      "net_area_m2": 23.95,
+      "bbox": {
+        "x": 24400,
+        "y": 25300,
+        "w": 5600,
+        "h": 5100
+      },
+      "floor_polygon": [
+        {
+          "x": 24400,
+          "y": 25300
+        },
+        {
+          "x": 30000,
+          "y": 25300
+        },
+        {
+          "x": 30000,
+          "y": 30400
+        },
+        {
+          "x": 24400,
+          "y": 30400
+        }
+      ],
+      "adjacent": [
+        "tetra",
+        "i",
+        "l",
+        "d2",
+        "m",
+        "n2"
+      ]
+    },
+    {
+      "id": "d2",
+      "label": "Room d'",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 16.8,
+      "net_area_m2": 13.05,
+      "bbox": {
+        "x": 26000,
+        "y": 30400,
+        "w": 4000,
+        "h": 4200
+      },
+      "floor_polygon": [
+        {
+          "x": 26000,
+          "y": 30400
+        },
+        {
+          "x": 30000,
+          "y": 30400
+        },
+        {
+          "x": 30000,
+          "y": 34600
+        },
+        {
+          "x": 26000,
+          "y": 34600
+        }
+      ],
+      "adjacent": [
+        "i",
+        "d",
+        "n2"
+      ]
+    },
+    {
+      "id": "peristyle1",
+      "label": "Peristyle G",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 458.64,
+      "net_area_m2": 433.6,
+      "bbox": {
+        "x": 30000,
+        "y": 1900,
+        "w": 19600,
+        "h": 23400
+      },
+      "floor_polygon": [
+        {
+          "x": 30000,
+          "y": 1900
+        },
+        {
+          "x": 49600,
+          "y": 1900
+        },
+        {
+          "x": 49600,
+          "y": 25300
+        },
+        {
+          "x": 30000,
+          "y": 25300
+        }
+      ],
+      "adjacent": [
+        "dining_e",
+        "tablinum",
+        "dining_f",
+        "k",
+        "l",
+        "m",
+        "dining_j",
+        "exedra",
+        "dining_i",
+        "p",
+        "bedroom"
+      ]
+    },
+    {
+      "id": "m",
+      "label": "Room m",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 39.2,
+      "net_area_m2": 29.68,
+      "bbox": {
+        "x": 30000,
+        "y": 25300,
+        "w": 19600,
+        "h": 2000
+      },
+      "floor_polygon": [
+        {
+          "x": 30000,
+          "y": 25300
+        },
+        {
+          "x": 49600,
+          "y": 25300
+        },
+        {
+          "x": 49600,
+          "y": 27300
+        },
+        {
+          "x": 30000,
+          "y": 27300
+        }
+      ],
+      "adjacent": [
+        "d",
+        "peristyle1",
+        "n2",
+        "n",
+        "bath",
+        "kitchen",
+        "cellar",
+        "bedroom"
+      ]
+    },
+    {
+      "id": "n2",
+      "label": "n'",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 24.82,
+      "net_area_m2": 19.99,
+      "bbox": {
+        "x": 30000,
+        "y": 27300,
+        "w": 3400,
+        "h": 7300
+      },
+      "floor_polygon": [
+        {
+          "x": 30000,
+          "y": 27300
+        },
+        {
+          "x": 33400,
+          "y": 27300
+        },
+        {
+          "x": 33400,
+          "y": 34600
+        },
+        {
+          "x": 30000,
+          "y": 34600
+        }
+      ],
+      "adjacent": [
+        "d",
+        "d2",
+        "m",
+        "n"
+      ]
+    },
+    {
+      "id": "n",
+      "label": "n",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 16.06,
+      "net_area_m2": 11.86,
+      "bbox": {
+        "x": 33400,
+        "y": 27300,
+        "w": 2200,
+        "h": 7300
+      },
+      "floor_polygon": [
+        {
+          "x": 33400,
+          "y": 27300
+        },
+        {
+          "x": 35600,
+          "y": 27300
+        },
+        {
+          "x": 35600,
+          "y": 34600
+        },
+        {
+          "x": 33400,
+          "y": 34600
+        }
+      ],
+      "adjacent": [
+        "m",
+        "n2",
+        "bath",
+        "bath2"
+      ]
+    },
+    {
+      "id": "bath",
+      "label": "Bath",
+      "uses": [
+        "utility"
+      ],
+      "room_type": "Storage",
+      "area_m2": 11.1,
+      "net_area_m2": 8.29,
+      "bbox": {
+        "x": 35600,
+        "y": 27300,
+        "w": 3000,
+        "h": 3700
+      },
+      "floor_polygon": [
+        {
+          "x": 35600,
+          "y": 27300
+        },
+        {
+          "x": 38600,
+          "y": 27300
+        },
+        {
+          "x": 38600,
+          "y": 31000
+        },
+        {
+          "x": 35600,
+          "y": 31000
+        }
+      ],
+      "adjacent": [
+        "m",
+        "n",
+        "bath2",
+        "kitchen"
+      ]
+    },
+    {
+      "id": "bath2",
+      "label": "Bath",
+      "uses": [
+        "utility"
+      ],
+      "room_type": "Storage",
+      "area_m2": 10.8,
+      "net_area_m2": 7.84,
+      "bbox": {
+        "x": 35600,
+        "y": 31000,
+        "w": 3000,
+        "h": 3600
+      },
+      "floor_polygon": [
+        {
+          "x": 35600,
+          "y": 31000
+        },
+        {
+          "x": 38600,
+          "y": 31000
+        },
+        {
+          "x": 38600,
+          "y": 34600
+        },
+        {
+          "x": 35600,
+          "y": 34600
+        }
+      ],
+      "adjacent": [
+        "n",
+        "bath",
+        "kitchen"
+      ]
+    },
+    {
+      "id": "kitchen",
+      "label": "Kitchen",
+      "uses": [
+        "utility"
+      ],
+      "room_type": "Storage",
+      "area_m2": 65.7,
+      "net_area_m2": 57.93,
+      "bbox": {
+        "x": 38600,
+        "y": 27300,
+        "w": 9000,
+        "h": 7300
+      },
+      "floor_polygon": [
+        {
+          "x": 38600,
+          "y": 27300
+        },
+        {
+          "x": 47600,
+          "y": 27300
+        },
+        {
+          "x": 47600,
+          "y": 34600
+        },
+        {
+          "x": 38600,
+          "y": 34600
+        }
+      ],
+      "adjacent": [
+        "m",
+        "bath",
+        "bath2",
+        "cellar"
+      ]
+    },
+    {
+      "id": "cellar",
+      "label": "Wine cellar",
+      "uses": [
+        "storage"
+      ],
+      "room_type": "Storage",
+      "area_m2": 56.21,
+      "net_area_m2": 49.12,
+      "bbox": {
+        "x": 47600,
+        "y": 27300,
+        "w": 7700,
+        "h": 7300
+      },
+      "floor_polygon": [
+        {
+          "x": 47600,
+          "y": 27300
+        },
+        {
+          "x": 55300,
+          "y": 27300
+        },
+        {
+          "x": 55300,
+          "y": 34600
+        },
+        {
+          "x": 47600,
+          "y": 34600
+        }
+      ],
+      "adjacent": [
+        "m",
+        "kitchen",
+        "bedroom",
+        "peristyle2"
+      ]
+    },
+    {
+      "id": "dining_j",
+      "label": "Dining room",
+      "uses": [
+        "dining"
+      ],
+      "room_type": "DiningRoom",
+      "area_m2": 29.64,
+      "net_area_m2": 24.54,
+      "bbox": {
+        "x": 49600,
+        "y": 1900,
+        "w": 5700,
+        "h": 5200
+      },
+      "floor_polygon": [
+        {
+          "x": 49600,
+          "y": 1900
+        },
+        {
+          "x": 55300,
+          "y": 1900
+        },
+        {
+          "x": 55300,
+          "y": 7100
+        },
+        {
+          "x": 49600,
+          "y": 7100
+        }
+      ],
+      "adjacent": [
+        "peristyle1",
+        "exedra",
+        "peristyle2"
+      ]
+    },
+    {
+      "id": "exedra",
+      "label": "Exedra",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 44.46,
+      "net_area_m2": 38.59,
+      "bbox": {
+        "x": 49600,
+        "y": 7100,
+        "w": 5700,
+        "h": 7800
+      },
+      "floor_polygon": [
+        {
+          "x": 49600,
+          "y": 7100
+        },
+        {
+          "x": 55300,
+          "y": 7100
+        },
+        {
+          "x": 55300,
+          "y": 14900
+        },
+        {
+          "x": 49600,
+          "y": 14900
+        }
+      ],
+      "adjacent": [
+        "peristyle1",
+        "dining_j",
+        "dining_i",
+        "peristyle2"
+      ]
+    },
+    {
+      "id": "dining_i",
+      "label": "Dining room",
+      "uses": [
+        "hall"
+      ],
+      "room_type": "Entrance",
+      "area_m2": 34.77,
+      "net_area_m2": 29.66,
+      "bbox": {
+        "x": 49600,
+        "y": 14900,
+        "w": 5700,
+        "h": 6100
+      },
+      "floor_polygon": [
+        {
+          "x": 49600,
+          "y": 14900
+        },
+        {
+          "x": 55300,
+          "y": 14900
+        },
+        {
+          "x": 55300,
+          "y": 21000
+        },
+        {
+          "x": 49600,
+          "y": 21000
+        }
+      ],
+      "adjacent": [
+        "peristyle1",
+        "exedra",
+        "p",
+        "peristyle2"
+      ]
+    },
+    {
+      "id": "p",
+      "label": "Room p",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 13.11,
+      "net_area_m2": 9.71,
+      "bbox": {
+        "x": 49600,
+        "y": 21000,
+        "w": 5700,
+        "h": 2300
+      },
+      "floor_polygon": [
+        {
+          "x": 49600,
+          "y": 21000
+        },
+        {
+          "x": 55300,
+          "y": 21000
+        },
+        {
+          "x": 55300,
+          "y": 23300
+        },
+        {
+          "x": 49600,
+          "y": 23300
+        }
+      ],
+      "adjacent": [
+        "peristyle1",
+        "dining_i",
+        "bedroom",
+        "peristyle2"
+      ]
+    },
+    {
+      "id": "bedroom",
+      "label": "Bedroom",
+      "uses": [
+        "hall"
+      ],
+      "room_type": "Entrance",
+      "area_m2": 22.8,
+      "net_area_m2": 18.64,
+      "bbox": {
+        "x": 49600,
+        "y": 23300,
+        "w": 5700,
+        "h": 4000
+      },
+      "floor_polygon": [
+        {
+          "x": 49600,
+          "y": 23300
+        },
+        {
+          "x": 55300,
+          "y": 23300
+        },
+        {
+          "x": 55300,
+          "y": 27300
+        },
+        {
+          "x": 49600,
+          "y": 27300
+        }
+      ],
+      "adjacent": [
+        "peristyle1",
+        "m",
+        "cellar",
+        "p",
+        "peristyle2"
+      ]
+    },
+    {
+      "id": "w",
+      "label": "w",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 6.12,
+      "net_area_m2": 3.7,
+      "bbox": {
+        "x": 89900,
+        "y": 10200,
+        "w": 1800,
+        "h": 3400
+      },
+      "floor_polygon": [
+        {
+          "x": 89900,
+          "y": 10200
+        },
+        {
+          "x": 91700,
+          "y": 10200
+        },
+        {
+          "x": 91700,
+          "y": 13600
+        },
+        {
+          "x": 89900,
+          "y": 13600
+        }
+      ],
+      "adjacent": [
+        "niche",
+        "peristyle2"
+      ]
+    },
+    {
+      "id": "niche",
+      "label": "v",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 11.5,
+      "net_area_m2": 8.04,
+      "bbox": {
+        "x": 89900,
+        "y": 13600,
+        "w": 2300,
+        "h": 5000
+      },
+      "floor_polygon": [
+        {
+          "x": 89900,
+          "y": 13600
+        },
+        {
+          "x": 92200,
+          "y": 13600
+        },
+        {
+          "x": 92200,
+          "y": 18600
+        },
+        {
+          "x": 89900,
+          "y": 18600
+        }
+      ],
+      "adjacent": [
+        "w",
+        "u",
+        "peristyle2"
+      ]
+    },
+    {
+      "id": "u",
+      "label": "u",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 7.83,
+      "net_area_m2": 5.3,
+      "bbox": {
+        "x": 89900,
+        "y": 18600,
+        "w": 2700,
+        "h": 2900
+      },
+      "floor_polygon": [
+        {
+          "x": 89900,
+          "y": 18600
+        },
+        {
+          "x": 92600,
+          "y": 18600
+        },
+        {
+          "x": 92600,
+          "y": 21500
+        },
+        {
+          "x": 89900,
+          "y": 21500
+        }
+      ],
+      "adjacent": [
+        "niche",
+        "t",
+        "peristyle2"
+      ]
+    },
+    {
+      "id": "t",
+      "label": "t",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 10.5,
+      "net_area_m2": 7.53,
+      "bbox": {
+        "x": 89900,
+        "y": 21500,
+        "w": 3000,
+        "h": 3500
+      },
+      "floor_polygon": [
+        {
+          "x": 89900,
+          "y": 21500
+        },
+        {
+          "x": 92900,
+          "y": 21500
+        },
+        {
+          "x": 92900,
+          "y": 25000
+        },
+        {
+          "x": 89900,
+          "y": 25000
+        }
+      ],
+      "adjacent": [
+        "u",
+        "s",
+        "peristyle2"
+      ]
+    },
+    {
+      "id": "s",
+      "label": "s",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 8.58,
+      "net_area_m2": 5.94,
+      "bbox": {
+        "x": 89900,
+        "y": 25000,
+        "w": 3300,
+        "h": 2600
+      },
+      "floor_polygon": [
+        {
+          "x": 89900,
+          "y": 25000
+        },
+        {
+          "x": 93200,
+          "y": 25000
+        },
+        {
+          "x": 93200,
+          "y": 27600
+        },
+        {
+          "x": 89900,
+          "y": 27600
+        }
+      ],
+      "adjacent": [
+        "t",
+        "doorkeeper",
+        "peristyle2"
+      ]
+    },
+    {
+      "id": "doorkeeper",
+      "label": "Doorkeeper",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 10.8,
+      "net_area_m2": 7.82,
+      "bbox": {
+        "x": 89900,
+        "y": 27600,
+        "w": 3600,
+        "h": 3000
+      },
+      "floor_polygon": [
+        {
+          "x": 89900,
+          "y": 27600
+        },
+        {
+          "x": 93500,
+          "y": 27600
+        },
+        {
+          "x": 93500,
+          "y": 30600
+        },
+        {
+          "x": 89900,
+          "y": 30600
+        }
+      ],
+      "adjacent": [
+        "s",
+        "gardener",
+        "peristyle2"
+      ]
+    },
+    {
+      "id": "gardener",
+      "label": "Gardener",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 15.6,
+      "net_area_m2": 11.71,
+      "bbox": {
+        "x": 89900,
+        "y": 30600,
+        "w": 3900,
+        "h": 4000
+      },
+      "floor_polygon": [
+        {
+          "x": 89900,
+          "y": 30600
+        },
+        {
+          "x": 93800,
+          "y": 30600
+        },
+        {
+          "x": 93800,
+          "y": 34600
+        },
+        {
+          "x": 89900,
+          "y": 34600
+        }
+      ],
+      "adjacent": [
+        "doorkeeper",
+        "peristyle2"
+      ]
+    },
+    {
+      "id": "peristyle2",
+      "label": "Peristyle K",
+      "uses": [],
+      "room_type": "Room",
+      "area_m2": 1139.72,
+      "net_area_m2": 1094.77,
+      "bbox": {
+        "x": 55300,
+        "y": 1900,
+        "w": 35600,
+        "h": 32700
+      },
+      "floor_polygon": [
+        {
+          "x": 55300,
+          "y": 1900
+        },
+        {
+          "x": 90900,
+          "y": 1900
+        },
+        {
+          "x": 90900,
+          "y": 10200
+        },
+        {
+          "x": 89900,
+          "y": 10200
+        },
+        {
+          "x": 89900,
+          "y": 34600
+        },
+        {
+          "x": 55300,
+          "y": 34600
+        }
+      ],
+      "adjacent": [
+        "cellar",
+        "dining_j",
+        "exedra",
+        "dining_i",
+        "p",
+        "bedroom",
+        "w",
+        "niche",
+        "u",
+        "t",
+        "s",
+        "doorkeeper",
+        "gardener"
+      ]
+    }
+  ],
+  "doors": [],
+  "windows": [
+    {
+      "id": "window_1",
+      "room": "tablinum",
+      "width": 4000,
+      "facing": "N",
+      "facingPage": "E"
+    },
+    {
+      "id": "window_2",
+      "room": "dining_e",
+      "width": 1200,
+      "facing": "N",
+      "facingPage": "E"
+    },
+    {
+      "id": "window_3",
+      "room": "dining_f",
+      "width": 3000,
+      "facing": "N",
+      "facingPage": "E"
+    },
+    {
+      "id": "window_4",
+      "room": "ala_e",
+      "width": 1800,
+      "facing": "E",
+      "facingPage": "S"
+    },
+    {
+      "id": "window_5",
+      "room": "exedra",
+      "width": 6800,
+      "facing": "N",
+      "facingPage": "E"
+    },
+    {
+      "id": "window_6",
+      "room": "dining_j",
+      "width": 1000,
+      "facing": "N",
+      "facingPage": "E"
+    },
+    {
+      "id": "window_7",
+      "room": "dining_j",
+      "width": 1000,
+      "facing": "N",
+      "facingPage": "E"
+    }
+  ],
+  "openings": [
+    {
+      "id": "fauces|atrium:open",
+      "between": [
+        "fauces",
+        "atrium"
+      ],
+      "width": 2200
+    },
+    {
+      "id": "vestibule|tetra:open",
+      "between": [
+        "vestibule",
+        "tetra"
+      ],
+      "width": 1400
+    },
+    {
+      "id": "f1|atrium:open",
+      "between": [
+        "f1",
+        "atrium"
+      ],
+      "width": 1200
+    },
+    {
+      "id": "f2|atrium:open",
+      "between": [
+        "f2",
+        "atrium"
+      ],
+      "width": 1200
+    },
+    {
+      "id": "f3|atrium:open",
+      "between": [
+        "f3",
+        "atrium"
+      ],
+      "width": 1200
+    },
+    {
+      "id": "ala_w|atrium:open",
+      "between": [
+        "ala_w",
+        "atrium"
+      ],
+      "width": 2800
+    },
+    {
+      "id": "ala_w|dining_e:open",
+      "between": [
+        "ala_w",
+        "dining_e"
+      ],
+      "width": 1000
+    },
+    {
+      "id": "atrium|f4:open",
+      "between": [
+        "atrium",
+        "f4"
+      ],
+      "width": 1200
+    },
+    {
+      "id": "atrium|f5:open",
+      "between": [
+        "atrium",
+        "f5"
+      ],
+      "width": 1200
+    },
+    {
+      "id": "atrium|ala_e:open",
+      "between": [
+        "atrium",
+        "ala_e"
+      ],
+      "width": 2000
+    },
+    {
+      "id": "atrium|tablinum:open",
+      "between": [
+        "atrium",
+        "tablinum"
+      ],
+      "width": 4000
+    },
+    {
+      "id": "ala_c|tetra:open",
+      "between": [
+        "ala_c",
+        "tetra"
+      ],
+      "width": 3000
+    },
+    {
+      "id": "ala_e|dining_f:open",
+      "between": [
+        "ala_e",
+        "dining_f"
+      ],
+      "width": 1000
+    },
+    {
+      "id": "store|tetra:open",
+      "between": [
+        "store",
+        "tetra"
+      ],
+      "width": 1000
+    },
+    {
+      "id": "tetra|g:open",
+      "between": [
+        "tetra",
+        "g"
+      ],
+      "width": 1000
+    },
+    {
+      "id": "tetra|h2:open",
+      "between": [
+        "tetra",
+        "h2"
+      ],
+      "width": 1000
+    },
+    {
+      "id": "tetra|ala_c2:open",
+      "between": [
+        "tetra",
+        "ala_c2"
+      ],
+      "width": 2000
+    },
+    {
+      "id": "tetra|i:open",
+      "between": [
+        "tetra",
+        "i"
+      ],
+      "width": 1200
+    },
+    {
+      "id": "tetra|k:open",
+      "between": [
+        "tetra",
+        "k"
+      ],
+      "width": 1000
+    },
+    {
+      "id": "tetra|l:open",
+      "between": [
+        "tetra",
+        "l"
+      ],
+      "width": 1000
+    },
+    {
+      "id": "tetra|d:open",
+      "between": [
+        "tetra",
+        "d"
+      ],
+      "width": 1500
+    },
+    {
+      "id": "g|h:open",
+      "between": [
+        "g",
+        "h"
+      ],
+      "width": 1000
+    },
+    {
+      "id": "dining_e|peristyle1:open",
+      "between": [
+        "dining_e",
+        "peristyle1"
+      ],
+      "width": 1000
+    },
+    {
+      "id": "d|d2:open",
+      "between": [
+        "d",
+        "d2"
+      ],
+      "width": 1000
+    },
+    {
+      "id": "d|m:open",
+      "between": [
+        "d",
+        "m"
+      ],
+      "width": 1000
+    },
+    {
+      "id": "peristyle1|m:open",
+      "between": [
+        "peristyle1",
+        "m"
+      ],
+      "width": 4000
+    },
+    {
+      "id": "peristyle1|exedra:open",
+      "between": [
+        "peristyle1",
+        "exedra"
+      ],
+      "width": 4000
+    },
+    {
+      "id": "peristyle1|p:open",
+      "between": [
+        "peristyle1",
+        "p"
+      ],
+      "width": 1000
+    },
+    {
+      "id": "m|n2:open",
+      "between": [
+        "m",
+        "n2"
+      ],
+      "width": 1000
+    },
+    {
+      "id": "m|n:open",
+      "between": [
+        "m",
+        "n"
+      ],
+      "width": 900
+    },
+    {
+      "id": "m|bath:open",
+      "between": [
+        "m",
+        "bath"
+      ],
+      "width": 900
+    },
+    {
+      "id": "m|kitchen:open",
+      "between": [
+        "m",
+        "kitchen"
+      ],
+      "width": 1200
+    },
+    {
+      "id": "m|cellar:open",
+      "between": [
+        "m",
+        "cellar"
+      ],
+      "width": 1000
+    },
+    {
+      "id": "bath|bath2:open",
+      "between": [
+        "bath",
+        "bath2"
+      ],
+      "width": 900
+    },
+    {
+      "id": "cellar|peristyle2:open",
+      "between": [
+        "cellar",
+        "peristyle2"
+      ],
+      "width": 1500
+    },
+    {
+      "id": "dining_j|peristyle2:open",
+      "between": [
+        "dining_j",
+        "peristyle2"
+      ],
+      "width": 1000
+    },
+    {
+      "id": "dining_i|peristyle2:open",
+      "between": [
+        "dining_i",
+        "peristyle2"
+      ],
+      "width": 5000
+    },
+    {
+      "id": "bedroom|peristyle2:open",
+      "between": [
+        "bedroom",
+        "peristyle2"
+      ],
+      "width": 1000
+    },
+    {
+      "id": "w|niche:open",
+      "between": [
+        "w",
+        "niche"
+      ],
+      "width": 800
+    },
+    {
+      "id": "niche|peristyle2:open",
+      "between": [
+        "niche",
+        "peristyle2"
+      ],
+      "width": 3500
+    },
+    {
+      "id": "u|peristyle2:open",
+      "between": [
+        "u",
+        "peristyle2"
+      ],
+      "width": 1000
+    },
+    {
+      "id": "t|peristyle2:open",
+      "between": [
+        "t",
+        "peristyle2"
+      ],
+      "width": 1000
+    },
+    {
+      "id": "s|peristyle2:open",
+      "between": [
+        "s",
+        "peristyle2"
+      ],
+      "width": 1200
+    },
+    {
+      "id": "doorkeeper|peristyle2:open",
+      "between": [
+        "doorkeeper",
+        "peristyle2"
+      ],
+      "width": 1000
+    },
+    {
+      "id": "gardener|peristyle2:open",
+      "between": [
+        "gardener",
+        "peristyle2"
+      ],
+      "width": 1000
+    },
+    {
+      "id": "main_door",
+      "between": [
+        "exterior",
+        "fauces"
+      ],
+      "width": 2000,
+      "relation": "on fauces.left at center"
+    },
+    {
+      "id": "side_door",
+      "between": [
+        "exterior",
+        "vestibule"
+      ],
+      "width": 1200,
+      "relation": "on vestibule.left at center"
+    },
+    {
+      "id": "rear_door",
+      "between": [
+        "exterior",
+        "s"
+      ],
+      "width": 1400,
+      "relation": "on s.right at center"
+    },
+    {
+      "id": "opening_4",
+      "between": [
+        "exterior",
+        "shop1"
+      ],
+      "width": 3600,
+      "relation": "on shop1.left at center"
+    },
+    {
+      "id": "opening_5",
+      "between": [
+        "exterior",
+        "shop2"
+      ],
+      "width": 3200,
+      "relation": "on shop2.left at center"
+    },
+    {
+      "id": "opening_6",
+      "between": [
+        "exterior",
+        "shop3"
+      ],
+      "width": 3200,
+      "relation": "on shop3.left at center"
+    },
+    {
+      "id": "opening_7",
+      "between": [
+        "exterior",
+        "shop4"
+      ],
+      "width": 3200,
+      "relation": "on shop4.left at center"
+    }
+  ],
+  "furniture": [],
+  "derived_walls": [
+    {
+      "from": "rooms",
+      "name": "exterior"
+    },
+    {
+      "from": "rooms",
+      "name": "shop1|fauces",
+      "between": [
+        "shop1",
+        "fauces"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "shop1|f1",
+      "between": [
+        "shop1",
+        "f1"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "shop1|atrium",
+      "between": [
+        "shop1",
+        "atrium"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "fauces|shop2",
+      "between": [
+        "fauces",
+        "shop2"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "fauces|atrium",
+      "between": [
+        "fauces",
+        "atrium"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "shop2|shop3",
+      "between": [
+        "shop2",
+        "shop3"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "shop2|atrium",
+      "between": [
+        "shop2",
+        "atrium"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "shop2|f4",
+      "between": [
+        "shop2",
+        "f4"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "shop3|vestibule",
+      "between": [
+        "shop3",
+        "vestibule"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "shop3|f4",
+      "between": [
+        "shop3",
+        "f4"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "shop3|store",
+      "between": [
+        "shop3",
+        "store"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "vestibule|shop4",
+      "between": [
+        "vestibule",
+        "shop4"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "vestibule|store",
+      "between": [
+        "vestibule",
+        "store"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "vestibule|tetra",
+      "between": [
+        "vestibule",
+        "tetra"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "vestibule|g",
+      "between": [
+        "vestibule",
+        "g"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "shop4|g",
+      "between": [
+        "shop4",
+        "g"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "shop4|h",
+      "between": [
+        "shop4",
+        "h"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "f1|f2",
+      "between": [
+        "f1",
+        "f2"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "f1|atrium",
+      "between": [
+        "f1",
+        "atrium"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "f2|f3",
+      "between": [
+        "f2",
+        "f3"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "f2|atrium",
+      "between": [
+        "f2",
+        "atrium"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "f3|ala_w",
+      "between": [
+        "f3",
+        "ala_w"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "f3|atrium",
+      "between": [
+        "f3",
+        "atrium"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "ala_w|atrium",
+      "between": [
+        "ala_w",
+        "atrium"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "ala_w|dining_e",
+      "between": [
+        "ala_w",
+        "dining_e"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "atrium|f4",
+      "between": [
+        "atrium",
+        "f4"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "atrium|f5",
+      "between": [
+        "atrium",
+        "f5"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "atrium|ala_c",
+      "between": [
+        "atrium",
+        "ala_c"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "atrium|ala_e",
+      "between": [
+        "atrium",
+        "ala_e"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "atrium|dining_e",
+      "between": [
+        "atrium",
+        "dining_e"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "atrium|tablinum",
+      "between": [
+        "atrium",
+        "tablinum"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "atrium|dining_f",
+      "between": [
+        "atrium",
+        "dining_f"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "f4|f5",
+      "between": [
+        "f4",
+        "f5"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "f4|store",
+      "between": [
+        "f4",
+        "store"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "f5|ala_c",
+      "between": [
+        "f5",
+        "ala_c"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "f5|tetra",
+      "between": [
+        "f5",
+        "tetra"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "ala_c|ala_e",
+      "between": [
+        "ala_c",
+        "ala_e"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "ala_c|tetra",
+      "between": [
+        "ala_c",
+        "tetra"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "ala_e|tetra",
+      "between": [
+        "ala_e",
+        "tetra"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "ala_e|dining_f",
+      "between": [
+        "ala_e",
+        "dining_f"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "store|tetra",
+      "between": [
+        "store",
+        "tetra"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "tetra|g",
+      "between": [
+        "tetra",
+        "g"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "tetra|h2",
+      "between": [
+        "tetra",
+        "h2"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "tetra|ala_c2",
+      "between": [
+        "tetra",
+        "ala_c2"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "tetra|i",
+      "between": [
+        "tetra",
+        "i"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "tetra|k",
+      "between": [
+        "tetra",
+        "k"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "tetra|l",
+      "between": [
+        "tetra",
+        "l"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "tetra|d",
+      "between": [
+        "tetra",
+        "d"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "g|h",
+      "between": [
+        "g",
+        "h"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "h|h2",
+      "between": [
+        "h",
+        "h2"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "h2|ala_c2",
+      "between": [
+        "h2",
+        "ala_c2"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "ala_c2|i",
+      "between": [
+        "ala_c2",
+        "i"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "i|d",
+      "between": [
+        "i",
+        "d"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "i|d2",
+      "between": [
+        "i",
+        "d2"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "dining_e|tablinum",
+      "between": [
+        "dining_e",
+        "tablinum"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "dining_e|peristyle1",
+      "between": [
+        "dining_e",
+        "peristyle1"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "tablinum|dining_f",
+      "between": [
+        "tablinum",
+        "dining_f"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "tablinum|peristyle1",
+      "between": [
+        "tablinum",
+        "peristyle1"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "dining_f|k",
+      "between": [
+        "dining_f",
+        "k"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "dining_f|peristyle1",
+      "between": [
+        "dining_f",
+        "peristyle1"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "k|l",
+      "between": [
+        "k",
+        "l"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "k|peristyle1",
+      "between": [
+        "k",
+        "peristyle1"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "l|d",
+      "between": [
+        "l",
+        "d"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "l|peristyle1",
+      "between": [
+        "l",
+        "peristyle1"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "d|d2",
+      "between": [
+        "d",
+        "d2"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "d|m",
+      "between": [
+        "d",
+        "m"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "d|n2",
+      "between": [
+        "d",
+        "n2"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "d2|n2",
+      "between": [
+        "d2",
+        "n2"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "peristyle1|m",
+      "between": [
+        "peristyle1",
+        "m"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "peristyle1|dining_j",
+      "between": [
+        "peristyle1",
+        "dining_j"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "peristyle1|exedra",
+      "between": [
+        "peristyle1",
+        "exedra"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "peristyle1|dining_i",
+      "between": [
+        "peristyle1",
+        "dining_i"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "peristyle1|p",
+      "between": [
+        "peristyle1",
+        "p"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "peristyle1|bedroom",
+      "between": [
+        "peristyle1",
+        "bedroom"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "m|n2",
+      "between": [
+        "m",
+        "n2"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "m|n",
+      "between": [
+        "m",
+        "n"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "m|bath",
+      "between": [
+        "m",
+        "bath"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "m|kitchen",
+      "between": [
+        "m",
+        "kitchen"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "m|cellar",
+      "between": [
+        "m",
+        "cellar"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "m|bedroom",
+      "between": [
+        "m",
+        "bedroom"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "n2|n",
+      "between": [
+        "n2",
+        "n"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "n|bath",
+      "between": [
+        "n",
+        "bath"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "n|bath2",
+      "between": [
+        "n",
+        "bath2"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "bath|bath2",
+      "between": [
+        "bath",
+        "bath2"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "bath|kitchen",
+      "between": [
+        "bath",
+        "kitchen"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "bath2|kitchen",
+      "between": [
+        "bath2",
+        "kitchen"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "kitchen|cellar",
+      "between": [
+        "kitchen",
+        "cellar"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "cellar|bedroom",
+      "between": [
+        "cellar",
+        "bedroom"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "cellar|peristyle2",
+      "between": [
+        "cellar",
+        "peristyle2"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "dining_j|exedra",
+      "between": [
+        "dining_j",
+        "exedra"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "dining_j|peristyle2",
+      "between": [
+        "dining_j",
+        "peristyle2"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "exedra|dining_i",
+      "between": [
+        "exedra",
+        "dining_i"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "exedra|peristyle2",
+      "between": [
+        "exedra",
+        "peristyle2"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "dining_i|p",
+      "between": [
+        "dining_i",
+        "p"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "dining_i|peristyle2",
+      "between": [
+        "dining_i",
+        "peristyle2"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "p|bedroom",
+      "between": [
+        "p",
+        "bedroom"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "p|peristyle2",
+      "between": [
+        "p",
+        "peristyle2"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "bedroom|peristyle2",
+      "between": [
+        "bedroom",
+        "peristyle2"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "w|niche",
+      "between": [
+        "w",
+        "niche"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "w|peristyle2",
+      "between": [
+        "w",
+        "peristyle2"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "w|peristyle2#2",
+      "between": [
+        "w",
+        "peristyle2"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "niche|u",
+      "between": [
+        "niche",
+        "u"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "niche|peristyle2",
+      "between": [
+        "niche",
+        "peristyle2"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "u|t",
+      "between": [
+        "u",
+        "t"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "u|peristyle2",
+      "between": [
+        "u",
+        "peristyle2"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "t|s",
+      "between": [
+        "t",
+        "s"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "t|peristyle2",
+      "between": [
+        "t",
+        "peristyle2"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "s|doorkeeper",
+      "between": [
+        "s",
+        "doorkeeper"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "s|peristyle2",
+      "between": [
+        "s",
+        "peristyle2"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "doorkeeper|gardener",
+      "between": [
+        "doorkeeper",
+        "gardener"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "doorkeeper|peristyle2",
+      "between": [
+        "doorkeeper",
+        "peristyle2"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "gardener|peristyle2",
+      "between": [
+        "gardener",
+        "peristyle2"
+      ]
+    }
+  ],
+  "access": {
+    "entrances": [
+      "main_door",
+      "side_door",
+      "rear_door",
+      "opening_4",
+      "opening_5",
+      "opening_6",
+      "opening_7"
+    ],
+    "hasEntrance": true,
+    "edges": [
+      {
+        "doorId": "fauces|atrium:open",
+        "kind": "opening",
+        "between": [
+          "fauces",
+          "atrium"
+        ],
+        "nominalWidth": 2200,
+        "estimatedClearWidth": 2200,
+        "hostCategory": "partition",
+        "hostWallId": "fauces|atrium",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "vestibule|tetra:open",
+        "kind": "opening",
+        "between": [
+          "vestibule",
+          "tetra"
+        ],
+        "nominalWidth": 1400,
+        "estimatedClearWidth": 1400,
+        "hostCategory": "partition",
+        "hostWallId": "vestibule|tetra",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "f1|atrium:open",
+        "kind": "opening",
+        "between": [
+          "f1",
+          "atrium"
+        ],
+        "nominalWidth": 1200,
+        "estimatedClearWidth": 1200,
+        "hostCategory": "partition",
+        "hostWallId": "f1|atrium",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "f2|atrium:open",
+        "kind": "opening",
+        "between": [
+          "f2",
+          "atrium"
+        ],
+        "nominalWidth": 1200,
+        "estimatedClearWidth": 1200,
+        "hostCategory": "partition",
+        "hostWallId": "f2|atrium",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "f3|atrium:open",
+        "kind": "opening",
+        "between": [
+          "f3",
+          "atrium"
+        ],
+        "nominalWidth": 1200,
+        "estimatedClearWidth": 1200,
+        "hostCategory": "partition",
+        "hostWallId": "f3|atrium",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "ala_w|atrium:open",
+        "kind": "opening",
+        "between": [
+          "ala_w",
+          "atrium"
+        ],
+        "nominalWidth": 2800,
+        "estimatedClearWidth": 2800,
+        "hostCategory": "partition",
+        "hostWallId": "ala_w|atrium",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "ala_w|dining_e:open",
+        "kind": "opening",
+        "between": [
+          "ala_w",
+          "dining_e"
+        ],
+        "nominalWidth": 1000,
+        "estimatedClearWidth": 1000,
+        "hostCategory": "partition",
+        "hostWallId": "ala_w|dining_e",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "atrium|f4:open",
+        "kind": "opening",
+        "between": [
+          "atrium",
+          "f4"
+        ],
+        "nominalWidth": 1200,
+        "estimatedClearWidth": 1200,
+        "hostCategory": "partition",
+        "hostWallId": "atrium|f4",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "atrium|f5:open",
+        "kind": "opening",
+        "between": [
+          "atrium",
+          "f5"
+        ],
+        "nominalWidth": 1200,
+        "estimatedClearWidth": 1200,
+        "hostCategory": "partition",
+        "hostWallId": "atrium|f5",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "atrium|ala_e:open",
+        "kind": "opening",
+        "between": [
+          "atrium",
+          "ala_e"
+        ],
+        "nominalWidth": 2000,
+        "estimatedClearWidth": 2000,
+        "hostCategory": "partition",
+        "hostWallId": "atrium|ala_e",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "atrium|tablinum:open",
+        "kind": "opening",
+        "between": [
+          "atrium",
+          "tablinum"
+        ],
+        "nominalWidth": 4000,
+        "estimatedClearWidth": 4000,
+        "hostCategory": "partition",
+        "hostWallId": "atrium|tablinum",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "ala_c|tetra:open",
+        "kind": "opening",
+        "between": [
+          "ala_c",
+          "tetra"
+        ],
+        "nominalWidth": 3000,
+        "estimatedClearWidth": 3000,
+        "hostCategory": "partition",
+        "hostWallId": "ala_c|tetra",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "ala_e|dining_f:open",
+        "kind": "opening",
+        "between": [
+          "ala_e",
+          "dining_f"
+        ],
+        "nominalWidth": 1000,
+        "estimatedClearWidth": 1000,
+        "hostCategory": "partition",
+        "hostWallId": "ala_e|dining_f",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "store|tetra:open",
+        "kind": "opening",
+        "between": [
+          "store",
+          "tetra"
+        ],
+        "nominalWidth": 1000,
+        "estimatedClearWidth": 1000,
+        "hostCategory": "partition",
+        "hostWallId": "store|tetra",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "tetra|g:open",
+        "kind": "opening",
+        "between": [
+          "tetra",
+          "g"
+        ],
+        "nominalWidth": 1000,
+        "estimatedClearWidth": 1000,
+        "hostCategory": "partition",
+        "hostWallId": "tetra|g",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "tetra|h2:open",
+        "kind": "opening",
+        "between": [
+          "tetra",
+          "h2"
+        ],
+        "nominalWidth": 1000,
+        "estimatedClearWidth": 1000,
+        "hostCategory": "partition",
+        "hostWallId": "tetra|h2",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "tetra|ala_c2:open",
+        "kind": "opening",
+        "between": [
+          "tetra",
+          "ala_c2"
+        ],
+        "nominalWidth": 2000,
+        "estimatedClearWidth": 2000,
+        "hostCategory": "partition",
+        "hostWallId": "tetra|ala_c2",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "tetra|i:open",
+        "kind": "opening",
+        "between": [
+          "tetra",
+          "i"
+        ],
+        "nominalWidth": 1200,
+        "estimatedClearWidth": 1200,
+        "hostCategory": "partition",
+        "hostWallId": "tetra|i",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "tetra|k:open",
+        "kind": "opening",
+        "between": [
+          "tetra",
+          "k"
+        ],
+        "nominalWidth": 1000,
+        "estimatedClearWidth": 1000,
+        "hostCategory": "partition",
+        "hostWallId": "tetra|k",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "tetra|l:open",
+        "kind": "opening",
+        "between": [
+          "tetra",
+          "l"
+        ],
+        "nominalWidth": 1000,
+        "estimatedClearWidth": 1000,
+        "hostCategory": "partition",
+        "hostWallId": "tetra|l",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "tetra|d:open",
+        "kind": "opening",
+        "between": [
+          "tetra",
+          "d"
+        ],
+        "nominalWidth": 1500,
+        "estimatedClearWidth": 1500,
+        "hostCategory": "partition",
+        "hostWallId": "tetra|d",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "g|h:open",
+        "kind": "opening",
+        "between": [
+          "g",
+          "h"
+        ],
+        "nominalWidth": 1000,
+        "estimatedClearWidth": 1000,
+        "hostCategory": "partition",
+        "hostWallId": "g|h",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "dining_e|peristyle1:open",
+        "kind": "opening",
+        "between": [
+          "dining_e",
+          "peristyle1"
+        ],
+        "nominalWidth": 1000,
+        "estimatedClearWidth": 1000,
+        "hostCategory": "partition",
+        "hostWallId": "dining_e|peristyle1",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d|d2:open",
+        "kind": "opening",
+        "between": [
+          "d",
+          "d2"
+        ],
+        "nominalWidth": 1000,
+        "estimatedClearWidth": 1000,
+        "hostCategory": "partition",
+        "hostWallId": "d|d2",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d|m:open",
+        "kind": "opening",
+        "between": [
+          "d",
+          "m"
+        ],
+        "nominalWidth": 1000,
+        "estimatedClearWidth": 1000,
+        "hostCategory": "partition",
+        "hostWallId": "d|m",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "peristyle1|m:open",
+        "kind": "opening",
+        "between": [
+          "peristyle1",
+          "m"
+        ],
+        "nominalWidth": 4000,
+        "estimatedClearWidth": 4000,
+        "hostCategory": "partition",
+        "hostWallId": "peristyle1|m",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "peristyle1|exedra:open",
+        "kind": "opening",
+        "between": [
+          "peristyle1",
+          "exedra"
+        ],
+        "nominalWidth": 4000,
+        "estimatedClearWidth": 4000,
+        "hostCategory": "partition",
+        "hostWallId": "peristyle1|exedra",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "peristyle1|p:open",
+        "kind": "opening",
+        "between": [
+          "peristyle1",
+          "p"
+        ],
+        "nominalWidth": 1000,
+        "estimatedClearWidth": 1000,
+        "hostCategory": "partition",
+        "hostWallId": "peristyle1|p",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "m|n2:open",
+        "kind": "opening",
+        "between": [
+          "m",
+          "n2"
+        ],
+        "nominalWidth": 1000,
+        "estimatedClearWidth": 1000,
+        "hostCategory": "partition",
+        "hostWallId": "m|n2",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "m|n:open",
+        "kind": "opening",
+        "between": [
+          "m",
+          "n"
+        ],
+        "nominalWidth": 900,
+        "estimatedClearWidth": 900,
+        "hostCategory": "partition",
+        "hostWallId": "m|n",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "m|bath:open",
+        "kind": "opening",
+        "between": [
+          "m",
+          "bath"
+        ],
+        "nominalWidth": 900,
+        "estimatedClearWidth": 900,
+        "hostCategory": "partition",
+        "hostWallId": "m|bath",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "m|kitchen:open",
+        "kind": "opening",
+        "between": [
+          "m",
+          "kitchen"
+        ],
+        "nominalWidth": 1200,
+        "estimatedClearWidth": 1200,
+        "hostCategory": "partition",
+        "hostWallId": "m|kitchen",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "m|cellar:open",
+        "kind": "opening",
+        "between": [
+          "m",
+          "cellar"
+        ],
+        "nominalWidth": 1000,
+        "estimatedClearWidth": 1000,
+        "hostCategory": "partition",
+        "hostWallId": "m|cellar",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "bath|bath2:open",
+        "kind": "opening",
+        "between": [
+          "bath",
+          "bath2"
+        ],
+        "nominalWidth": 900,
+        "estimatedClearWidth": 900,
+        "hostCategory": "partition",
+        "hostWallId": "bath|bath2",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "cellar|peristyle2:open",
+        "kind": "opening",
+        "between": [
+          "cellar",
+          "peristyle2"
+        ],
+        "nominalWidth": 1500,
+        "estimatedClearWidth": 1500,
+        "hostCategory": "partition",
+        "hostWallId": "cellar|peristyle2",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "dining_j|peristyle2:open",
+        "kind": "opening",
+        "between": [
+          "dining_j",
+          "peristyle2"
+        ],
+        "nominalWidth": 1000,
+        "estimatedClearWidth": 1000,
+        "hostCategory": "partition",
+        "hostWallId": "dining_j|peristyle2",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "dining_i|peristyle2:open",
+        "kind": "opening",
+        "between": [
+          "dining_i",
+          "peristyle2"
+        ],
+        "nominalWidth": 5000,
+        "estimatedClearWidth": 5000,
+        "hostCategory": "partition",
+        "hostWallId": "dining_i|peristyle2",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "bedroom|peristyle2:open",
+        "kind": "opening",
+        "between": [
+          "bedroom",
+          "peristyle2"
+        ],
+        "nominalWidth": 1000,
+        "estimatedClearWidth": 1000,
+        "hostCategory": "partition",
+        "hostWallId": "bedroom|peristyle2",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "w|niche:open",
+        "kind": "opening",
+        "between": [
+          "w",
+          "niche"
+        ],
+        "nominalWidth": 800,
+        "estimatedClearWidth": 800,
+        "hostCategory": "partition",
+        "hostWallId": "w|niche",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "niche|peristyle2:open",
+        "kind": "opening",
+        "between": [
+          "niche",
+          "peristyle2"
+        ],
+        "nominalWidth": 3500,
+        "estimatedClearWidth": 3500,
+        "hostCategory": "partition",
+        "hostWallId": "niche|peristyle2",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "u|peristyle2:open",
+        "kind": "opening",
+        "between": [
+          "u",
+          "peristyle2"
+        ],
+        "nominalWidth": 1000,
+        "estimatedClearWidth": 1000,
+        "hostCategory": "partition",
+        "hostWallId": "u|peristyle2",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "t|peristyle2:open",
+        "kind": "opening",
+        "between": [
+          "t",
+          "peristyle2"
+        ],
+        "nominalWidth": 1000,
+        "estimatedClearWidth": 1000,
+        "hostCategory": "partition",
+        "hostWallId": "t|peristyle2",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "s|peristyle2:open",
+        "kind": "opening",
+        "between": [
+          "s",
+          "peristyle2"
+        ],
+        "nominalWidth": 1200,
+        "estimatedClearWidth": 1200,
+        "hostCategory": "partition",
+        "hostWallId": "s|peristyle2",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "doorkeeper|peristyle2:open",
+        "kind": "opening",
+        "between": [
+          "doorkeeper",
+          "peristyle2"
+        ],
+        "nominalWidth": 1000,
+        "estimatedClearWidth": 1000,
+        "hostCategory": "partition",
+        "hostWallId": "doorkeeper|peristyle2",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "gardener|peristyle2:open",
+        "kind": "opening",
+        "between": [
+          "gardener",
+          "peristyle2"
+        ],
+        "nominalWidth": 1000,
+        "estimatedClearWidth": 1000,
+        "hostCategory": "partition",
+        "hostWallId": "gardener|peristyle2",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "main_door",
+        "kind": "opening",
+        "between": [
+          "exterior",
+          "fauces"
+        ],
+        "nominalWidth": 2000,
+        "estimatedClearWidth": 2000,
+        "hostCategory": "exterior",
+        "hostWallId": "exterior",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "side_door",
+        "kind": "opening",
+        "between": [
+          "exterior",
+          "vestibule"
+        ],
+        "nominalWidth": 1200,
+        "estimatedClearWidth": 1200,
+        "hostCategory": "exterior",
+        "hostWallId": "exterior",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "rear_door",
+        "kind": "opening",
+        "between": [
+          "exterior",
+          "s"
+        ],
+        "nominalWidth": 1400,
+        "estimatedClearWidth": 1400,
+        "hostCategory": "exterior",
+        "hostWallId": "exterior",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "opening_4",
+        "kind": "opening",
+        "between": [
+          "exterior",
+          "shop1"
+        ],
+        "nominalWidth": 3600,
+        "estimatedClearWidth": 3600,
+        "hostCategory": "exterior",
+        "hostWallId": "exterior",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "opening_5",
+        "kind": "opening",
+        "between": [
+          "exterior",
+          "shop2"
+        ],
+        "nominalWidth": 3200,
+        "estimatedClearWidth": 3200,
+        "hostCategory": "exterior",
+        "hostWallId": "exterior",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "opening_6",
+        "kind": "opening",
+        "between": [
+          "exterior",
+          "shop3"
+        ],
+        "nominalWidth": 3200,
+        "estimatedClearWidth": 3200,
+        "hostCategory": "exterior",
+        "hostWallId": "exterior",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "opening_7",
+        "kind": "opening",
+        "between": [
+          "exterior",
+          "shop4"
+        ],
+        "nominalWidth": 3200,
+        "estimatedClearWidth": 3200,
+        "hostCategory": "exterior",
+        "hostWallId": "exterior",
+        "exterior": true,
+        "ambiguous": false
+      }
+    ],
+    "rooms": [
+      {
+        "id": "shop1",
+        "depthFromEntrance": 1,
+        "reachable": true,
+        "bottleneckClearWidth": 3600
+      },
+      {
+        "id": "fauces",
+        "depthFromEntrance": 1,
+        "reachable": true,
+        "bottleneckClearWidth": 2000
+      },
+      {
+        "id": "shop2",
+        "depthFromEntrance": 1,
+        "reachable": true,
+        "bottleneckClearWidth": 3200
+      },
+      {
+        "id": "shop3",
+        "depthFromEntrance": 1,
+        "reachable": true,
+        "bottleneckClearWidth": 3200
+      },
+      {
+        "id": "vestibule",
+        "depthFromEntrance": 1,
+        "reachable": true,
+        "bottleneckClearWidth": 1200
+      },
+      {
+        "id": "shop4",
+        "depthFromEntrance": 1,
+        "reachable": true,
+        "bottleneckClearWidth": 3200
+      },
+      {
+        "id": "f1",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 1200
+      },
+      {
+        "id": "f2",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 1200
+      },
+      {
+        "id": "f3",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 1200
+      },
+      {
+        "id": "ala_w",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 2000
+      },
+      {
+        "id": "atrium",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 2000
+      },
+      {
+        "id": "f4",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 1200
+      },
+      {
+        "id": "f5",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 1200
+      },
+      {
+        "id": "ala_c",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 1200
+      },
+      {
+        "id": "ala_e",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 2000
+      },
+      {
+        "id": "store",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 1000
+      },
+      {
+        "id": "tetra",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 1200
+      },
+      {
+        "id": "g",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 1000
+      },
+      {
+        "id": "h",
+        "depthFromEntrance": 4,
+        "reachable": true,
+        "bottleneckClearWidth": 1000
+      },
+      {
+        "id": "h2",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 1000
+      },
+      {
+        "id": "ala_c2",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 1200
+      },
+      {
+        "id": "i",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 1200
+      },
+      {
+        "id": "dining_e",
+        "depthFromEntrance": 4,
+        "reachable": true,
+        "bottleneckClearWidth": 1000
+      },
+      {
+        "id": "tablinum",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 2000
+      },
+      {
+        "id": "dining_f",
+        "depthFromEntrance": 4,
+        "reachable": true,
+        "bottleneckClearWidth": 1000
+      },
+      {
+        "id": "k",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 1000
+      },
+      {
+        "id": "l",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 1000
+      },
+      {
+        "id": "d",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 1200
+      },
+      {
+        "id": "d2",
+        "depthFromEntrance": 4,
+        "reachable": true,
+        "bottleneckClearWidth": 1000
+      },
+      {
+        "id": "peristyle1",
+        "depthFromEntrance": 5,
+        "reachable": true,
+        "bottleneckClearWidth": 1000
+      },
+      {
+        "id": "m",
+        "depthFromEntrance": 4,
+        "reachable": true,
+        "bottleneckClearWidth": 1000
+      },
+      {
+        "id": "n2",
+        "depthFromEntrance": 5,
+        "reachable": true,
+        "bottleneckClearWidth": 1000
+      },
+      {
+        "id": "n",
+        "depthFromEntrance": 5,
+        "reachable": true,
+        "bottleneckClearWidth": 900
+      },
+      {
+        "id": "bath",
+        "depthFromEntrance": 5,
+        "reachable": true,
+        "bottleneckClearWidth": 900
+      },
+      {
+        "id": "bath2",
+        "depthFromEntrance": 6,
+        "reachable": true,
+        "bottleneckClearWidth": 900
+      },
+      {
+        "id": "kitchen",
+        "depthFromEntrance": 5,
+        "reachable": true,
+        "bottleneckClearWidth": 1000
+      },
+      {
+        "id": "cellar",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 1200
+      },
+      {
+        "id": "dining_j",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 1000
+      },
+      {
+        "id": "exedra",
+        "depthFromEntrance": 6,
+        "reachable": true,
+        "bottleneckClearWidth": 1000
+      },
+      {
+        "id": "dining_i",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 1200
+      },
+      {
+        "id": "p",
+        "depthFromEntrance": 6,
+        "reachable": true,
+        "bottleneckClearWidth": 1000
+      },
+      {
+        "id": "bedroom",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 1000
+      },
+      {
+        "id": "w",
+        "depthFromEntrance": 4,
+        "reachable": true,
+        "bottleneckClearWidth": 800
+      },
+      {
+        "id": "niche",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 1200
+      },
+      {
+        "id": "u",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 1000
+      },
+      {
+        "id": "t",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 1000
+      },
+      {
+        "id": "s",
+        "depthFromEntrance": 1,
+        "reachable": true,
+        "bottleneckClearWidth": 1400
+      },
+      {
+        "id": "doorkeeper",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 1000
+      },
+      {
+        "id": "gardener",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 1000
+      },
+      {
+        "id": "peristyle2",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 1200
+      }
+    ],
+    "mainEntrance": {
+      "door": null,
+      "basis": "no-candidate",
+      "candidates": []
+    }
+  },
+  "circulation": {
+    "entranceId": "main_door",
+    "cellSizeMm": 110,
+    "bodyRadiusMm": 300,
+    "rooms": [
+      {
+        "roomId": "shop1",
+        "walkDistanceMm": 3190,
+        "bottleneckClearWidthMm": 3600,
+        "detourRatio": 1,
+        "entranceId": "opening_4"
+      },
+      {
+        "roomId": "fauces",
+        "walkDistanceMm": 2860,
+        "bottleneckClearWidthMm": 2000,
+        "detourRatio": 1,
+        "entranceId": "main_door"
+      },
+      {
+        "roomId": "shop2",
+        "walkDistanceMm": 2640,
+        "bottleneckClearWidthMm": 3200,
+        "detourRatio": 1,
+        "entranceId": "opening_5"
+      },
+      {
+        "roomId": "shop3",
+        "walkDistanceMm": 2310,
+        "bottleneckClearWidthMm": 3200,
+        "detourRatio": 1,
+        "entranceId": "opening_6"
+      },
+      {
+        "roomId": "vestibule",
+        "walkDistanceMm": 3850,
+        "bottleneckClearWidthMm": 1200,
+        "detourRatio": 1,
+        "entranceId": "side_door"
+      },
+      {
+        "roomId": "shop4",
+        "walkDistanceMm": 1760,
+        "bottleneckClearWidthMm": 3200,
+        "detourRatio": 1,
+        "entranceId": "opening_7"
+      },
+      {
+        "roomId": "f1",
+        "walkDistanceMm": 14410,
+        "bottleneckClearWidthMm": 1200,
+        "detourRatio": 1.41,
+        "entranceId": "main_door"
+      },
+      {
+        "roomId": "f2",
+        "walkDistanceMm": 18040,
+        "bottleneckClearWidthMm": 1200,
+        "detourRatio": 1.36,
+        "entranceId": "main_door"
+      },
+      {
+        "roomId": "f3",
+        "walkDistanceMm": 21780,
+        "bottleneckClearWidthMm": 1200,
+        "detourRatio": 1.31,
+        "entranceId": "main_door"
+      },
+      {
+        "roomId": "ala_w",
+        "walkDistanceMm": 25520,
+        "bottleneckClearWidthMm": 2000,
+        "detourRatio": 1.27,
+        "entranceId": "main_door"
+      },
+      {
+        "roomId": "atrium",
+        "walkDistanceMm": 13750,
+        "bottleneckClearWidthMm": 2000,
+        "detourRatio": 1.02,
+        "entranceId": "main_door"
+      },
+      {
+        "roomId": "f4",
+        "walkDistanceMm": 15070,
+        "bottleneckClearWidthMm": 1200,
+        "detourRatio": 1.41,
+        "entranceId": "main_door"
+      },
+      {
+        "roomId": "f5",
+        "walkDistanceMm": 18920,
+        "bottleneckClearWidthMm": 1200,
+        "detourRatio": 1.37,
+        "entranceId": "main_door"
+      },
+      {
+        "roomId": "ala_c",
+        "walkDistanceMm": 21670,
+        "bottleneckClearWidthMm": 1200,
+        "detourRatio": 1.35,
+        "entranceId": "side_door"
+      },
+      {
+        "roomId": "ala_e",
+        "walkDistanceMm": 26510,
+        "bottleneckClearWidthMm": 2000,
+        "detourRatio": 1.28,
+        "entranceId": "main_door"
+      },
+      {
+        "roomId": "store",
+        "walkDistanceMm": 13640,
+        "bottleneckClearWidthMm": 1000,
+        "detourRatio": 1.94,
+        "entranceId": "side_door"
+      },
+      {
+        "roomId": "tetra",
+        "walkDistanceMm": 13640,
+        "bottleneckClearWidthMm": 1200,
+        "detourRatio": 1,
+        "entranceId": "side_door"
+      },
+      {
+        "roomId": "g",
+        "walkDistanceMm": 13640,
+        "bottleneckClearWidthMm": 1000,
+        "detourRatio": 1.94,
+        "entranceId": "side_door"
+      },
+      {
+        "roomId": "h",
+        "walkDistanceMm": 17820,
+        "bottleneckClearWidthMm": 1000,
+        "detourRatio": 1.84,
+        "entranceId": "side_door"
+      },
+      {
+        "roomId": "h2",
+        "walkDistanceMm": 17490,
+        "bottleneckClearWidthMm": 1000,
+        "detourRatio": 1.4,
+        "entranceId": "side_door"
+      },
+      {
+        "roomId": "ala_c2",
+        "walkDistanceMm": 21010,
+        "bottleneckClearWidthMm": 1200,
+        "detourRatio": 1.36,
+        "entranceId": "side_door"
+      },
+      {
+        "roomId": "i",
+        "walkDistanceMm": 25300,
+        "bottleneckClearWidthMm": 1200,
+        "detourRatio": 1.31,
+        "entranceId": "side_door"
+      },
+      {
+        "roomId": "dining_e",
+        "walkDistanceMm": 29920,
+        "bottleneckClearWidthMm": 1000,
+        "detourRatio": 1.22,
+        "entranceId": "main_door"
+      },
+      {
+        "roomId": "tablinum",
+        "walkDistanceMm": 23980,
+        "bottleneckClearWidthMm": 2000,
+        "detourRatio": 1.01,
+        "entranceId": "main_door"
+      },
+      {
+        "roomId": "dining_f",
+        "walkDistanceMm": 30910,
+        "bottleneckClearWidthMm": 1000,
+        "detourRatio": 1.26,
+        "entranceId": "main_door"
+      },
+      {
+        "roomId": "k",
+        "walkDistanceMm": 25960,
+        "bottleneckClearWidthMm": 1000,
+        "detourRatio": 1.16,
+        "entranceId": "side_door"
+      },
+      {
+        "roomId": "l",
+        "walkDistanceMm": 23210,
+        "bottleneckClearWidthMm": 1000,
+        "detourRatio": 1.05,
+        "entranceId": "side_door"
+      },
+      {
+        "roomId": "d",
+        "walkDistanceMm": 24640,
+        "bottleneckClearWidthMm": 1200,
+        "detourRatio": 1.11,
+        "entranceId": "side_door"
+      },
+      {
+        "roomId": "d2",
+        "walkDistanceMm": 30140,
+        "bottleneckClearWidthMm": 1000,
+        "detourRatio": 1.26,
+        "entranceId": "side_door"
+      },
+      {
+        "roomId": "peristyle1",
+        "walkDistanceMm": 50050,
+        "bottleneckClearWidthMm": 1000,
+        "detourRatio": 1.37,
+        "entranceId": "side_door"
+      },
+      {
+        "roomId": "m",
+        "walkDistanceMm": 37400,
+        "bottleneckClearWidthMm": 1000,
+        "detourRatio": 1.08,
+        "entranceId": "side_door"
+      },
+      {
+        "roomId": "n2",
+        "walkDistanceMm": 33220,
+        "bottleneckClearWidthMm": 1000,
+        "detourRatio": 1.22,
+        "entranceId": "side_door"
+      },
+      {
+        "roomId": "n",
+        "walkDistanceMm": 35970,
+        "bottleneckClearWidthMm": 900,
+        "detourRatio": 1.21,
+        "entranceId": "side_door"
+      },
+      {
+        "roomId": "bath",
+        "walkDistanceMm": 36740,
+        "bottleneckClearWidthMm": 900,
+        "detourRatio": 1.14,
+        "entranceId": "side_door"
+      },
+      {
+        "roomId": "bath2",
+        "walkDistanceMm": 40370,
+        "bottleneckClearWidthMm": 900,
+        "detourRatio": 1.23,
+        "entranceId": "side_door"
+      },
+      {
+        "roomId": "kitchen",
+        "walkDistanceMm": 44550,
+        "bottleneckClearWidthMm": 1000,
+        "detourRatio": 1.16,
+        "entranceId": "side_door"
+      },
+      {
+        "roomId": "cellar",
+        "walkDistanceMm": 46200,
+        "bottleneckClearWidthMm": 1200,
+        "detourRatio": 1.11,
+        "entranceId": "rear_door"
+      },
+      {
+        "roomId": "dining_j",
+        "walkDistanceMm": 62150,
+        "bottleneckClearWidthMm": 1000,
+        "detourRatio": 1.35,
+        "entranceId": "rear_door"
+      },
+      {
+        "roomId": "exedra",
+        "walkDistanceMm": 61380,
+        "bottleneckClearWidthMm": 1000,
+        "detourRatio": 1.25,
+        "entranceId": "main_door"
+      },
+      {
+        "roomId": "dining_i",
+        "walkDistanceMm": 48730,
+        "bottleneckClearWidthMm": 1200,
+        "detourRatio": 1.18,
+        "entranceId": "rear_door"
+      },
+      {
+        "roomId": "p",
+        "walkDistanceMm": 54120,
+        "bottleneckClearWidthMm": 1000,
+        "detourRatio": 1.14,
+        "entranceId": "side_door"
+      },
+      {
+        "roomId": "bedroom",
+        "walkDistanceMm": 41360,
+        "bottleneckClearWidthMm": 1000,
+        "detourRatio": 1.02,
+        "entranceId": "rear_door"
+      },
+      {
+        "roomId": "w",
+        "walkDistanceMm": 18920,
+        "bottleneckClearWidthMm": 800,
+        "detourRatio": 1.3,
+        "entranceId": "rear_door"
+      },
+      {
+        "roomId": "niche",
+        "walkDistanceMm": 14850,
+        "bottleneckClearWidthMm": 1200,
+        "detourRatio": 1.44,
+        "entranceId": "rear_door"
+      },
+      {
+        "roomId": "u",
+        "walkDistanceMm": 11110,
+        "bottleneckClearWidthMm": 1000,
+        "detourRatio": 1.74,
+        "entranceId": "rear_door"
+      },
+      {
+        "roomId": "t",
+        "walkDistanceMm": 8140,
+        "bottleneckClearWidthMm": 1000,
+        "detourRatio": 2.47,
+        "entranceId": "rear_door"
+      },
+      {
+        "roomId": "s",
+        "walkDistanceMm": 1320,
+        "bottleneckClearWidthMm": 1400,
+        "detourRatio": 1,
+        "entranceId": "rear_door"
+      },
+      {
+        "roomId": "doorkeeper",
+        "walkDistanceMm": 8250,
+        "bottleneckClearWidthMm": 1000,
+        "detourRatio": 2.66,
+        "entranceId": "rear_door"
+      },
+      {
+        "roomId": "gardener",
+        "walkDistanceMm": 11990,
+        "bottleneckClearWidthMm": 1000,
+        "detourRatio": 1.86,
+        "entranceId": "rear_door"
+      },
+      {
+        "roomId": "peristyle2",
+        "walkDistanceMm": 28270,
+        "bottleneckClearWidthMm": 1200,
+        "detourRatio": 1.3,
+        "entranceId": "rear_door"
+      }
+    ],
+    "routes": []
+  },
+  "totals": {
+    "rooms": 50,
+    "doors": 0,
+    "windows": 7,
+    "floor_area_m2": 2889.05,
+    "gross_internal_area_m2": 2814.95,
+    "gross_internal_area_all_levels_m2": 2814.95,
+    "net_floor_area_m2": 2598.85
+  },
+  "input_graph": {
+    "shop1": [],
+    "fauces": [
+      "atrium"
+    ],
+    "shop2": [],
+    "shop3": [],
+    "vestibule": [
+      "tetra"
+    ],
+    "shop4": [],
+    "f1": [
+      "atrium"
+    ],
+    "f2": [
+      "atrium"
+    ],
+    "f3": [
+      "atrium"
+    ],
+    "ala_w": [
+      "atrium",
+      "dining_e"
+    ],
+    "atrium": [
+      "fauces",
+      "f1",
+      "f2",
+      "f3",
+      "ala_w",
+      "f4",
+      "f5",
+      "ala_e",
+      "tablinum"
+    ],
+    "f4": [
+      "atrium"
+    ],
+    "f5": [
+      "atrium"
+    ],
+    "ala_c": [
+      "tetra"
+    ],
+    "ala_e": [
+      "atrium",
+      "dining_f"
+    ],
+    "store": [
+      "tetra"
+    ],
+    "tetra": [
+      "vestibule",
+      "ala_c",
+      "store",
+      "g",
+      "h2",
+      "ala_c2",
+      "i",
+      "k",
+      "l",
+      "d"
+    ],
+    "g": [
+      "tetra",
+      "h"
+    ],
+    "h": [
+      "g"
+    ],
+    "h2": [
+      "tetra"
+    ],
+    "ala_c2": [
+      "tetra"
+    ],
+    "i": [
+      "tetra"
+    ],
+    "dining_e": [
+      "ala_w",
+      "peristyle1"
+    ],
+    "tablinum": [
+      "atrium"
+    ],
+    "dining_f": [
+      "ala_e"
+    ],
+    "k": [
+      "tetra"
+    ],
+    "l": [
+      "tetra"
+    ],
+    "d": [
+      "tetra",
+      "d2",
+      "m"
+    ],
+    "d2": [
+      "d"
+    ],
+    "peristyle1": [
+      "dining_e",
+      "m",
+      "exedra",
+      "p"
+    ],
+    "m": [
+      "d",
+      "peristyle1",
+      "n2",
+      "n",
+      "bath",
+      "kitchen",
+      "cellar"
+    ],
+    "n2": [
+      "m"
+    ],
+    "n": [
+      "m"
+    ],
+    "bath": [
+      "m",
+      "bath2"
+    ],
+    "bath2": [
+      "bath"
+    ],
+    "kitchen": [
+      "m"
+    ],
+    "cellar": [
+      "m",
+      "peristyle2"
+    ],
+    "dining_j": [
+      "peristyle2"
+    ],
+    "exedra": [
+      "peristyle1"
+    ],
+    "dining_i": [
+      "peristyle2"
+    ],
+    "p": [
+      "peristyle1"
+    ],
+    "bedroom": [
+      "peristyle2"
+    ],
+    "w": [
+      "niche"
+    ],
+    "niche": [
+      "w",
+      "peristyle2"
+    ],
+    "u": [
+      "peristyle2"
+    ],
+    "t": [
+      "peristyle2"
+    ],
+    "s": [
+      "peristyle2"
+    ],
+    "doorkeeper": [
+      "peristyle2"
+    ],
+    "gardener": [
+      "peristyle2"
+    ],
+    "peristyle2": [
+      "cellar",
+      "dining_j",
+      "dining_i",
+      "bedroom",
+      "niche",
+      "u",
+      "t",
+      "s",
+      "doorkeeper",
+      "gardener"
+    ]
+  },
+  "freedom": {
+    "rooms": {
+      "total": 50,
+      "absolute": 50,
+      "relational": 0,
+      "strip": 0
+    },
+    "openings": {
+      "total": 59,
+      "attached": 0,
+      "absolute": 52,
+      "relational": 7
+    },
+    "furniture": {
+      "total": 0,
+      "anchored": 0,
+      "againstWall": 0,
+      "absolute": 0
+    },
+    "elements": [
+      {
+        "id": "shop1",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "fauces",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "shop2",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "shop3",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "vestibule",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "shop4",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "f1",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "f2",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "f3",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "ala_w",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "atrium",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "f4",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "f5",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "ala_c",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "ala_e",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "store",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "tetra",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "g",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "h",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "h2",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "ala_c2",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "i",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "dining_e",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "tablinum",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "dining_f",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "k",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "l",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "d",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "d2",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "peristyle1",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "m",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "n2",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "n",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "bath",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "bath2",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "kitchen",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "cellar",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "dining_j",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "exedra",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "dining_i",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "p",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "bedroom",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "w",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "niche",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "u",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "t",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "s",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "doorkeeper",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "gardener",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "peristyle2",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "window_1",
+        "kind": "window",
+        "placement": "absolute"
+      },
+      {
+        "id": "window_2",
+        "kind": "window",
+        "placement": "absolute"
+      },
+      {
+        "id": "window_3",
+        "kind": "window",
+        "placement": "absolute"
+      },
+      {
+        "id": "window_4",
+        "kind": "window",
+        "placement": "absolute"
+      },
+      {
+        "id": "window_5",
+        "kind": "window",
+        "placement": "absolute"
+      },
+      {
+        "id": "window_6",
+        "kind": "window",
+        "placement": "absolute"
+      },
+      {
+        "id": "window_7",
+        "kind": "window",
+        "placement": "absolute"
+      },
+      {
+        "id": "fauces|atrium:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "vestibule|tetra:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "f1|atrium:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "f2|atrium:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "f3|atrium:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "ala_w|atrium:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "ala_w|dining_e:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "atrium|f4:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "atrium|f5:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "atrium|ala_e:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "atrium|tablinum:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "ala_c|tetra:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "ala_e|dining_f:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "store|tetra:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "tetra|g:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "tetra|h2:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "tetra|ala_c2:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "tetra|i:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "tetra|k:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "tetra|l:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "tetra|d:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "g|h:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "dining_e|peristyle1:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "d|d2:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "d|m:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "peristyle1|m:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "peristyle1|exedra:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "peristyle1|p:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "m|n2:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "m|n:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "m|bath:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "m|kitchen:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "m|cellar:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "bath|bath2:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "cellar|peristyle2:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "dining_j|peristyle2:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "dining_i|peristyle2:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "bedroom|peristyle2:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "w|niche:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "niche|peristyle2:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "u|peristyle2:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "t|peristyle2:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "s|peristyle2:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "doorkeeper|peristyle2:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "gardener|peristyle2:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "main_door",
+        "kind": "opening",
+        "placement": "relational"
+      },
+      {
+        "id": "side_door",
+        "kind": "opening",
+        "placement": "relational"
+      },
+      {
+        "id": "rear_door",
+        "kind": "opening",
+        "placement": "relational"
+      },
+      {
+        "id": "opening_4",
+        "kind": "opening",
+        "placement": "relational"
+      },
+      {
+        "id": "opening_5",
+        "kind": "opening",
+        "placement": "relational"
+      },
+      {
+        "id": "opening_6",
+        "kind": "opening",
+        "placement": "relational"
+      },
+      {
+        "id": "opening_7",
+        "kind": "opening",
+        "placement": "relational"
+      }
+    ],
+    "walls": {
+      "total": 189,
+      "derived": 113,
+      "absolute": 76
+    }
+  },
+  "schedule": [
+    {
+      "no": "01",
+      "id": "shop1",
+      "name": "Shop 1",
+      "area_m2": 51.12,
+      "net_area_m2": 43.84
+    },
+    {
+      "no": "02",
+      "id": "fauces",
+      "name": "Fauces",
+      "area_m2": 21.62,
+      "net_area_m2": 17.13
+    },
+    {
+      "no": "03",
+      "id": "shop2",
+      "name": "Shop 2",
+      "area_m2": 31.8,
+      "net_area_m2": 26.5
+    },
+    {
+      "no": "04",
+      "id": "shop3",
+      "name": "Shop 3",
+      "area_m2": 33.92,
+      "net_area_m2": 28.37
+    },
+    {
+      "no": "05",
+      "id": "vestibule",
+      "name": "Vestibule",
+      "area_m2": 20.4,
+      "net_area_m2": 15.5
+    },
+    {
+      "no": "06",
+      "id": "shop4",
+      "name": "Shop 4",
+      "area_m2": 34.03,
+      "net_area_m2": 27.82
+    },
+    {
+      "no": "07",
+      "id": "f1",
+      "name": "Sleeping room",
+      "area_m2": 15.75,
+      "net_area_m2": 12.12
+    },
+    {
+      "no": "08",
+      "id": "f2",
+      "name": "Sleeping room",
+      "area_m2": 17.1,
+      "net_area_m2": 13.32
+    },
+    {
+      "no": "09",
+      "id": "f3",
+      "name": "Sleeping room",
+      "area_m2": 16.65,
+      "net_area_m2": 12.92
+    },
+    {
+      "no": "10",
+      "id": "ala_w",
+      "name": "Ala",
+      "area_m2": 17.1,
+      "net_area_m2": 13.32
+    },
+    {
+      "no": "11",
+      "id": "atrium",
+      "name": "Tuscan atrium",
+      "area_m2": 133.2,
+      "net_area_m2": 122.69
+    },
+    {
+      "no": "12",
+      "id": "f4",
+      "name": "Sleeping room",
+      "area_m2": 17.02,
+      "net_area_m2": 13.49
+    },
+    {
+      "no": "13",
+      "id": "f5",
+      "name": "Sleeping room",
+      "area_m2": 18.86,
+      "net_area_m2": 15.15
+    },
+    {
+      "no": "14",
+      "id": "ala_c",
+      "name": "Ala",
+      "area_m2": 18.86,
+      "net_area_m2": 15.15
+    },
+    {
+      "no": "15",
+      "id": "ala_e",
+      "name": "Ala",
+      "area_m2": 13.34,
+      "net_area_m2": 10.17
+    },
+    {
+      "no": "16",
+      "id": "store",
+      "name": "Storeroom",
+      "area_m2": 14.8,
+      "net_area_m2": 11.54
+    },
+    {
+      "no": "17",
+      "id": "tetra",
+      "name": "Tetrastyle atrium",
+      "area_m2": 115.44,
+      "net_area_m2": 104.84
+    },
+    {
+      "no": "18",
+      "id": "g",
+      "name": "Room g",
+      "area_m2": 14.8,
+      "net_area_m2": 11.54
+    },
+    {
+      "no": "19",
+      "id": "h",
+      "name": "Room h",
+      "area_m2": 15.54,
+      "net_area_m2": 11.94
+    },
+    {
+      "no": "20",
+      "id": "h2",
+      "name": "Room h'",
+      "area_m2": 17.22,
+      "net_area_m2": 13.41
+    },
+    {
+      "no": "21",
+      "id": "ala_c2",
+      "name": "Ala",
+      "area_m2": 12.18,
+      "net_area_m2": 9
+    },
+    {
+      "no": "22",
+      "id": "i",
+      "name": "Room i",
+      "area_m2": 23.94,
+      "net_area_m2": 19.29
+    },
+    {
+      "no": "23",
+      "id": "dining_e",
+      "name": "Dining room",
+      "area_m2": 31.92,
+      "net_area_m2": 26.65
+    },
+    {
+      "no": "24",
+      "id": "tablinum",
+      "name": "Tablinum",
+      "area_m2": 31.92,
+      "net_area_m2": 27.04
+    },
+    {
+      "no": "25",
+      "id": "dining_f",
+      "name": "Dining room",
+      "area_m2": 37.52,
+      "net_area_m2": 32.19
+    },
+    {
+      "no": "26",
+      "id": "k",
+      "name": "Room k",
+      "area_m2": 14,
+      "net_area_m2": 10.56
+    },
+    {
+      "no": "27",
+      "id": "l",
+      "name": "Room l",
+      "area_m2": 15.68,
+      "net_area_m2": 12.1
+    },
+    {
+      "no": "28",
+      "id": "d",
+      "name": "Room d",
+      "area_m2": 28.56,
+      "net_area_m2": 23.95
+    },
+    {
+      "no": "29",
+      "id": "d2",
+      "name": "Room d'",
+      "area_m2": 16.8,
+      "net_area_m2": 13.05
+    },
+    {
+      "no": "30",
+      "id": "peristyle1",
+      "name": "Peristyle G",
+      "area_m2": 458.64,
+      "net_area_m2": 433.6
+    },
+    {
+      "no": "31",
+      "id": "m",
+      "name": "Room m",
+      "area_m2": 39.2,
+      "net_area_m2": 29.68
+    },
+    {
+      "no": "32",
+      "id": "n2",
+      "name": "n'",
+      "area_m2": 24.82,
+      "net_area_m2": 19.99
+    },
+    {
+      "no": "33",
+      "id": "n",
+      "name": "n",
+      "area_m2": 16.06,
+      "net_area_m2": 11.86
+    },
+    {
+      "no": "34",
+      "id": "bath",
+      "name": "Bath",
+      "area_m2": 11.1,
+      "net_area_m2": 8.29
+    },
+    {
+      "no": "35",
+      "id": "bath2",
+      "name": "Bath",
+      "area_m2": 10.8,
+      "net_area_m2": 7.84
+    },
+    {
+      "no": "36",
+      "id": "kitchen",
+      "name": "Kitchen",
+      "area_m2": 65.7,
+      "net_area_m2": 57.93
+    },
+    {
+      "no": "37",
+      "id": "cellar",
+      "name": "Wine cellar",
+      "area_m2": 56.21,
+      "net_area_m2": 49.12
+    },
+    {
+      "no": "38",
+      "id": "dining_j",
+      "name": "Dining room",
+      "area_m2": 29.64,
+      "net_area_m2": 24.54
+    },
+    {
+      "no": "39",
+      "id": "exedra",
+      "name": "Exedra",
+      "area_m2": 44.46,
+      "net_area_m2": 38.59
+    },
+    {
+      "no": "40",
+      "id": "dining_i",
+      "name": "Dining room",
+      "area_m2": 34.77,
+      "net_area_m2": 29.66
+    },
+    {
+      "no": "41",
+      "id": "p",
+      "name": "Room p",
+      "area_m2": 13.11,
+      "net_area_m2": 9.71
+    },
+    {
+      "no": "42",
+      "id": "bedroom",
+      "name": "Bedroom",
+      "area_m2": 22.8,
+      "net_area_m2": 18.64
+    },
+    {
+      "no": "43",
+      "id": "w",
+      "name": "w",
+      "area_m2": 6.12,
+      "net_area_m2": 3.7
+    },
+    {
+      "no": "44",
+      "id": "niche",
+      "name": "v",
+      "area_m2": 11.5,
+      "net_area_m2": 8.04
+    },
+    {
+      "no": "45",
+      "id": "u",
+      "name": "u",
+      "area_m2": 7.83,
+      "net_area_m2": 5.3
+    },
+    {
+      "no": "46",
+      "id": "t",
+      "name": "t",
+      "area_m2": 10.5,
+      "net_area_m2": 7.53
+    },
+    {
+      "no": "47",
+      "id": "s",
+      "name": "s",
+      "area_m2": 8.58,
+      "net_area_m2": 5.94
+    },
+    {
+      "no": "48",
+      "id": "doorkeeper",
+      "name": "Doorkeeper",
+      "area_m2": 10.8,
+      "net_area_m2": 7.82
+    },
+    {
+      "no": "49",
+      "id": "gardener",
+      "name": "Gardener",
+      "area_m2": 15.6,
+      "net_area_m2": 11.71
+    },
+    {
+      "no": "50",
+      "id": "peristyle2",
+      "name": "Peristyle K",
+      "area_m2": 1139.72,
+      "net_area_m2": 1094.77
+    }
+  ],
+  "diagnostics": []
+}

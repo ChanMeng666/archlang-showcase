@@ -1,0 +1,14 @@
+{
+  "title": "The Pantheon",
+  "hook": "The rotunda wall between the recesses is one arc, written once and placed six times by rotation and reflection.",
+  "headline": ["One arc of wall,", "placed six times."],
+  "features": "{rooms} · {area} · after Middleton's Fig. 67 · {lint}",
+  "url": "archlang.uk/showcase",
+  "codeLines": [81, 84],
+  "planCrop": {
+    "x": 0.15476,
+    "y": 0.1153,
+    "w": 0.69048,
+    "h": 0.46296
+  }
+}

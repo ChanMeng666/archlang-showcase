@@ -1,0 +1,756 @@
+{
+  "ok": true,
+  "plan": "The Pantheon, Rome",
+  "caption": "\"The Pantheon, Rome\" — a 1-room floor plan, 1929.16 m² total: Rotunda (1929.16 m²); entrance via door.",
+  "accTitle": "The Pantheon, after Middleton's plan",
+  "accDescr": "A round hall 142 1/2 feet (43.4 m) across inside, in a wall 20 feet thick hollowed by seven recesses, three of them round and four square, with a pair of columns across each recess but the apse opposite the door. To the north an entrance block with two great niches leads out to a portico of sixteen columns, eight across the front and three deep.",
+  "units": "mm",
+  "scale": "1:200",
+  "sheet": {
+    "paper": "A2",
+    "orientation": "portrait",
+    "scale_denominator": 200,
+    "scale_auto": false,
+    "fits": true
+  },
+  "bbox": {
+    "w": 52821.84,
+    "h": 70690.74
+  },
+  "bbox_outer": {
+    "w": 55626.00000000001,
+    "h": 72176.64
+  },
+  "instances": [
+    {
+      "name": "top_r",
+      "component": "piece",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 0
+    },
+    {
+      "name": "top_l",
+      "component": "piece",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 0,
+      "mirror": "x"
+    },
+    {
+      "name": "right_t",
+      "component": "piece",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 90,
+      "mirror": "x"
+    },
+    {
+      "name": "right_b",
+      "component": "piece",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 90
+    },
+    {
+      "name": "left_t",
+      "component": "piece",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 270
+    },
+    {
+      "name": "left_b",
+      "component": "piece",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 270,
+      "mirror": "x"
+    },
+    {
+      "name": "apse",
+      "component": "round_recess",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 0
+    },
+    {
+      "name": "recess_r",
+      "component": "round_recess",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 90
+    },
+    {
+      "name": "recess_l",
+      "component": "round_recess",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 270
+    },
+    {
+      "name": "cols_r",
+      "component": "recess_columns",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 90
+    },
+    {
+      "name": "cols_l",
+      "component": "recess_columns",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 270
+    },
+    {
+      "name": "recess_tr",
+      "component": "square_recess",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 0
+    },
+    {
+      "name": "recess_br",
+      "component": "square_recess",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 90
+    },
+    {
+      "name": "recess_bl",
+      "component": "square_recess",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 180
+    },
+    {
+      "name": "recess_tl",
+      "component": "square_recess",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 270
+    },
+    {
+      "name": "block_l",
+      "component": "block_half",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 0
+    },
+    {
+      "name": "block_r",
+      "component": "block_half",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 0,
+      "mirror": "x"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "rotunda",
+      "label": "Rotunda",
+      "uses": [
+        "hall"
+      ],
+      "room_type": "Entrance",
+      "area_m2": 1929.16,
+      "net_area_m2": 1609.99,
+      "bbox": {
+        "x": -26410.92,
+        "y": -26410.92,
+        "w": 52821.84,
+        "h": 50528.22
+      },
+      "floor_polygon": [
+        {
+          "x": -3352.8,
+          "y": -23883.10891508892
+        },
+        {
+          "x": -4164.23548017788,
+          "y": -23883.10891508892
+        },
+        {
+          "x": 4164.23548017788,
+          "y": -23883.10891508892
+        },
+        {
+          "x": 3352.8,
+          "y": -23883.10891508892
+        },
+        {
+          "x": 14517.120653714008,
+          "y": -19258.69588563852
+        },
+        {
+          "x": 13978.305286449859,
+          "y": -19797.51125290267
+        },
+        {
+          "x": 15356.237967028253,
+          "y": -21175.443933481063
+        },
+        {
+          "x": 21175.443933481063,
+          "y": -15356.237967028253
+        },
+        {
+          "x": 19797.51125290267,
+          "y": -13978.305286449859
+        },
+        {
+          "x": 19258.69588563852,
+          "y": -14517.120653714008
+        },
+        {
+          "x": 23883.10891508892,
+          "y": -3352.8
+        },
+        {
+          "x": 23883.10891508892,
+          "y": -4164.23548017788
+        },
+        {
+          "x": 23883.10891508892,
+          "y": 4164.23548017788
+        },
+        {
+          "x": 23883.10891508892,
+          "y": 3352.8
+        },
+        {
+          "x": 19258.69588563852,
+          "y": 14517.120653714008
+        },
+        {
+          "x": 19797.51125290267,
+          "y": 13978.305286449859
+        },
+        {
+          "x": 21175.443933481063,
+          "y": 15356.237967028253
+        },
+        {
+          "x": 15356.237967028253,
+          "y": 21175.443933481063
+        },
+        {
+          "x": 13978.305286449859,
+          "y": 19797.51125290267
+        },
+        {
+          "x": 14517.120653714008,
+          "y": 19258.69588563852
+        },
+        {
+          "x": -14517.120653714008,
+          "y": 19258.69588563852
+        },
+        {
+          "x": -13978.305286449859,
+          "y": 19797.51125290267
+        },
+        {
+          "x": -15356.237967028253,
+          "y": 21175.443933481063
+        },
+        {
+          "x": -21175.443933481063,
+          "y": 15356.237967028253
+        },
+        {
+          "x": -19797.51125290267,
+          "y": 13978.305286449859
+        },
+        {
+          "x": -19258.69588563852,
+          "y": 14517.120653714008
+        },
+        {
+          "x": -23883.10891508892,
+          "y": 3352.8
+        },
+        {
+          "x": -23883.10891508892,
+          "y": 4164.23548017788
+        },
+        {
+          "x": -23883.10891508892,
+          "y": -4164.23548017788
+        },
+        {
+          "x": -23883.10891508892,
+          "y": -3352.8
+        },
+        {
+          "x": -19258.69588563852,
+          "y": -14517.120653714008
+        },
+        {
+          "x": -19797.51125290267,
+          "y": -13978.305286449859
+        },
+        {
+          "x": -21175.443933481063,
+          "y": -15356.237967028253
+        },
+        {
+          "x": -15356.237967028253,
+          "y": -21175.443933481063
+        },
+        {
+          "x": -13978.305286449859,
+          "y": -19797.51125290267
+        },
+        {
+          "x": -14517.120653714008,
+          "y": -19258.69588563852
+        }
+      ],
+      "floor_arcs": [
+        {
+          "from": {
+            "x": -4164.23548017788,
+            "y": -23883.10891508892
+          },
+          "to": {
+            "x": 4164.23548017788,
+            "y": -23883.10891508892
+          },
+          "center": {
+            "x": 0,
+            "y": -21717
+          },
+          "r": 4693.92,
+          "sweep": 2.182287005840813
+        },
+        {
+          "from": {
+            "x": 3352.8,
+            "y": -23883.10891508892
+          },
+          "to": {
+            "x": 14517.120653714008,
+            "y": -19258.69588563852
+          },
+          "center": {
+            "x": 0,
+            "y": 3.637978807091713e-12
+          },
+          "r": 24117.3,
+          "sweep": 0.5064536060786806
+        },
+        {
+          "from": {
+            "x": 19258.69588563852,
+            "y": -14517.120653714008
+          },
+          "to": {
+            "x": 23883.10891508892,
+            "y": -3352.8
+          },
+          "center": {
+            "x": -3.637978807091713e-12,
+            "y": 0
+          },
+          "r": 24117.3,
+          "sweep": 0.5064536060786806
+        },
+        {
+          "from": {
+            "x": 23883.10891508892,
+            "y": -4164.23548017788
+          },
+          "to": {
+            "x": 23883.10891508892,
+            "y": 4164.23548017788
+          },
+          "center": {
+            "x": 21717,
+            "y": 0
+          },
+          "r": 4693.92,
+          "sweep": 2.182287005840813
+        },
+        {
+          "from": {
+            "x": 23883.10891508892,
+            "y": 3352.8
+          },
+          "to": {
+            "x": 19258.69588563852,
+            "y": 14517.120653714008
+          },
+          "center": {
+            "x": -3.637978807091713e-12,
+            "y": 0
+          },
+          "r": 24117.3,
+          "sweep": 0.5064536060786806
+        },
+        {
+          "from": {
+            "x": 14517.120653714008,
+            "y": 19258.69588563852
+          },
+          "to": {
+            "x": -14517.120653714008,
+            "y": 19258.69588563852
+          },
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "r": 24117.3,
+          "sweep": 1.2918517694761291
+        },
+        {
+          "from": {
+            "x": -19258.69588563852,
+            "y": 14517.120653714008
+          },
+          "to": {
+            "x": -23883.10891508892,
+            "y": 3352.8
+          },
+          "center": {
+            "x": 3.637978807091713e-12,
+            "y": 0
+          },
+          "r": 24117.3,
+          "sweep": 0.5064536060786806
+        },
+        {
+          "from": {
+            "x": -23883.10891508892,
+            "y": 4164.23548017788
+          },
+          "to": {
+            "x": -23883.10891508892,
+            "y": -4164.23548017788
+          },
+          "center": {
+            "x": -21717,
+            "y": 0
+          },
+          "r": 4693.92,
+          "sweep": 2.182287005840813
+        },
+        {
+          "from": {
+            "x": -23883.10891508892,
+            "y": -3352.8
+          },
+          "to": {
+            "x": -19258.69588563852,
+            "y": -14517.120653714008
+          },
+          "center": {
+            "x": 3.637978807091713e-12,
+            "y": 0
+          },
+          "r": 24117.3,
+          "sweep": 0.5064536060786806
+        },
+        {
+          "from": {
+            "x": -14517.120653714008,
+            "y": -19258.69588563852
+          },
+          "to": {
+            "x": -3352.8,
+            "y": -23883.10891508892
+          },
+          "center": {
+            "x": 0,
+            "y": 3.637978807091713e-12
+          },
+          "r": 24117.3,
+          "sweep": 0.5064536060786806
+        }
+      ],
+      "adjacent": []
+    }
+  ],
+  "doors": [],
+  "windows": [],
+  "openings": [
+    {
+      "id": "door",
+      "between": [
+        "exterior",
+        "rotunda"
+      ],
+      "width": 6400.8
+    }
+  ],
+  "furniture": [],
+  "outdoor": [
+    {
+      "id": "portico",
+      "kind": "patio",
+      "label": "Portico",
+      "area_m2": 543.55,
+      "bbox": {
+        "x": -17068.8,
+        "y": 23753.462352465587,
+        "w": 34137.6,
+        "h": 21570.297647534408
+      }
+    }
+  ],
+  "access": {
+    "entrances": [
+      "door"
+    ],
+    "hasEntrance": true,
+    "edges": [
+      {
+        "doorId": "door",
+        "kind": "opening",
+        "between": [
+          "exterior",
+          "rotunda"
+        ],
+        "nominalWidth": 6400.8,
+        "estimatedClearWidth": 6400.8,
+        "hostCategory": "exterior",
+        "hostWallId": "w_door",
+        "exterior": true,
+        "ambiguous": false
+      }
+    ],
+    "rooms": [
+      {
+        "id": "rotunda",
+        "depthFromEntrance": 1,
+        "reachable": true,
+        "bottleneckClearWidth": 6400.8
+      }
+    ]
+  },
+  "circulation": {
+    "entranceId": "door",
+    "cellSizeMm": 104,
+    "bodyRadiusMm": 300,
+    "rooms": [
+      {
+        "roomId": "rotunda",
+        "walkDistanceMm": 21840,
+        "bottleneckClearWidthMm": 6401,
+        "detourRatio": 1
+      }
+    ],
+    "routes": []
+  },
+  "totals": {
+    "rooms": 1,
+    "doors": 0,
+    "windows": 0,
+    "floor_area_m2": 1929.16,
+    "gross_internal_area_m2": 1620.72,
+    "gross_internal_area_all_levels_m2": 1620.72,
+    "net_floor_area_m2": 1609.99,
+    "outdoor_area_m2": 543.55
+  },
+  "input_graph": {
+    "rotunda": []
+  },
+  "freedom": {
+    "rooms": {
+      "total": 1,
+      "absolute": 1,
+      "relational": 0,
+      "strip": 0
+    },
+    "openings": {
+      "total": 1,
+      "attached": 1,
+      "absolute": 0
+    },
+    "furniture": {
+      "total": 0,
+      "anchored": 0,
+      "againstWall": 0,
+      "absolute": 0
+    },
+    "elements": [
+      {
+        "id": "rotunda",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "door",
+        "kind": "opening",
+        "placement": "attached"
+      }
+    ]
+  },
+  "schedule": [
+    {
+      "no": "01",
+      "id": "rotunda",
+      "name": "Rotunda",
+      "area_m2": 1929.16,
+      "net_area_m2": 1609.99
+    }
+  ],
+  "zones": [
+    {
+      "id": "top_r",
+      "path": "top_r",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "top_l",
+      "path": "top_l",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "right_t",
+      "path": "right_t",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "right_b",
+      "path": "right_b",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "left_t",
+      "path": "left_t",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "left_b",
+      "path": "left_b",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "apse",
+      "path": "apse",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "recess_r",
+      "path": "recess_r",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "recess_l",
+      "path": "recess_l",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "cols_r",
+      "path": "cols_r",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "cols_l",
+      "path": "cols_l",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "recess_tr",
+      "path": "recess_tr",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "recess_br",
+      "path": "recess_br",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "recess_bl",
+      "path": "recess_bl",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "recess_tl",
+      "path": "recess_tl",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "block_l",
+      "path": "block_l",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "block_r",
+      "path": "block_r",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    }
+  ],
+  "diagnostics": []
+}

@@ -1,0 +1,14 @@
+{
+  "title": "The Tempietto",
+  "hook": "Bramante's round temple has sixteen columns; the source finds them all from one table of sines.",
+  "headline": ["Sixteen columns,", "one table of sines."],
+  "features": "{rooms} · {area} · after Palladio's plate · {lint}",
+  "url": "archlang.uk/showcase",
+  "codeLines": [151, 154],
+  "planCrop": {
+    "x": 0.1431,
+    "y": 0.14889,
+    "w": 0.7138,
+    "h": 0.50476
+  }
+}
