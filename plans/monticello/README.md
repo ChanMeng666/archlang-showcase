@@ -1,8 +1,8 @@
 # Monticello: the Principal Floor
 
-**Thomas Jefferson's house, drawn after sheet 3 of the HABS drawings of Monticello. The sheet
-prints the size of each room it sizes, and the table below sets each beside the drawn room; the
-front of each wing is written once and mirrored.**
+**Thomas Jefferson's house, drawn after sheet 3 of the HABS drawings of Monticello. Its story sets
+each room size the sheet prints beside the room as drawn; the front of each wing is written once
+and mirrored.**
 
 ![Monticello, principal floor](plan.png)
 
