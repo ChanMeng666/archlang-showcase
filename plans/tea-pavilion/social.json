@@ -1,0 +1,20 @@
+{
+  "title": "Tea Pavilion",
+  "hook": "A garden tea pavilion. The tea room's south window has a 300 mm sill, so it frames the pond for guests kneeling on the floor.",
+  "headline": [
+    "A low window,",
+    "set for kneeling."
+  ],
+  "features": "{rooms} · {area} · six kinds of ground · {lint}",
+  "url": "archlang.uk/showcase",
+  "codeLines": [
+    55,
+    55
+  ],
+  "planCrop": {
+    "x": 0.29798,
+    "y": 0.18476,
+    "w": 0.38721,
+    "h": 0.40476
+  }
+}

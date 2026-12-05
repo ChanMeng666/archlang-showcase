@@ -526,11 +526,15 @@ function factsFor(source, world) {
   const summary = describe(source, { world });
   const warnings = lint(source, { world }).filter((d) => d.severity === "warning").length;
   const plural = (count, word) => `${count} ${word}${count === 1 ? "" : "s"}`;
+  // A multi-storey plan's top-level totals are its lowest storey's; the card counts every storey.
+  const levels = summary.levels ?? [];
+  const sum = (key) => (levels.length > 0 ? levels.reduce((t, l) => t + l.totals[key], 0) : summary.totals[key]);
+  const area = summary.totals.floor_area_all_levels_m2 ?? summary.totals.floor_area_m2;
   return {
-    rooms: plural(summary.totals.rooms, "room"),
-    doors: plural(summary.totals.doors, "door"),
-    windows: plural(summary.totals.windows, "window"),
-    area: `${summary.totals.floor_area_m2.toLocaleString("en-US", {
+    rooms: plural(sum("rooms"), "room"),
+    doors: plural(sum("doors"), "door"),
+    windows: plural(sum("windows"), "window"),
+    area: `${area.toLocaleString("en-US", {
       minimumFractionDigits: 2,
       maximumFractionDigits: 2,
     })} m²`,

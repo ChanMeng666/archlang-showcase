@@ -54,9 +54,17 @@ Done (SR5b):
   Life and Art*, Fig. 137). Each README says which sizes the source prints and which are the
   drawing's reading; each sheet's notes table says the same.
 
+Done (SR5c):
+
+- Three original designs, not drawn after any real building, `validate --strict` and `lint` clean
+  on 1.71.0, each with a 3D preview: `mountain-hut` (two storeys, one stair shaft, `plan.L1`/`plan.L2`
+  per storey), `fire-station` (a drive-through two-bay station, rooms grouped in zones) and
+  `tea-pavilion` (a garden pavilion on a 20 x 14 m lot, at 1:50). Each README gives the brief, the
+  `describe` numbers and the lint result. `social.mjs` counts rooms, doors, windows and area over
+  every storey of a multi-level plan.
+
 Still to come:
 
-- SR5c: original designs.
 - SR5d: sync back to the main repository. Its `docs-site/public/showcase/*.png` and the `#z=` links
   in its `docs/showcase.md` are copied from here, so update them there too.
 

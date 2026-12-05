@@ -1,0 +1,120 @@
+# Tea Pavilion: a garden pavilion for tea, on a walled town lot.
+#
+# An original design, not a real pavilion. The building is small on purpose: one 4 x 4 m tea
+# room, and behind it the rooms that serve it, a preparation room, a vestibule and a WC. What the
+# design spends its space on is the approach and the view.
+#
+# Guests come in at the gate from the street, wait on the bench inside it, and cross the
+# moss on stepping stones to the vestibule, where shoes come off. The tea room opens east onto a
+# veranda under the deep eaves, and a low window in its south wall frames the pond, set at the
+# height of someone kneeling. The host works from the preparation room behind, with its own door
+# into the tea room and its own door out to the garden.
+plan "Tea Pavilion" {
+  units mm
+  grid 50
+  paper A2 landscape
+  scale 1:50
+  north up
+  schedule rooms
+  legend
+
+  site {
+    street north
+    hemisphere north
+    boundary (0, 0) (20000, 0) (20000, 14000) (0, 14000)
+  }
+
+  # ---------------------------------------------------------------- the pavilion
+  # Room boxes run to wall centrelines: 300 mm outer walls, 100 mm partitions.
+  let X0  = 5500              # the west face of the service rooms
+  let TX  = 9000              # where the tea room starts
+  let Y0  = 4000
+  let TEA = 4000              # the tea room is square
+  let EXT = 300
+
+  room id=r_wc   at (X0, Y0)         size 1500x2000 label "WC"               uses wc floor tile
+  room id=r_ent  at (X0 + 1500, Y0)  size 2000x2000 label "Vestibule"        uses entry floor stone
+  room id=r_prep at (X0, Y0 + 2000)  size 3500x2000 label "Preparation room" uses kitchen floor tile
+  room id=r_tea  at (TX, Y0)         size TEA x TEA label "Tea room"         uses living floor timber
+
+  walls from rooms exterior EXT partition 100
+
+  # The eaves: one roof over the rooms and the veranda, 600 mm past the walls to the north and
+  # west and out past the deck's edge to the east and south.
+  roof polygon (X0 - 750, Y0 - 750) (TX + TEA + 1950, Y0 - 750) (TX + TEA + 1950, Y0 + TEA + 1950) (X0 - 750, Y0 + TEA + 1950)
+
+  # ---- doors: the guests' way in from the north, the host's from the prep room ----
+  door id=d_entry on r_ent.top at center width 900 swing inward
+  door id=d_wc    sliding between r_ent and r_wc at 1000 from r_wc.top width 800
+  door id=d_tea   sliding between r_ent and r_tea at 1300 from r_tea.top width 800
+  door id=d_host  sliding between r_prep and r_tea at 1000 from r_prep.top width 800
+  door id=d_serv  on r_prep.bottom at 900 from r_prep.left width 800 swing outward
+  door id=d_deck  glazed_sliding on r_tea.right at center width 3000
+
+  # ---- windows ----
+  window fixed on r_tea.bottom width 2400 sill 300
+  window casement on r_tea.top at 2900 from r_tea.left width 1200
+  window tilt     on r_wc.top width 500 sill 1500
+  window casement on r_prep.left width 900 sill 1100
+  window casement on r_prep.bottom at 2300 from r_prep.left width 900 sill 1100
+
+  # ---- furniture: the tea room is almost empty; on its north wall a scroll hangs above a low table for a flower ----
+  furniture console_table against r_tea.top offset 1000 size 1400x400 in r_tea
+  furniture wall_art against r_tea.top offset 1000 size 900x50 in r_tea
+  furniture shoe_cabinet against r_ent.bottom offset 1000 size 1200x350 in r_ent
+  furniture wc against r_wc.left offset 1300 in r_wc
+  furniture basin against r_wc.top offset 600 in r_wc
+  furniture stove against r_prep.top offset 600 size 600x600 in r_prep
+  furniture counter against r_prep.top offset 1500 size 1200x600 in r_prep
+  furniture upper_cabinet against r_prep.top offset 1500 size 1200x350 in r_prep
+  furniture kitchen_sink against r_prep.top offset 2500 size 800x600 in r_prep
+
+  # ---- dimensions: the pavilion, not the garden. Each list runs outer face, walls, outer face;
+  # the south chain adds up to the overall width. ----
+  let WX = [X0 - 150, TX, TX + TEA + 150]
+  for i in 0..2 {
+    dim (WX[i], Y0 + TEA + 150)->(WX[i + 1], Y0 + TEA + 150) offset 2300
+  }
+  let WY = [Y0 - 150, Y0 + 2000, Y0 + TEA + 150]
+  for i in 0..2 {
+    dim (X0 - 150, WY[i])->(X0 - 150, WY[i + 1]) offset 700
+  }
+  dim (X0 - 150, Y0 - 150)->(X0 - 150, Y0 + TEA + 150) offset 1400
+
+  # ---------------------------------------------------------------- the garden
+  # The veranda wraps the tea room's east and south sides, under the eaves.
+  outdoor id=g_deck deck polygon (TX + TEA + 150, Y0 - 150) (TX + TEA + 1650, Y0 - 150) (TX + TEA + 1650, Y0 + TEA + 1650) (TX - 150, Y0 + TEA + 1650) (TX - 150, Y0 + TEA + 150) (TX + TEA + 150, Y0 + TEA + 150)
+    label "Veranda"
+  outdoor id=g_pond water polygon (10500, 10900) (13500, 10500) (16800, 11000) (18300, 12100) (16600, 13300) (12500, 13400) (10100, 12500)
+    label "Pond"
+  outdoor id=g_gravel gravel polygon (15200, 1200) (19400, 1200) (19400, 9800) (15200, 9800) label "Raked gravel"
+  outdoor id=g_moss lawn polygon (600, 3200) (5000, 3200) (5000, 9400) (8400, 9400) (8400, 10400) (9600, 10400) (9600, 13400) (600, 13400) label "Moss"
+  outdoor id=g_yard paving at (X0, Y0 + TEA + 150) size 2500x1250
+  outdoor id=g_bed_n planting at (5000, 600) size 14400x1000
+  outdoor id=g_bed_s planting at (18400, 10400) size 1000x3000
+
+  # The approach: gate, waiting bench, stepping stones to the vestibule.
+  furniture garden_gate at (1800, 0) size 1200x1200
+  furniture stepping_stones at (1950, 1300) size 900x1600
+  furniture stepping_stones at (2900, 2050) size 4400x900
+  furniture stepping_stones at (7550, 2050) size 900x1500
+  furniture bench at (600, 2000) size 450x1500
+  furniture conifer at (300, 300) size 1400x1400
+  furniture conifer at (3600, 300) size 1600x1600
+
+  # Stones from the veranda down to the pond, and the planting round the water.
+  furniture stepping_stones at (13300, 9900) size 900x700
+  furniture tree at (14300, 8600) size 2400x2400
+  furniture boulder at (16200, 3000) size 1200x900
+  furniture boulder at (17600, 4100) size 800x600
+  furniture boulder at (16600, 7300) size 1000x800
+  furniture bamboo at (19000, 1700) size 800x3000
+  furniture shrub at (9900, 11300) size 900x900
+  furniture shrub at (17300, 13000) size 900x800
+  furniture shrub at (1400, 11500) size 1200x1200
+
+  title {
+    project "Tea Pavilion"
+    drawn_by "ArchLang"
+  }
+}

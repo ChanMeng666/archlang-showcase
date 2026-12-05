@@ -1,0 +1,3442 @@
+{
+  "ok": true,
+  "plan": "Fire Station",
+  "caption": "\"Fire Station\" — a 15-room floor plan, 433.52 m² total: Appliance bay (187 m²), Watch room (15.75 m²), Gear room (22.75 m²), Turnout (5.25 m²), Decon (15.75 m²), Lobby (13.5 m²), Office / training (36 m²), Corridor (26.25 m²), and 7 more; 22 doors, 14 windows, entrances via door_1, door_2, and 4 more.",
+  "units": "mm",
+  "scale": "1:100",
+  "sheet": {
+    "paper": "A2",
+    "orientation": "portrait",
+    "scale_denominator": 100,
+    "scale_auto": false,
+    "fits": true
+  },
+  "bbox": {
+    "w": 25500,
+    "h": 17000
+  },
+  "bbox_outer": {
+    "w": 25800,
+    "h": 17300
+  },
+  "rooms": [
+    {
+      "id": "r_bay",
+      "label": "Appliance bay",
+      "uses": [
+        "garage"
+      ],
+      "room_type": "Storage",
+      "area_m2": 187,
+      "net_area_m2": 178.69,
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "w": 11000,
+        "h": 17000
+      },
+      "floor_polygon": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 11000,
+          "y": 0
+        },
+        {
+          "x": 11000,
+          "y": 17000
+        },
+        {
+          "x": 0,
+          "y": 17000
+        }
+      ],
+      "adjacent": [
+        "r_watch",
+        "r_gear",
+        "r_turn",
+        "r_decon"
+      ]
+    },
+    {
+      "id": "r_watch",
+      "label": "Watch room",
+      "uses": [
+        "office"
+      ],
+      "room_type": "StudyRoom",
+      "area_m2": 15.75,
+      "net_area_m2": 14.19,
+      "bbox": {
+        "x": 11000,
+        "y": 0,
+        "w": 3500,
+        "h": 4500
+      },
+      "floor_polygon": [
+        {
+          "x": 11000,
+          "y": 0
+        },
+        {
+          "x": 14500,
+          "y": 0
+        },
+        {
+          "x": 14500,
+          "y": 4500
+        },
+        {
+          "x": 11000,
+          "y": 4500
+        }
+      ],
+      "adjacent": [
+        "r_bay",
+        "r_gear",
+        "r_lobby"
+      ]
+    },
+    {
+      "id": "r_gear",
+      "label": "Gear room",
+      "uses": [
+        "storage"
+      ],
+      "room_type": "Storage",
+      "area_m2": 22.75,
+      "net_area_m2": 21.12,
+      "bbox": {
+        "x": 11000,
+        "y": 4500,
+        "w": 3500,
+        "h": 6500
+      },
+      "floor_polygon": [
+        {
+          "x": 11000,
+          "y": 4500
+        },
+        {
+          "x": 14500,
+          "y": 4500
+        },
+        {
+          "x": 14500,
+          "y": 11000
+        },
+        {
+          "x": 11000,
+          "y": 11000
+        }
+      ],
+      "adjacent": [
+        "r_bay",
+        "r_watch",
+        "r_turn",
+        "r_corr"
+      ]
+    },
+    {
+      "id": "r_turn",
+      "label": "Turnout",
+      "uses": [
+        "hall",
+        "circulation"
+      ],
+      "room_type": "Entrance",
+      "area_m2": 5.25,
+      "net_area_m2": 4.62,
+      "bbox": {
+        "x": 11000,
+        "y": 11000,
+        "w": 3500,
+        "h": 1500
+      },
+      "floor_polygon": [
+        {
+          "x": 11000,
+          "y": 11000
+        },
+        {
+          "x": 14500,
+          "y": 11000
+        },
+        {
+          "x": 14500,
+          "y": 12500
+        },
+        {
+          "x": 11000,
+          "y": 12500
+        }
+      ],
+      "adjacent": [
+        "r_bay",
+        "r_gear",
+        "r_decon",
+        "r_corr"
+      ]
+    },
+    {
+      "id": "r_decon",
+      "label": "Decon",
+      "uses": [
+        "utility"
+      ],
+      "room_type": "Storage",
+      "area_m2": 15.75,
+      "net_area_m2": 14.19,
+      "bbox": {
+        "x": 11000,
+        "y": 12500,
+        "w": 3500,
+        "h": 4500
+      },
+      "floor_polygon": [
+        {
+          "x": 11000,
+          "y": 12500
+        },
+        {
+          "x": 14500,
+          "y": 12500
+        },
+        {
+          "x": 14500,
+          "y": 17000
+        },
+        {
+          "x": 11000,
+          "y": 17000
+        }
+      ],
+      "adjacent": [
+        "r_bay",
+        "r_turn",
+        "r_d1"
+      ]
+    },
+    {
+      "id": "r_lobby",
+      "label": "Lobby",
+      "uses": [
+        "entry"
+      ],
+      "room_type": "Entrance",
+      "area_m2": 13.5,
+      "net_area_m2": 12.47,
+      "bbox": {
+        "x": 14500,
+        "y": 0,
+        "w": 3000,
+        "h": 4500
+      },
+      "floor_polygon": [
+        {
+          "x": 14500,
+          "y": 0
+        },
+        {
+          "x": 17500,
+          "y": 0
+        },
+        {
+          "x": 17500,
+          "y": 4500
+        },
+        {
+          "x": 14500,
+          "y": 4500
+        }
+      ],
+      "adjacent": [
+        "r_watch",
+        "r_office",
+        "r_corr",
+        "r_shower"
+      ]
+    },
+    {
+      "id": "r_office",
+      "label": "Office / training",
+      "uses": [
+        "office"
+      ],
+      "room_type": "StudyRoom",
+      "area_m2": 36,
+      "net_area_m2": 33.54,
+      "bbox": {
+        "x": 17500,
+        "y": 0,
+        "w": 8000,
+        "h": 4500
+      },
+      "floor_polygon": [
+        {
+          "x": 17500,
+          "y": 0
+        },
+        {
+          "x": 25500,
+          "y": 0
+        },
+        {
+          "x": 25500,
+          "y": 4500
+        },
+        {
+          "x": 17500,
+          "y": 4500
+        }
+      ],
+      "adjacent": [
+        "r_lobby",
+        "r_shower",
+        "r_mess"
+      ]
+    },
+    {
+      "id": "r_corr",
+      "label": "Corridor",
+      "uses": [
+        "hall",
+        "circulation"
+      ],
+      "room_type": "Entrance",
+      "area_m2": 26.25,
+      "net_area_m2": 24.22,
+      "bbox": {
+        "x": 14500,
+        "y": 4500,
+        "w": 11000,
+        "h": 8000
+      },
+      "floor_polygon": [
+        {
+          "x": 14500,
+          "y": 4500
+        },
+        {
+          "x": 16000,
+          "y": 4500
+        },
+        {
+          "x": 16000,
+          "y": 11000
+        },
+        {
+          "x": 25500,
+          "y": 11000
+        },
+        {
+          "x": 25500,
+          "y": 12500
+        },
+        {
+          "x": 14500,
+          "y": 12500
+        }
+      ],
+      "adjacent": [
+        "r_gear",
+        "r_turn",
+        "r_lobby",
+        "r_shower",
+        "r_gym",
+        "r_mess",
+        "r_d1",
+        "r_d2",
+        "r_d3",
+        "r_d4"
+      ]
+    },
+    {
+      "id": "r_shower",
+      "label": "Showers",
+      "uses": [
+        "bath"
+      ],
+      "room_type": "Bathroom",
+      "area_m2": 8.75,
+      "net_area_m2": 8.16,
+      "bbox": {
+        "x": 16000,
+        "y": 4500,
+        "w": 2500,
+        "h": 3500
+      },
+      "floor_polygon": [
+        {
+          "x": 16000,
+          "y": 4500
+        },
+        {
+          "x": 18500,
+          "y": 4500
+        },
+        {
+          "x": 18500,
+          "y": 8000
+        },
+        {
+          "x": 16000,
+          "y": 8000
+        }
+      ],
+      "adjacent": [
+        "r_lobby",
+        "r_office",
+        "r_corr",
+        "r_gym",
+        "r_mess"
+      ]
+    },
+    {
+      "id": "r_gym",
+      "label": "Fitness",
+      "uses": [
+        "utility"
+      ],
+      "room_type": "Storage",
+      "area_m2": 7.5,
+      "net_area_m2": 6.96,
+      "bbox": {
+        "x": 16000,
+        "y": 8000,
+        "w": 2500,
+        "h": 3000
+      },
+      "floor_polygon": [
+        {
+          "x": 16000,
+          "y": 8000
+        },
+        {
+          "x": 18500,
+          "y": 8000
+        },
+        {
+          "x": 18500,
+          "y": 11000
+        },
+        {
+          "x": 16000,
+          "y": 11000
+        }
+      ],
+      "adjacent": [
+        "r_corr",
+        "r_shower",
+        "r_mess"
+      ]
+    },
+    {
+      "id": "r_mess",
+      "label": "Kitchen / mess",
+      "uses": [
+        "kitchen",
+        "dining",
+        "living"
+      ],
+      "room_type": "LivingRoom",
+      "area_m2": 45.5,
+      "net_area_m2": 43.52,
+      "bbox": {
+        "x": 18500,
+        "y": 4500,
+        "w": 7000,
+        "h": 6500
+      },
+      "floor_polygon": [
+        {
+          "x": 18500,
+          "y": 4500
+        },
+        {
+          "x": 25500,
+          "y": 4500
+        },
+        {
+          "x": 25500,
+          "y": 11000
+        },
+        {
+          "x": 18500,
+          "y": 11000
+        }
+      ],
+      "adjacent": [
+        "r_office",
+        "r_corr",
+        "r_shower",
+        "r_gym"
+      ]
+    },
+    {
+      "id": "r_d1",
+      "label": "Dorm 1",
+      "uses": [
+        "bedroom"
+      ],
+      "room_type": "MasterRoom",
+      "area_m2": 12.38,
+      "net_area_m2": 11.4,
+      "bbox": {
+        "x": 14500,
+        "y": 12500,
+        "w": 2750,
+        "h": 4500
+      },
+      "floor_polygon": [
+        {
+          "x": 14500,
+          "y": 12500
+        },
+        {
+          "x": 17250,
+          "y": 12500
+        },
+        {
+          "x": 17250,
+          "y": 17000
+        },
+        {
+          "x": 14500,
+          "y": 17000
+        }
+      ],
+      "adjacent": [
+        "r_decon",
+        "r_corr",
+        "r_d2"
+      ]
+    },
+    {
+      "id": "r_d2",
+      "label": "Dorm 2",
+      "uses": [
+        "bedroom"
+      ],
+      "room_type": "MasterRoom",
+      "area_m2": 12.38,
+      "net_area_m2": 11.4,
+      "bbox": {
+        "x": 17250,
+        "y": 12500,
+        "w": 2750,
+        "h": 4500
+      },
+      "floor_polygon": [
+        {
+          "x": 17250,
+          "y": 12500
+        },
+        {
+          "x": 20000,
+          "y": 12500
+        },
+        {
+          "x": 20000,
+          "y": 17000
+        },
+        {
+          "x": 17250,
+          "y": 17000
+        }
+      ],
+      "adjacent": [
+        "r_corr",
+        "r_d1",
+        "r_d3"
+      ]
+    },
+    {
+      "id": "r_d3",
+      "label": "Dorm 3",
+      "uses": [
+        "bedroom"
+      ],
+      "room_type": "MasterRoom",
+      "area_m2": 12.38,
+      "net_area_m2": 11.4,
+      "bbox": {
+        "x": 20000,
+        "y": 12500,
+        "w": 2750,
+        "h": 4500
+      },
+      "floor_polygon": [
+        {
+          "x": 20000,
+          "y": 12500
+        },
+        {
+          "x": 22750,
+          "y": 12500
+        },
+        {
+          "x": 22750,
+          "y": 17000
+        },
+        {
+          "x": 20000,
+          "y": 17000
+        }
+      ],
+      "adjacent": [
+        "r_corr",
+        "r_d2",
+        "r_d4"
+      ]
+    },
+    {
+      "id": "r_d4",
+      "label": "Dorm 4",
+      "uses": [
+        "bedroom"
+      ],
+      "room_type": "MasterRoom",
+      "area_m2": 12.38,
+      "net_area_m2": 10.97,
+      "bbox": {
+        "x": 22750,
+        "y": 12500,
+        "w": 2750,
+        "h": 4500
+      },
+      "floor_polygon": [
+        {
+          "x": 22750,
+          "y": 12500
+        },
+        {
+          "x": 25500,
+          "y": 12500
+        },
+        {
+          "x": 25500,
+          "y": 17000
+        },
+        {
+          "x": 22750,
+          "y": 17000
+        }
+      ],
+      "adjacent": [
+        "r_corr",
+        "r_d3"
+      ]
+    }
+  ],
+  "doors": [
+    {
+      "id": "door_1",
+      "between": [
+        "exterior",
+        "r_bay"
+      ],
+      "width": 4200,
+      "relation": "on r_bay.top at BAYS[i] from r_bay.left",
+      "kind": "garage",
+      "head": 4300
+    },
+    {
+      "id": "door_2",
+      "between": [
+        "exterior",
+        "r_bay"
+      ],
+      "width": 4200,
+      "relation": "on r_bay.bottom at BAYS[i] from r_bay.left",
+      "kind": "garage",
+      "head": 4300
+    },
+    {
+      "id": "door_3",
+      "between": [
+        "exterior",
+        "r_bay"
+      ],
+      "width": 4200,
+      "relation": "on r_bay.top at BAYS[i] from r_bay.left",
+      "kind": "garage",
+      "head": 4300
+    },
+    {
+      "id": "door_4",
+      "between": [
+        "exterior",
+        "r_bay"
+      ],
+      "width": 4200,
+      "relation": "on r_bay.bottom at BAYS[i] from r_bay.left",
+      "kind": "garage",
+      "head": 4300
+    },
+    {
+      "id": "d_crew",
+      "between": [
+        "exterior",
+        "r_bay"
+      ],
+      "width": 900,
+      "relation": "on r_bay.bottom at 10100 from r_bay.left",
+      "head": 2100
+    },
+    {
+      "id": "d_watch_bay",
+      "between": [
+        "r_bay",
+        "r_watch"
+      ],
+      "width": 900,
+      "relation": "between r_bay and r_watch at 3400 from start",
+      "head": 2100,
+      "centreline_at": {
+        "x": 11000,
+        "y": 3400
+      }
+    },
+    {
+      "id": "d_gear_bay",
+      "between": [
+        "r_bay",
+        "r_gear"
+      ],
+      "width": 1600,
+      "relation": "between r_bay and r_gear at 1000 from r_gear.top",
+      "kind": "double",
+      "head": 2100,
+      "centreline_at": {
+        "x": 11000,
+        "y": 5500
+      }
+    },
+    {
+      "id": "d_turn_bay",
+      "between": [
+        "r_bay",
+        "r_turn"
+      ],
+      "width": 1000,
+      "relation": "between r_bay and r_turn at center",
+      "head": 2100,
+      "centreline_at": {
+        "x": 11000,
+        "y": 11750
+      }
+    },
+    {
+      "id": "d_decon_bay",
+      "between": [
+        "r_bay",
+        "r_decon"
+      ],
+      "width": 1000,
+      "relation": "between r_bay and r_decon at 2500 from r_decon.top",
+      "head": 2100,
+      "centreline_at": {
+        "x": 11000,
+        "y": 15000
+      }
+    },
+    {
+      "id": "d_entry",
+      "between": [
+        "exterior",
+        "r_lobby"
+      ],
+      "width": 1000,
+      "relation": "on r_lobby.top at 1900 from r_lobby.left",
+      "head": 2100
+    },
+    {
+      "id": "d_watch",
+      "between": [
+        "r_watch",
+        "r_lobby"
+      ],
+      "width": 900,
+      "relation": "between r_lobby and r_watch at 2400 from start",
+      "head": 2100,
+      "centreline_at": {
+        "x": 14500,
+        "y": 2400
+      }
+    },
+    {
+      "id": "d_office",
+      "between": [
+        "r_lobby",
+        "r_office"
+      ],
+      "width": 900,
+      "relation": "between r_lobby and r_office at 2400 from start",
+      "head": 2100,
+      "centreline_at": {
+        "x": 17500,
+        "y": 2400
+      }
+    },
+    {
+      "id": "d_lobby",
+      "between": [
+        "r_lobby",
+        "r_corr"
+      ],
+      "width": 900,
+      "relation": "between r_lobby and r_corr at 750 from r_lobby.left",
+      "head": 2100,
+      "centreline_at": {
+        "x": 15250,
+        "y": 4500
+      }
+    },
+    {
+      "id": "d_shower",
+      "between": [
+        "r_corr",
+        "r_shower"
+      ],
+      "width": 800,
+      "relation": "between r_corr and r_shower at 2900 from r_shower.top",
+      "head": 2100,
+      "centreline_at": {
+        "x": 16000,
+        "y": 7400
+      }
+    },
+    {
+      "id": "d_gym",
+      "between": [
+        "r_corr",
+        "r_gym"
+      ],
+      "width": 800,
+      "relation": "between r_corr and r_gym at 2400 from r_gym.top",
+      "head": 2100,
+      "centreline_at": {
+        "x": 16000,
+        "y": 10400
+      }
+    },
+    {
+      "id": "d_mess",
+      "between": [
+        "r_corr",
+        "r_mess"
+      ],
+      "width": 1600,
+      "relation": "between r_corr and r_mess at 1800 from r_mess.left",
+      "kind": "double",
+      "head": 2100,
+      "centreline_at": {
+        "x": 20300,
+        "y": 11000
+      }
+    },
+    {
+      "id": "d_turn",
+      "between": [
+        "r_turn",
+        "r_corr"
+      ],
+      "width": 900,
+      "relation": "between r_turn and r_corr at center",
+      "head": 2100,
+      "centreline_at": {
+        "x": 14500,
+        "y": 11750
+      }
+    },
+    {
+      "id": "d_decon",
+      "between": [
+        "r_turn",
+        "r_decon"
+      ],
+      "width": 900,
+      "relation": "between r_turn and r_decon at 1000 from r_decon.left",
+      "head": 2100,
+      "centreline_at": {
+        "x": 12000,
+        "y": 12500
+      }
+    },
+    {
+      "id": "d_d1",
+      "between": [
+        "r_corr",
+        "r_d1"
+      ],
+      "width": 800,
+      "relation": "between r_corr and r_d1 at 2100 from r_d1.left",
+      "head": 2100,
+      "centreline_at": {
+        "x": 16600,
+        "y": 12500
+      }
+    },
+    {
+      "id": "d_d2",
+      "between": [
+        "r_corr",
+        "r_d2"
+      ],
+      "width": 800,
+      "relation": "between r_corr and r_d2 at 2100 from r_d2.left",
+      "head": 2100,
+      "centreline_at": {
+        "x": 19350,
+        "y": 12500
+      }
+    },
+    {
+      "id": "d_d3",
+      "between": [
+        "r_corr",
+        "r_d3"
+      ],
+      "width": 800,
+      "relation": "between r_corr and r_d3 at 2100 from r_d3.left",
+      "head": 2100,
+      "centreline_at": {
+        "x": 22100,
+        "y": 12500
+      }
+    },
+    {
+      "id": "d_d4",
+      "between": [
+        "r_corr",
+        "r_d4"
+      ],
+      "width": 800,
+      "relation": "between r_corr and r_d4 at 2100 from r_d4.left",
+      "head": 2100,
+      "centreline_at": {
+        "x": 24850,
+        "y": 12500
+      }
+    }
+  ],
+  "windows": [
+    {
+      "id": "window_1",
+      "room": "r_watch",
+      "width": 2400,
+      "relation": "on r_watch.top",
+      "kind": "fixed",
+      "facing": "N",
+      "sill": 800,
+      "head": 2100
+    },
+    {
+      "id": "window_2",
+      "room": "r_lobby",
+      "width": 800,
+      "relation": "on r_lobby.top at 700 from r_lobby.left",
+      "kind": "fixed",
+      "facing": "N",
+      "sill": 900,
+      "head": 2100
+    },
+    {
+      "id": "window_3",
+      "room": "r_office",
+      "width": 1800,
+      "relation": "on r_office.top at 1700 from r_office.left",
+      "kind": "casement",
+      "facing": "N",
+      "sill": 900,
+      "head": 2100
+    },
+    {
+      "id": "window_4",
+      "room": "r_office",
+      "width": 2400,
+      "relation": "on r_office.top at 5500 from r_office.left",
+      "kind": "casement",
+      "facing": "N",
+      "sill": 900,
+      "head": 2100
+    },
+    {
+      "id": "window_5",
+      "room": "r_office",
+      "width": 1800,
+      "relation": "on r_office.right",
+      "kind": "casement",
+      "facing": "E",
+      "sill": 900,
+      "head": 2100
+    },
+    {
+      "id": "window_6",
+      "room": "r_mess",
+      "width": 1800,
+      "relation": "on r_mess.right at 1200 from r_mess.top",
+      "kind": "casement",
+      "facing": "E",
+      "sill": 900,
+      "head": 2100
+    },
+    {
+      "id": "window_7",
+      "room": "r_mess",
+      "width": 1800,
+      "relation": "on r_mess.right at 4300 from r_mess.top",
+      "kind": "casement",
+      "facing": "E",
+      "sill": 900,
+      "head": 2100
+    },
+    {
+      "id": "window_8",
+      "room": "r_bay",
+      "width": 2400,
+      "relation": "on r_bay.left at 3000 from start",
+      "kind": "fixed",
+      "facing": "W",
+      "sill": 1500,
+      "head": 2100
+    },
+    {
+      "id": "window_9",
+      "room": "r_bay",
+      "width": 2400,
+      "relation": "on r_bay.left at 13000 from start",
+      "kind": "fixed",
+      "facing": "W",
+      "sill": 1500,
+      "head": 2100
+    },
+    {
+      "id": "window_10",
+      "room": "r_decon",
+      "width": 900,
+      "relation": "on r_decon.bottom at 2600 from r_decon.left",
+      "kind": "casement",
+      "facing": "S",
+      "sill": 1500,
+      "head": 2100
+    },
+    {
+      "id": "window_11",
+      "room": "r_d1",
+      "width": 1200,
+      "relation": "on r_d1.bottom",
+      "kind": "casement",
+      "facing": "S",
+      "sill": 900,
+      "head": 2100
+    },
+    {
+      "id": "window_12",
+      "room": "r_d2",
+      "width": 1200,
+      "relation": "on r_d2.bottom",
+      "kind": "casement",
+      "facing": "S",
+      "sill": 900,
+      "head": 2100
+    },
+    {
+      "id": "window_13",
+      "room": "r_d3",
+      "width": 1200,
+      "relation": "on r_d3.bottom",
+      "kind": "casement",
+      "facing": "S",
+      "sill": 900,
+      "head": 2100
+    },
+    {
+      "id": "window_14",
+      "room": "r_d4",
+      "width": 1200,
+      "relation": "on r_d4.bottom",
+      "kind": "casement",
+      "facing": "S",
+      "sill": 900,
+      "head": 2100
+    }
+  ],
+  "openings": [],
+  "furniture": [
+    {
+      "id": "f_console",
+      "category": "desk",
+      "room": "r_watch",
+      "relation": "against r_watch.top offset 1750"
+    },
+    {
+      "id": "office_chair_2",
+      "category": "office_chair",
+      "room": "r_watch",
+      "rotate": 180,
+      "facing": "f_console"
+    },
+    {
+      "id": "filing_cabinet_3",
+      "category": "filing_cabinet",
+      "room": "r_watch",
+      "rotate": 180,
+      "relation": "against r_watch.bottom offset 2600"
+    },
+    {
+      "id": "printer_4",
+      "category": "printer",
+      "room": "r_watch",
+      "rotate": 180,
+      "relation": "against r_watch.bottom offset 1800"
+    },
+    {
+      "id": "bench_5",
+      "category": "bench",
+      "room": "r_lobby",
+      "rotate": 90,
+      "relation": "against r_lobby.right offset 3750"
+    },
+    {
+      "id": "display_cabinet_6",
+      "category": "display_cabinet",
+      "room": "r_lobby",
+      "rotate": 270,
+      "relation": "against r_lobby.left offset 700"
+    },
+    {
+      "id": "f_desk1",
+      "category": "desk",
+      "room": "r_office",
+      "relation": "against r_office.top offset 1000"
+    },
+    {
+      "id": "office_chair_8",
+      "category": "office_chair",
+      "room": "r_office",
+      "rotate": 180,
+      "facing": "f_desk1"
+    },
+    {
+      "id": "f_desk2",
+      "category": "desk",
+      "room": "r_office",
+      "relation": "against r_office.top offset 2500"
+    },
+    {
+      "id": "office_chair_10",
+      "category": "office_chair",
+      "room": "r_office",
+      "rotate": 180,
+      "facing": "f_desk2"
+    },
+    {
+      "id": "bookshelf_11",
+      "category": "bookshelf",
+      "room": "r_office",
+      "rotate": 180,
+      "relation": "against r_office.bottom offset 1200"
+    },
+    {
+      "id": "filing_cabinet_12",
+      "category": "filing_cabinet",
+      "room": "r_office",
+      "rotate": 180,
+      "relation": "against r_office.bottom offset 2800"
+    },
+    {
+      "id": "meeting_table_13",
+      "category": "meeting_table",
+      "room": "r_office"
+    },
+    {
+      "id": "whiteboard_14",
+      "category": "whiteboard",
+      "room": "r_office",
+      "rotate": 180,
+      "relation": "against r_office.bottom offset 5300"
+    },
+    {
+      "id": "rug_15",
+      "category": "rug",
+      "room": "r_gym"
+    },
+    {
+      "id": "bench_16",
+      "category": "bench",
+      "room": "r_gym",
+      "relation": "against r_gym.top offset 600"
+    },
+    {
+      "id": "locker_17",
+      "category": "locker",
+      "room": "r_gear",
+      "rotate": 270,
+      "relation": "against r_gear.left offset 2400"
+    },
+    {
+      "id": "locker_18",
+      "category": "locker",
+      "room": "r_gear",
+      "rotate": 90,
+      "relation": "against r_gear.right offset 2400"
+    },
+    {
+      "id": "locker_19",
+      "category": "locker",
+      "room": "r_gear",
+      "rotate": 270,
+      "relation": "against r_gear.left offset 2900"
+    },
+    {
+      "id": "locker_20",
+      "category": "locker",
+      "room": "r_gear",
+      "rotate": 90,
+      "relation": "against r_gear.right offset 2900"
+    },
+    {
+      "id": "locker_21",
+      "category": "locker",
+      "room": "r_gear",
+      "rotate": 270,
+      "relation": "against r_gear.left offset 3400"
+    },
+    {
+      "id": "locker_22",
+      "category": "locker",
+      "room": "r_gear",
+      "rotate": 90,
+      "relation": "against r_gear.right offset 3400"
+    },
+    {
+      "id": "locker_23",
+      "category": "locker",
+      "room": "r_gear",
+      "rotate": 270,
+      "relation": "against r_gear.left offset 3900"
+    },
+    {
+      "id": "locker_24",
+      "category": "locker",
+      "room": "r_gear",
+      "rotate": 90,
+      "relation": "against r_gear.right offset 3900"
+    },
+    {
+      "id": "locker_25",
+      "category": "locker",
+      "room": "r_gear",
+      "rotate": 270,
+      "relation": "against r_gear.left offset 4400"
+    },
+    {
+      "id": "locker_26",
+      "category": "locker",
+      "room": "r_gear",
+      "rotate": 90,
+      "relation": "against r_gear.right offset 4400"
+    },
+    {
+      "id": "locker_27",
+      "category": "locker",
+      "room": "r_gear",
+      "rotate": 270,
+      "relation": "against r_gear.left offset 4900"
+    },
+    {
+      "id": "locker_28",
+      "category": "locker",
+      "room": "r_gear",
+      "rotate": 90,
+      "relation": "against r_gear.right offset 4900"
+    },
+    {
+      "id": "locker_29",
+      "category": "locker",
+      "room": "r_gear",
+      "rotate": 270,
+      "relation": "against r_gear.left offset 5400"
+    },
+    {
+      "id": "locker_30",
+      "category": "locker",
+      "room": "r_gear",
+      "rotate": 90,
+      "relation": "against r_gear.right offset 5400"
+    },
+    {
+      "id": "locker_31",
+      "category": "locker",
+      "room": "r_gear",
+      "rotate": 270,
+      "relation": "against r_gear.left offset 5900"
+    },
+    {
+      "id": "locker_32",
+      "category": "locker",
+      "room": "r_gear",
+      "rotate": 90,
+      "relation": "against r_gear.right offset 5900"
+    },
+    {
+      "id": "bench_33",
+      "category": "bench",
+      "room": "r_gear"
+    },
+    {
+      "id": "shower_34",
+      "category": "shower",
+      "room": "r_decon"
+    },
+    {
+      "id": "washer_35",
+      "category": "washer",
+      "room": "r_decon",
+      "rotate": 180,
+      "relation": "against r_decon.bottom offset 1000"
+    },
+    {
+      "id": "washer_36",
+      "category": "washer",
+      "room": "r_decon",
+      "rotate": 180,
+      "relation": "against r_decon.bottom offset 1650"
+    },
+    {
+      "id": "dryer_37",
+      "category": "dryer",
+      "room": "r_decon",
+      "rotate": 180,
+      "relation": "against r_decon.bottom offset 2300"
+    },
+    {
+      "id": "laundry_sink_38",
+      "category": "laundry_sink",
+      "room": "r_decon",
+      "rotate": 90,
+      "relation": "against r_decon.right offset 2400"
+    },
+    {
+      "id": "shower_39",
+      "category": "shower",
+      "room": "r_shower"
+    },
+    {
+      "id": "shower_40",
+      "category": "shower",
+      "room": "r_shower"
+    },
+    {
+      "id": "wc_41",
+      "category": "wc",
+      "room": "r_shower",
+      "rotate": 90,
+      "relation": "against r_shower.right offset 1900"
+    },
+    {
+      "id": "basin_42",
+      "category": "basin",
+      "room": "r_shower",
+      "rotate": 90,
+      "relation": "against r_shower.right offset 2800"
+    },
+    {
+      "id": "fridge_43",
+      "category": "fridge",
+      "room": "r_mess",
+      "rotate": 270,
+      "relation": "against r_mess.left offset 500"
+    },
+    {
+      "id": "fridge_44",
+      "category": "fridge",
+      "room": "r_mess",
+      "rotate": 270,
+      "relation": "against r_mess.left offset 1250"
+    },
+    {
+      "id": "counter_45",
+      "category": "counter",
+      "room": "r_mess",
+      "rotate": 270,
+      "relation": "against r_mess.left offset 2150"
+    },
+    {
+      "id": "stove_46",
+      "category": "stove",
+      "room": "r_mess",
+      "rotate": 270,
+      "relation": "against r_mess.left offset 3100"
+    },
+    {
+      "id": "range_hood_47",
+      "category": "range_hood",
+      "room": "r_mess",
+      "rotate": 270,
+      "relation": "against r_mess.left offset 3100"
+    },
+    {
+      "id": "counter_48",
+      "category": "counter",
+      "room": "r_mess",
+      "rotate": 270,
+      "relation": "against r_mess.left offset 4050"
+    },
+    {
+      "id": "kitchen_sink_49",
+      "category": "kitchen_sink",
+      "room": "r_mess",
+      "rotate": 270,
+      "relation": "against r_mess.left offset 5000"
+    },
+    {
+      "id": "dishwasher_50",
+      "category": "dishwasher",
+      "room": "r_mess",
+      "rotate": 270,
+      "relation": "against r_mess.left offset 5750"
+    },
+    {
+      "id": "dining_table_51",
+      "category": "dining_table",
+      "room": "r_mess"
+    },
+    {
+      "id": "f_tv",
+      "category": "tv_unit",
+      "room": "r_mess",
+      "relation": "against r_mess.top offset 5600"
+    },
+    {
+      "id": "sofa_53",
+      "category": "sofa",
+      "room": "r_mess",
+      "rotate": 180,
+      "facing": "f_tv"
+    },
+    {
+      "id": "coffee_table_54",
+      "category": "coffee_table",
+      "room": "r_mess"
+    },
+    {
+      "id": "bed_55",
+      "category": "bed"
+    },
+    {
+      "id": "nightstand_56",
+      "category": "nightstand"
+    },
+    {
+      "id": "wardrobe_57",
+      "category": "wardrobe",
+      "rotate": 90
+    },
+    {
+      "id": "bed_58",
+      "category": "bed"
+    },
+    {
+      "id": "nightstand_59",
+      "category": "nightstand"
+    },
+    {
+      "id": "wardrobe_60",
+      "category": "wardrobe",
+      "rotate": 90
+    },
+    {
+      "id": "bed_61",
+      "category": "bed"
+    },
+    {
+      "id": "nightstand_62",
+      "category": "nightstand"
+    },
+    {
+      "id": "wardrobe_63",
+      "category": "wardrobe",
+      "rotate": 90
+    },
+    {
+      "id": "bed_64",
+      "category": "bed"
+    },
+    {
+      "id": "nightstand_65",
+      "category": "nightstand"
+    },
+    {
+      "id": "wardrobe_66",
+      "category": "wardrobe",
+      "rotate": 90
+    },
+    {
+      "id": "car_67",
+      "category": "car"
+    },
+    {
+      "id": "car_68",
+      "category": "car"
+    },
+    {
+      "id": "car_69",
+      "category": "car"
+    },
+    {
+      "id": "car_70",
+      "category": "car"
+    },
+    {
+      "id": "car_71",
+      "category": "car"
+    },
+    {
+      "id": "car_72",
+      "category": "car"
+    },
+    {
+      "id": "tree_73",
+      "category": "tree"
+    },
+    {
+      "id": "tree_74",
+      "category": "tree"
+    }
+  ],
+  "outdoor": [
+    {
+      "id": "g_walk",
+      "kind": "paving",
+      "label": "Footpath",
+      "area_m2": 45.45,
+      "bbox": {
+        "x": -4650,
+        "y": -10500,
+        "w": 30300,
+        "h": 1500
+      }
+    },
+    {
+      "id": "g_apron",
+      "kind": "driveway",
+      "label": "Apron",
+      "area_m2": 181.87,
+      "bbox": {
+        "x": -4650,
+        "y": -9000,
+        "w": 20550,
+        "h": 8850
+      }
+    },
+    {
+      "id": "g_path",
+      "kind": "paving",
+      "area_m2": 8.85,
+      "bbox": {
+        "x": 15900,
+        "y": -9000,
+        "w": 1000,
+        "h": 8850
+      }
+    },
+    {
+      "id": "g_park",
+      "kind": "driveway",
+      "label": "Visitor parking",
+      "area_m2": 39.38,
+      "bbox": {
+        "x": 16900,
+        "y": -9000,
+        "w": 8750,
+        "h": 4500
+      }
+    },
+    {
+      "id": "g_lawn_e",
+      "kind": "lawn",
+      "area_m2": 38.06,
+      "bbox": {
+        "x": 16900,
+        "y": -4500,
+        "w": 8750,
+        "h": 4350
+      }
+    },
+    {
+      "id": "g_lane",
+      "kind": "driveway",
+      "label": "Return lane",
+      "area_m2": 77.85,
+      "bbox": {
+        "x": -4650,
+        "y": -150,
+        "w": 4500,
+        "h": 17300
+      }
+    },
+    {
+      "id": "g_yard",
+      "kind": "paving",
+      "label": "Drill yard",
+      "area_m2": 308.79,
+      "bbox": {
+        "x": -4650,
+        "y": 17150,
+        "w": 21150,
+        "h": 15000
+      }
+    },
+    {
+      "id": "g_crew",
+      "kind": "paving",
+      "label": "Crew path",
+      "area_m2": 8.46,
+      "bbox": {
+        "x": 9450,
+        "y": 17150,
+        "w": 7050,
+        "h": 1200
+      }
+    },
+    {
+      "id": "g_staff",
+      "kind": "driveway",
+      "label": "Staff parking",
+      "area_m2": 64.05,
+      "bbox": {
+        "x": 16500,
+        "y": 17150,
+        "w": 9150,
+        "h": 7000
+      }
+    }
+  ],
+  "derived_walls": [
+    {
+      "from": "rooms",
+      "name": "exterior",
+      "dropped": [
+        {
+          "x1": 11000,
+          "y1": 17000,
+          "x2": 11000,
+          "y2": 0,
+          "by": "exterior_1"
+        }
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_watch|r_gear",
+      "between": [
+        "r_watch",
+        "r_gear"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_watch|r_lobby",
+      "between": [
+        "r_watch",
+        "r_lobby"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_gear|r_turn",
+      "between": [
+        "r_gear",
+        "r_turn"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_gear|r_corr",
+      "between": [
+        "r_gear",
+        "r_corr"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_turn|r_decon",
+      "between": [
+        "r_turn",
+        "r_decon"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_turn|r_corr",
+      "between": [
+        "r_turn",
+        "r_corr"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_decon|r_d1",
+      "between": [
+        "r_decon",
+        "r_d1"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_lobby|r_office",
+      "between": [
+        "r_lobby",
+        "r_office"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_lobby|r_corr",
+      "between": [
+        "r_lobby",
+        "r_corr"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_lobby|r_shower",
+      "between": [
+        "r_lobby",
+        "r_shower"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_office|r_shower",
+      "between": [
+        "r_office",
+        "r_shower"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_office|r_mess",
+      "between": [
+        "r_office",
+        "r_mess"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_corr|r_shower",
+      "between": [
+        "r_corr",
+        "r_shower"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_corr|r_gym",
+      "between": [
+        "r_corr",
+        "r_gym"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_corr|r_gym#2",
+      "between": [
+        "r_corr",
+        "r_gym"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_corr|r_mess",
+      "between": [
+        "r_corr",
+        "r_mess"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_corr|r_d1",
+      "between": [
+        "r_corr",
+        "r_d1"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_corr|r_d2",
+      "between": [
+        "r_corr",
+        "r_d2"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_corr|r_d3",
+      "between": [
+        "r_corr",
+        "r_d3"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_corr|r_d4",
+      "between": [
+        "r_corr",
+        "r_d4"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_shower|r_gym",
+      "between": [
+        "r_shower",
+        "r_gym"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_shower|r_mess",
+      "between": [
+        "r_shower",
+        "r_mess"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_gym|r_mess",
+      "between": [
+        "r_gym",
+        "r_mess"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_d1|r_d2",
+      "between": [
+        "r_d1",
+        "r_d2"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_d2|r_d3",
+      "between": [
+        "r_d2",
+        "r_d3"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_d3|r_d4",
+      "between": [
+        "r_d3",
+        "r_d4"
+      ]
+    },
+    {
+      "from": "around",
+      "name": "exterior_1",
+      "around": [
+        "r_bay"
+      ]
+    }
+  ],
+  "heights": {
+    "storey_height": 3000,
+    "elevation": 0,
+    "walls": [
+      {
+        "id": "exterior_1",
+        "height": 5200
+      },
+      {
+        "id": "exterior",
+        "height": 3000
+      },
+      {
+        "id": "r_watch|r_gear",
+        "height": 3000
+      },
+      {
+        "id": "r_watch|r_lobby",
+        "height": 3000
+      },
+      {
+        "id": "r_gear|r_turn",
+        "height": 3000
+      },
+      {
+        "id": "r_gear|r_corr",
+        "height": 3000
+      },
+      {
+        "id": "r_turn|r_decon",
+        "height": 3000
+      },
+      {
+        "id": "r_turn|r_corr",
+        "height": 3000
+      },
+      {
+        "id": "r_decon|r_d1",
+        "height": 3000
+      },
+      {
+        "id": "r_lobby|r_office",
+        "height": 3000
+      },
+      {
+        "id": "r_lobby|r_corr",
+        "height": 3000
+      },
+      {
+        "id": "r_lobby|r_shower",
+        "height": 3000
+      },
+      {
+        "id": "r_office|r_shower",
+        "height": 3000
+      },
+      {
+        "id": "r_office|r_mess",
+        "height": 3000
+      },
+      {
+        "id": "r_corr|r_shower",
+        "height": 3000
+      },
+      {
+        "id": "r_corr|r_gym",
+        "height": 3000
+      },
+      {
+        "id": "r_corr|r_gym#2",
+        "height": 3000
+      },
+      {
+        "id": "r_corr|r_mess",
+        "height": 3000
+      },
+      {
+        "id": "r_corr|r_d1",
+        "height": 3000
+      },
+      {
+        "id": "r_corr|r_d2",
+        "height": 3000
+      },
+      {
+        "id": "r_corr|r_d3",
+        "height": 3000
+      },
+      {
+        "id": "r_corr|r_d4",
+        "height": 3000
+      },
+      {
+        "id": "r_shower|r_gym",
+        "height": 3000
+      },
+      {
+        "id": "r_shower|r_mess",
+        "height": 3000
+      },
+      {
+        "id": "r_gym|r_mess",
+        "height": 3000
+      },
+      {
+        "id": "r_d1|r_d2",
+        "height": 3000
+      },
+      {
+        "id": "r_d2|r_d3",
+        "height": 3000
+      },
+      {
+        "id": "r_d3|r_d4",
+        "height": 3000
+      }
+    ]
+  },
+  "access": {
+    "entrances": [
+      "door_1",
+      "door_2",
+      "door_3",
+      "door_4",
+      "d_crew",
+      "d_entry"
+    ],
+    "hasEntrance": true,
+    "edges": [
+      {
+        "doorId": "door_1",
+        "kind": "door",
+        "between": [
+          "exterior",
+          "r_bay"
+        ],
+        "nominalWidth": 4200,
+        "estimatedClearWidth": 4140,
+        "hostCategory": "exterior",
+        "hostWallId": "exterior_1",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "door_2",
+        "kind": "door",
+        "between": [
+          "exterior",
+          "r_bay"
+        ],
+        "nominalWidth": 4200,
+        "estimatedClearWidth": 4140,
+        "hostCategory": "exterior",
+        "hostWallId": "exterior_1",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "door_3",
+        "kind": "door",
+        "between": [
+          "exterior",
+          "r_bay"
+        ],
+        "nominalWidth": 4200,
+        "estimatedClearWidth": 4140,
+        "hostCategory": "exterior",
+        "hostWallId": "exterior_1",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "door_4",
+        "kind": "door",
+        "between": [
+          "exterior",
+          "r_bay"
+        ],
+        "nominalWidth": 4200,
+        "estimatedClearWidth": 4140,
+        "hostCategory": "exterior",
+        "hostWallId": "exterior_1",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_crew",
+        "kind": "door",
+        "between": [
+          "exterior",
+          "r_bay"
+        ],
+        "nominalWidth": 900,
+        "estimatedClearWidth": 840,
+        "hostCategory": "exterior",
+        "hostWallId": "exterior_1",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_watch_bay",
+        "kind": "door",
+        "between": [
+          "r_bay",
+          "r_watch"
+        ],
+        "nominalWidth": 900,
+        "estimatedClearWidth": 840,
+        "hostCategory": "exterior",
+        "hostWallId": "exterior_1",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_gear_bay",
+        "kind": "door",
+        "between": [
+          "r_bay",
+          "r_gear"
+        ],
+        "nominalWidth": 1600,
+        "estimatedClearWidth": 740,
+        "hostCategory": "exterior",
+        "hostWallId": "exterior_1",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_turn_bay",
+        "kind": "door",
+        "between": [
+          "r_bay",
+          "r_turn"
+        ],
+        "nominalWidth": 1000,
+        "estimatedClearWidth": 940,
+        "hostCategory": "exterior",
+        "hostWallId": "exterior_1",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_decon_bay",
+        "kind": "door",
+        "between": [
+          "r_bay",
+          "r_decon"
+        ],
+        "nominalWidth": 1000,
+        "estimatedClearWidth": 940,
+        "hostCategory": "exterior",
+        "hostWallId": "exterior_1",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_entry",
+        "kind": "door",
+        "between": [
+          "exterior",
+          "r_lobby"
+        ],
+        "nominalWidth": 1000,
+        "estimatedClearWidth": 940,
+        "hostCategory": "exterior",
+        "hostWallId": "exterior",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_watch",
+        "kind": "door",
+        "between": [
+          "r_watch",
+          "r_lobby"
+        ],
+        "nominalWidth": 900,
+        "estimatedClearWidth": 840,
+        "hostCategory": "partition",
+        "hostWallId": "r_watch|r_lobby",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_office",
+        "kind": "door",
+        "between": [
+          "r_lobby",
+          "r_office"
+        ],
+        "nominalWidth": 900,
+        "estimatedClearWidth": 840,
+        "hostCategory": "partition",
+        "hostWallId": "r_lobby|r_office",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_lobby",
+        "kind": "door",
+        "between": [
+          "r_lobby",
+          "r_corr"
+        ],
+        "nominalWidth": 900,
+        "estimatedClearWidth": 840,
+        "hostCategory": "partition",
+        "hostWallId": "r_lobby|r_corr",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_shower",
+        "kind": "door",
+        "between": [
+          "r_corr",
+          "r_shower"
+        ],
+        "nominalWidth": 800,
+        "estimatedClearWidth": 740,
+        "hostCategory": "partition",
+        "hostWallId": "r_corr|r_shower",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_gym",
+        "kind": "door",
+        "between": [
+          "r_corr",
+          "r_gym"
+        ],
+        "nominalWidth": 800,
+        "estimatedClearWidth": 740,
+        "hostCategory": "partition",
+        "hostWallId": "r_corr|r_gym",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_mess",
+        "kind": "door",
+        "between": [
+          "r_corr",
+          "r_mess"
+        ],
+        "nominalWidth": 1600,
+        "estimatedClearWidth": 740,
+        "hostCategory": "partition",
+        "hostWallId": "r_corr|r_mess",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_turn",
+        "kind": "door",
+        "between": [
+          "r_turn",
+          "r_corr"
+        ],
+        "nominalWidth": 900,
+        "estimatedClearWidth": 840,
+        "hostCategory": "partition",
+        "hostWallId": "r_turn|r_corr",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_decon",
+        "kind": "door",
+        "between": [
+          "r_turn",
+          "r_decon"
+        ],
+        "nominalWidth": 900,
+        "estimatedClearWidth": 840,
+        "hostCategory": "partition",
+        "hostWallId": "r_turn|r_decon",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_d1",
+        "kind": "door",
+        "between": [
+          "r_corr",
+          "r_d1"
+        ],
+        "nominalWidth": 800,
+        "estimatedClearWidth": 740,
+        "hostCategory": "partition",
+        "hostWallId": "r_corr|r_d1",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_d2",
+        "kind": "door",
+        "between": [
+          "r_corr",
+          "r_d2"
+        ],
+        "nominalWidth": 800,
+        "estimatedClearWidth": 740,
+        "hostCategory": "partition",
+        "hostWallId": "r_corr|r_d2",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_d3",
+        "kind": "door",
+        "between": [
+          "r_corr",
+          "r_d3"
+        ],
+        "nominalWidth": 800,
+        "estimatedClearWidth": 740,
+        "hostCategory": "partition",
+        "hostWallId": "r_corr|r_d3",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_d4",
+        "kind": "door",
+        "between": [
+          "r_corr",
+          "r_d4"
+        ],
+        "nominalWidth": 800,
+        "estimatedClearWidth": 740,
+        "hostCategory": "partition",
+        "hostWallId": "r_corr|r_d4",
+        "exterior": false,
+        "ambiguous": false
+      }
+    ],
+    "rooms": [
+      {
+        "id": "r_bay",
+        "depthFromEntrance": 1,
+        "reachable": true,
+        "bottleneckClearWidth": 4140,
+        "depthFromMainEntrance": 3
+      },
+      {
+        "id": "r_watch",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 840,
+        "depthFromMainEntrance": 2
+      },
+      {
+        "id": "r_gear",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 740,
+        "depthFromMainEntrance": 4
+      },
+      {
+        "id": "r_turn",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 940,
+        "depthFromMainEntrance": 3
+      },
+      {
+        "id": "r_decon",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 940,
+        "depthFromMainEntrance": 4
+      },
+      {
+        "id": "r_lobby",
+        "depthFromEntrance": 1,
+        "reachable": true,
+        "bottleneckClearWidth": 940,
+        "depthFromMainEntrance": 1
+      },
+      {
+        "id": "r_office",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 840,
+        "depthFromMainEntrance": 2
+      },
+      {
+        "id": "r_corr",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 840,
+        "depthFromMainEntrance": 2
+      },
+      {
+        "id": "r_shower",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 740,
+        "depthFromMainEntrance": 3
+      },
+      {
+        "id": "r_gym",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 740,
+        "depthFromMainEntrance": 3
+      },
+      {
+        "id": "r_mess",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 740,
+        "depthFromMainEntrance": 3
+      },
+      {
+        "id": "r_d1",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 740,
+        "depthFromMainEntrance": 3
+      },
+      {
+        "id": "r_d2",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 740,
+        "depthFromMainEntrance": 3
+      },
+      {
+        "id": "r_d3",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 740,
+        "depthFromMainEntrance": 3
+      },
+      {
+        "id": "r_d4",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 740,
+        "depthFromMainEntrance": 3
+      }
+    ],
+    "mainEntrance": {
+      "door": "d_entry",
+      "basis": "entry-room",
+      "candidates": [
+        "d_entry"
+      ]
+    }
+  },
+  "circulation": {
+    "entranceId": "door_1",
+    "cellSizeMm": 100,
+    "bodyRadiusMm": 300,
+    "rooms": [
+      {
+        "roomId": "r_bay",
+        "walkDistanceMm": 9900,
+        "bottleneckClearWidthMm": 4140,
+        "detourRatio": 1.18,
+        "entranceId": "door_3"
+      },
+      {
+        "roomId": "r_watch",
+        "walkDistanceMm": 5600,
+        "bottleneckClearWidthMm": 840,
+        "detourRatio": 1.36,
+        "entranceId": "d_entry"
+      },
+      {
+        "roomId": "r_gear",
+        "walkDistanceMm": 12300,
+        "bottleneckClearWidthMm": 740,
+        "detourRatio": 1.38,
+        "entranceId": "door_3"
+      },
+      {
+        "roomId": "r_turn",
+        "walkDistanceMm": 7600,
+        "bottleneckClearWidthMm": 940,
+        "detourRatio": 1.35,
+        "entranceId": "d_crew"
+      },
+      {
+        "roomId": "r_decon",
+        "walkDistanceMm": 4600,
+        "bottleneckClearWidthMm": 940,
+        "detourRatio": 1.4,
+        "entranceId": "d_crew"
+      },
+      {
+        "roomId": "r_lobby",
+        "walkDistanceMm": 2300,
+        "bottleneckClearWidthMm": 940,
+        "detourRatio": 1.14,
+        "entranceId": "d_entry"
+      },
+      {
+        "roomId": "r_office",
+        "walkDistanceMm": 6800,
+        "bottleneckClearWidthMm": 840,
+        "detourRatio": 1.31,
+        "entranceId": "d_entry"
+      },
+      {
+        "roomId": "r_corr",
+        "walkDistanceMm": 10400,
+        "bottleneckClearWidthMm": 840,
+        "detourRatio": 1.41,
+        "entranceId": "d_crew"
+      },
+      {
+        "roomId": "r_shower",
+        "walkDistanceMm": 10100,
+        "bottleneckClearWidthMm": 740,
+        "detourRatio": 1.67,
+        "entranceId": "d_entry"
+      },
+      {
+        "roomId": "r_gym",
+        "walkDistanceMm": 12800,
+        "bottleneckClearWidthMm": 740,
+        "detourRatio": 1.37,
+        "entranceId": "d_entry"
+      },
+      {
+        "roomId": "r_mess",
+        "walkDistanceMm": 20800,
+        "bottleneckClearWidthMm": 740,
+        "detourRatio": 1.4,
+        "entranceId": "d_crew"
+      },
+      {
+        "roomId": "r_d1",
+        "walkDistanceMm": 14100,
+        "bottleneckClearWidthMm": 740,
+        "detourRatio": 2.33,
+        "entranceId": "d_crew"
+      },
+      {
+        "roomId": "r_d2",
+        "walkDistanceMm": 16900,
+        "bottleneckClearWidthMm": 740,
+        "detourRatio": 1.94,
+        "entranceId": "d_crew"
+      },
+      {
+        "roomId": "r_d3",
+        "walkDistanceMm": 19600,
+        "bottleneckClearWidthMm": 740,
+        "detourRatio": 1.72,
+        "entranceId": "d_crew"
+      },
+      {
+        "roomId": "r_d4",
+        "walkDistanceMm": 22400,
+        "bottleneckClearWidthMm": 740,
+        "detourRatio": 1.58,
+        "entranceId": "d_crew"
+      }
+    ],
+    "routes": [
+      {
+        "fromRoomId": "r_d1",
+        "toRoomId": "r_shower",
+        "walkDistanceMm": 11100,
+        "bottleneckClearWidthMm": 740,
+        "detourRatio": 1.29
+      },
+      {
+        "fromRoomId": "r_d2",
+        "toRoomId": "r_shower",
+        "walkDistanceMm": 13900,
+        "bottleneckClearWidthMm": 740,
+        "detourRatio": 1.61
+      },
+      {
+        "fromRoomId": "r_d3",
+        "toRoomId": "r_shower",
+        "walkDistanceMm": 16600,
+        "bottleneckClearWidthMm": 740,
+        "detourRatio": 1.76
+      },
+      {
+        "fromRoomId": "r_d4",
+        "toRoomId": "r_shower",
+        "walkDistanceMm": 19400,
+        "bottleneckClearWidthMm": 740,
+        "detourRatio": 1.77
+      }
+    ]
+  },
+  "totals": {
+    "rooms": 15,
+    "doors": 22,
+    "windows": 14,
+    "floor_area_m2": 433.52,
+    "gross_internal_area_omitted": "exterior-ring-subdivided",
+    "gross_internal_area_all_levels_omitted": {
+      "reason": "exterior-ring-subdivided"
+    },
+    "net_floor_area_m2": 406.85,
+    "outdoor_area_m2": 772.76
+  },
+  "input_graph": {
+    "r_bay": [
+      "r_watch",
+      "r_gear",
+      "r_turn",
+      "r_decon"
+    ],
+    "r_watch": [
+      "r_bay",
+      "r_lobby"
+    ],
+    "r_gear": [
+      "r_bay"
+    ],
+    "r_turn": [
+      "r_bay",
+      "r_decon",
+      "r_corr"
+    ],
+    "r_decon": [
+      "r_bay",
+      "r_turn"
+    ],
+    "r_lobby": [
+      "r_watch",
+      "r_office",
+      "r_corr"
+    ],
+    "r_office": [
+      "r_lobby"
+    ],
+    "r_corr": [
+      "r_turn",
+      "r_lobby",
+      "r_shower",
+      "r_gym",
+      "r_mess",
+      "r_d1",
+      "r_d2",
+      "r_d3",
+      "r_d4"
+    ],
+    "r_shower": [
+      "r_corr"
+    ],
+    "r_gym": [
+      "r_corr"
+    ],
+    "r_mess": [
+      "r_corr"
+    ],
+    "r_d1": [
+      "r_corr"
+    ],
+    "r_d2": [
+      "r_corr"
+    ],
+    "r_d3": [
+      "r_corr"
+    ],
+    "r_d4": [
+      "r_corr"
+    ]
+  },
+  "freedom": {
+    "rooms": {
+      "total": 15,
+      "absolute": 15,
+      "relational": 0,
+      "strip": 0
+    },
+    "openings": {
+      "total": 36,
+      "attached": 0,
+      "absolute": 0,
+      "relational": 36
+    },
+    "furniture": {
+      "total": 74,
+      "anchored": 3,
+      "againstWall": 0,
+      "absolute": 29,
+      "relational": 42
+    },
+    "elements": [
+      {
+        "id": "r_bay",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "r_watch",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "r_gear",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "r_turn",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "r_decon",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "r_lobby",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "r_office",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "r_corr",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "r_shower",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "r_gym",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "r_mess",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "r_d1",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "r_d2",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "r_d3",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "r_d4",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "door_1",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "door_2",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "door_3",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "door_4",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "d_crew",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "d_watch_bay",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "d_gear_bay",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "d_turn_bay",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "d_decon_bay",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "d_entry",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "d_watch",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "d_office",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "d_lobby",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "d_shower",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "d_gym",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "d_mess",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "d_turn",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "d_decon",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "d_d1",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "d_d2",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "d_d3",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "d_d4",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "window_1",
+        "kind": "window",
+        "placement": "relational"
+      },
+      {
+        "id": "window_2",
+        "kind": "window",
+        "placement": "relational"
+      },
+      {
+        "id": "window_3",
+        "kind": "window",
+        "placement": "relational"
+      },
+      {
+        "id": "window_4",
+        "kind": "window",
+        "placement": "relational"
+      },
+      {
+        "id": "window_5",
+        "kind": "window",
+        "placement": "relational"
+      },
+      {
+        "id": "window_6",
+        "kind": "window",
+        "placement": "relational"
+      },
+      {
+        "id": "window_7",
+        "kind": "window",
+        "placement": "relational"
+      },
+      {
+        "id": "window_8",
+        "kind": "window",
+        "placement": "relational"
+      },
+      {
+        "id": "window_9",
+        "kind": "window",
+        "placement": "relational"
+      },
+      {
+        "id": "window_10",
+        "kind": "window",
+        "placement": "relational"
+      },
+      {
+        "id": "window_11",
+        "kind": "window",
+        "placement": "relational"
+      },
+      {
+        "id": "window_12",
+        "kind": "window",
+        "placement": "relational"
+      },
+      {
+        "id": "window_13",
+        "kind": "window",
+        "placement": "relational"
+      },
+      {
+        "id": "window_14",
+        "kind": "window",
+        "placement": "relational"
+      },
+      {
+        "id": "f_console",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "office_chair_2",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "filing_cabinet_3",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "printer_4",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "bench_5",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "display_cabinet_6",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "f_desk1",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "office_chair_8",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "f_desk2",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "office_chair_10",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "bookshelf_11",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "filing_cabinet_12",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "meeting_table_13",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "whiteboard_14",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "rug_15",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "bench_16",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "locker_17",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "locker_18",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "locker_19",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "locker_20",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "locker_21",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "locker_22",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "locker_23",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "locker_24",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "locker_25",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "locker_26",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "locker_27",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "locker_28",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "locker_29",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "locker_30",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "locker_31",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "locker_32",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "bench_33",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "shower_34",
+        "kind": "furniture",
+        "placement": "anchored"
+      },
+      {
+        "id": "washer_35",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "washer_36",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "dryer_37",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "laundry_sink_38",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "shower_39",
+        "kind": "furniture",
+        "placement": "anchored"
+      },
+      {
+        "id": "shower_40",
+        "kind": "furniture",
+        "placement": "anchored"
+      },
+      {
+        "id": "wc_41",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "basin_42",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "fridge_43",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "fridge_44",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "counter_45",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "stove_46",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "range_hood_47",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "counter_48",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "kitchen_sink_49",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "dishwasher_50",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "dining_table_51",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "f_tv",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "sofa_53",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "coffee_table_54",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "bed_55",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "nightstand_56",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "wardrobe_57",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "bed_58",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "nightstand_59",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "wardrobe_60",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "bed_61",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "nightstand_62",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "wardrobe_63",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "bed_64",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "nightstand_65",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "wardrobe_66",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "car_67",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "car_68",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "car_69",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "car_70",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "car_71",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "car_72",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "tree_73",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "tree_74",
+        "kind": "furniture",
+        "placement": "absolute"
+      }
+    ],
+    "walls": {
+      "total": 28,
+      "derived": 27,
+      "absolute": 0,
+      "relational": 1
+    }
+  },
+  "schedule": [
+    {
+      "no": "01",
+      "id": "r_bay",
+      "name": "Appliance bay",
+      "area_m2": 187,
+      "net_area_m2": 178.69,
+      "zone": "ops"
+    },
+    {
+      "no": "02",
+      "id": "r_watch",
+      "name": "Watch room",
+      "area_m2": 15.75,
+      "net_area_m2": 14.19,
+      "zone": "ops"
+    },
+    {
+      "no": "03",
+      "id": "r_gear",
+      "name": "Gear room",
+      "area_m2": 22.75,
+      "net_area_m2": 21.12,
+      "zone": "ops"
+    },
+    {
+      "no": "04",
+      "id": "r_turn",
+      "name": "Turnout",
+      "area_m2": 5.25,
+      "net_area_m2": 4.62,
+      "zone": "ops"
+    },
+    {
+      "no": "05",
+      "id": "r_decon",
+      "name": "Decon",
+      "area_m2": 15.75,
+      "net_area_m2": 14.19,
+      "zone": "ops"
+    },
+    {
+      "no": "06",
+      "id": "r_lobby",
+      "name": "Lobby",
+      "area_m2": 13.5,
+      "net_area_m2": 12.47,
+      "zone": "public"
+    },
+    {
+      "no": "07",
+      "id": "r_office",
+      "name": "Office / training",
+      "area_m2": 36,
+      "net_area_m2": 33.54,
+      "zone": "public"
+    },
+    {
+      "no": "08",
+      "id": "r_corr",
+      "name": "Corridor",
+      "area_m2": 26.25,
+      "net_area_m2": 24.22,
+      "zone": "living"
+    },
+    {
+      "no": "09",
+      "id": "r_shower",
+      "name": "Showers",
+      "area_m2": 8.75,
+      "net_area_m2": 8.16,
+      "zone": "living"
+    },
+    {
+      "no": "10",
+      "id": "r_gym",
+      "name": "Fitness",
+      "area_m2": 7.5,
+      "net_area_m2": 6.96,
+      "zone": "living"
+    },
+    {
+      "no": "11",
+      "id": "r_mess",
+      "name": "Kitchen / mess",
+      "area_m2": 45.5,
+      "net_area_m2": 43.52,
+      "zone": "living"
+    },
+    {
+      "no": "12",
+      "id": "r_d1",
+      "name": "Dorm 1",
+      "area_m2": 12.38,
+      "net_area_m2": 11.4,
+      "zone": "living"
+    },
+    {
+      "no": "13",
+      "id": "r_d2",
+      "name": "Dorm 2",
+      "area_m2": 12.38,
+      "net_area_m2": 11.4,
+      "zone": "living"
+    },
+    {
+      "no": "14",
+      "id": "r_d3",
+      "name": "Dorm 3",
+      "area_m2": 12.38,
+      "net_area_m2": 11.4,
+      "zone": "living"
+    },
+    {
+      "no": "15",
+      "id": "r_d4",
+      "name": "Dorm 4",
+      "area_m2": 12.38,
+      "net_area_m2": 10.97,
+      "zone": "living"
+    }
+  ],
+  "zones": [
+    {
+      "id": "ops",
+      "label": "Operations",
+      "path": "ops",
+      "rooms": [
+        "r_bay",
+        "r_watch",
+        "r_gear",
+        "r_turn",
+        "r_decon"
+      ],
+      "room_count": 5,
+      "floor_area_m2": 246.5
+    },
+    {
+      "id": "public",
+      "label": "Public",
+      "path": "public",
+      "rooms": [
+        "r_lobby",
+        "r_office"
+      ],
+      "room_count": 2,
+      "floor_area_m2": 49.5
+    },
+    {
+      "id": "living",
+      "label": "Living quarters",
+      "path": "living",
+      "rooms": [
+        "r_corr",
+        "r_shower",
+        "r_gym",
+        "r_mess",
+        "r_d1",
+        "r_d2",
+        "r_d3",
+        "r_d4"
+      ],
+      "room_count": 8,
+      "floor_area_m2": 137.52
+    }
+  ],
+  "diagnostics": []
+}

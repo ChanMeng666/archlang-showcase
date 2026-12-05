@@ -1,0 +1,105 @@
+{
+  "paths": [
+    {
+      "points": [
+        [
+          2400,
+          -600
+        ],
+        [
+          2400,
+          2500
+        ],
+        [
+          8000,
+          2500
+        ],
+        [
+          8000,
+          3700
+        ]
+      ],
+      "arrow": true,
+      "color": "#c1121f"
+    }
+  ],
+  "highlights": [
+    {
+      "rect": [
+        13200,
+        3900,
+        1400,
+        5700
+      ],
+      "n": 2,
+      "color": "#8052ff"
+    },
+    {
+      "rect": [
+        9700,
+        7700,
+        2600,
+        700
+      ],
+      "n": 3,
+      "color": "#8052ff"
+    },
+    {
+      "rect": [
+        5650,
+        6150,
+        3250,
+        1650
+      ],
+      "n": 4,
+      "color": "#8052ff"
+    }
+  ],
+  "markers": [
+    {
+      "at": [
+        2400,
+        -600
+      ],
+      "n": 1,
+      "color": "#c1121f"
+    },
+    {
+      "at": [
+        0,
+        -2700
+      ],
+      "n": 1,
+      "text": "Gate, bench, stepping stones",
+      "color": "#c1121f"
+    },
+    {
+      "at": [
+        10000,
+        -2700
+      ],
+      "n": 2,
+      "text": "Veranda under the eaves",
+      "color": "#8052ff"
+    },
+    {
+      "at": [
+        0,
+        -1700
+      ],
+      "n": 3,
+      "text": "Low window, sill 300",
+      "color": "#8052ff"
+    },
+    {
+      "at": [
+        10000,
+        -1700
+      ],
+      "n": 4,
+      "text": "The host's room",
+      "color": "#8052ff"
+    }
+  ],
+  "note": "1: guests come in at the gate, wait on the bench inside it and cross the moss on stepping stones to the vestibule, where shoes come off. 2: the veranda wraps the tea room's east and south sides; one roof polygon covers the rooms and the deck. 3: the window in the tea room's south wall has a 300 mm sill, so it frames the pond for guests kneeling on the floor. 4: the host works from the preparation room, with a sliding door into the tea room and a door out to the garden."
+}

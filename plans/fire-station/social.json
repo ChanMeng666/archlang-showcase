@@ -1,0 +1,20 @@
+{
+  "title": "Fire Station",
+  "hook": "A two-bay fire station. The engines drive through: out of the front doors, back down the lane and in from the drill yard.",
+  "headline": [
+    "Out the front,",
+    "in from the yard."
+  ],
+  "features": "{rooms} · {area} · 5.2 m bay · {lint}",
+  "url": "archlang.uk/showcase",
+  "codeLines": [
+    67,
+    70
+  ],
+  "planCrop": {
+    "x": 0.12589,
+    "y": 0.05901,
+    "w": 0.7619,
+    "h": 0.57239
+  }
+}
