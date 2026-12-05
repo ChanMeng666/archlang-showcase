@@ -49,10 +49,13 @@ between two tokens that would otherwise merge, so `…b}door on…` needs no sep
 ## What the compiler says it is
 
 Nothing below is written in the source. It is derived, and it is how you know 280 bytes bought a
-building rather than a picture of one:
+building rather than a picture of one.
 
-> "Home": 2 rooms, 24 m² to wall centrelines (21.66 m² net): Living (16 m²), Bed (8 m²); 1 door,
-> 2 windows.
+`describe --json` returns this caption ([describe.json](describe.json)):
+
+```
+"Home" — a 2-room floor plan, 24 m² total: Living (16 m²), Bed (8 m²); 1 door, 2 windows, entrance via door_1.
+```
 
 | Fact | Where it comes from |
 | --- | --- |

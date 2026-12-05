@@ -6,7 +6,7 @@
       "source": {
         "path": "plans/villa-rotonda/plan.arch",
         "external": true,
-        "sha256": "eb7f199b2ac7f68d54d6088f3080f320f641c5b2538f419aa0c3d839167ce6fb"
+        "sha256": "ecab2f0d54049e748d85748ed1d9ada47c46ec78bab0262c8d04ce632542fc92"
       },
       "posters": [
         {
@@ -64,7 +64,7 @@
         },
         {
           "path": "plans/villa-rotonda/plan-3d.replay.mp4",
-          "bytes": 478935,
+          "bytes": 478817,
           "archlang": "1.71.0",
           "archlang3d": "0.11.1"
         }

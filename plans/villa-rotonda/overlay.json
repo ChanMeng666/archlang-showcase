@@ -49,5 +49,5 @@
       "color": "#8052ff"
     }
   ],
-  "note": "Drawn after Palladio's plate in I quattro libri dell'architettura, Book II. 1: the sala is a `room circle`, 30 Vicentine feet across inside, its area computed from the circle. 2: the corner is a component placed four times, by `mirror x`, `mirror y` and `rotate 180`, because the villa is symmetric about both axes. 3: every room size is the plate's own number, at 357 mm to the foot. 4: the four porticoes are one component turned four ways."
+  "note": "Drawn after Palladio's plate in I quattro libri dell'architettura, Book II. 1: the sala is a `room circle`, 30 Vicentine feet across inside, its area computed from the circle. 2: the corner is a component placed four times, by `mirror x`, `mirror y` and `rotate 180`, because the villa is symmetric about both axes. 3: the room sizes the plate prints are drawn as printed, at 357 mm to the foot. 4: the four porticoes are one component turned four ways."
 }

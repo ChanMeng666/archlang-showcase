@@ -426,12 +426,54 @@ if (annotations.markup.trim() !== "") {
 }
 
 const margin = annotations.span * 0.025;
-const content = {
+let content = {
   x: union.x - margin,
   y: union.y - margin,
   w: union.w + margin * 2,
   h: union.h + margin * 2,
 };
+
+/* Page furniture (the sheet's tables in `A-ANNO`, and the unnamed groups: north arrow, scale
+   bar, title block) is not measured, so the crop can cut through one. A group the crop holds
+   mostly (half its area or more) widens the crop to hold all of it, with a small pad: that is
+   how the north arrow above a tall plan keeps its tip. A group the crop only grazes is left
+   out of the composed image instead of being sliced by its edge. Repeated until nothing
+   changes, because a widened crop can take in more of the next group. */
+const overlap = (a, b) => {
+  const w = Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x);
+  const h = Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y);
+  return w > 0 && h > 0 ? w * h : 0;
+};
+const inside = (a, b) => a.x >= b.x && a.y >= b.y && a.x + a.w <= b.x + b.w && a.y + a.h <= b.y + b.h;
+const openRoot = svg.match(/<svg\b[^>]*>/)[0];
+const rootDefs = (svg.match(/<defs>[\s\S]*?<\/defs>/) ?? [""])[0];
+const pageGroups = [];
+for (const g of topLevelGroups(svg)) {
+  if (/^<g id="A-/.test(g) && !/^<g id="A-ANNO"/.test(g)) continue;
+  if (/^<g id="(?!A-ANNO")/.test(g)) continue;
+  const box = await inkBox(`${openRoot}${rootDefs}${g}</svg>`);
+  const empty = box.x === vb.x && box.y === vb.y && box.w === vb.w && box.h === vb.h; // inkBox's answer for no ink
+  if (!empty && box.w > 0 && box.h > 0) pageGroups.push({ g, box });
+}
+let dropped = new Set();
+for (let pass = 0; pass < 4; pass++) {
+  let changed = false;
+  dropped = new Set();
+  for (const { g, box } of pageGroups) {
+    const o = overlap(box, content);
+    if (o === 0 || inside(box, content)) continue;
+    if (o >= (box.w * box.h) / 2) {
+      const pad = margin * 0.5;
+      content = unionBox(content, { x: box.x - pad, y: box.y - pad, w: box.w + pad * 2, h: box.h + pad * 2 });
+      changed = true;
+    } else {
+      dropped.add(g);
+    }
+  }
+  if (!changed) break;
+}
+let source = svg;
+for (const g of dropped) source = source.replace(g, "");
 
 let markup = annotations.markup;
 let viewBox = content;
@@ -445,8 +487,8 @@ if (spec.note) {
 // composed canvas — the caption strip hangs below it, and the crop may reach
 // past a page edge. One opaque ground under everything, spliced in right after
 // the root tag so it stays beneath the drawing rather than over it.
-const openTag = svg.match(/<svg\b[^>]*>/)[0];
-const grounded = svg.replace(
+const openTag = source.match(/<svg\b[^>]*>/)[0];
+const grounded = source.replace(
   openTag,
   `${openTag}<rect x="${n(viewBox.x)}" y="${n(viewBox.y)}" width="${n(viewBox.w)}" height="${n(viewBox.h)}" fill="${HALO}"/>`,
 );

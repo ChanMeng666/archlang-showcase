@@ -2,7 +2,7 @@
 # drawn after the plan Palladio published in I quattro libri dell'architettura (1570), Book II,
 # page 19.
 #
-# Every room size below is a number printed on that plate, in Vicentine feet (piedi):
+# The room sizes the plate prints, in Vicentine feet (piedi), drawn as printed:
 #
 #   loggia            12 x 30
 #   stanza (large)    15 x 26
@@ -11,9 +11,10 @@
 #   sala (centre)     30 across
 #
 # The plate prints no wall thicknesses. These are 1 1/2 feet outside and 1 1/4 feet inside,
-# which is what makes the plate's rooms add up to a facade 66 feet wide. The north and south
-# anditi then come out 8 1/2 feet wide, which the plate does not print. One Vicentine foot
-# is drawn as 357 mm.
+# which is what makes the plate's rooms add up to a facade 66 feet wide. Those, and the sizes
+# that follow from them, are this drawing's reading, not the plate's: the north and south anditi
+# come out 8 1/2 feet wide, and the four service stairs fill what the corners leave. One
+# Vicentine foot is drawn as 357 mm.
 #
 # THE SYMMETRY. The block is symmetric about both axes, not four-fold: the large rooms run
 # along the north and south faces, the small rooms sit on the east and west faces. So one
@@ -38,7 +39,7 @@ plan "Villa La Rotonda: Piano Nobile" {
   north up
   schedule rooms
   legend
-  notes "Drawn after Andrea Palladio, I quattro libri dell'architettura (1570), Book II, p. 19." "Room sizes are the plate's, in Vicentine feet; one foot is drawn as 357 mm." "Wall thicknesses and the depth of the steps are not printed on the plate."
+  notes "Drawn after Andrea Palladio, I quattro libri dell'architettura (1570), Book II, p. 19." "Loggia, stanza, camerino, east and west andito and sala are drawn at the sizes the plate prints, in Vicentine feet; one foot is drawn as 357 mm." "Not printed on the plate, and read by this drawing: the wall thicknesses, the north and south anditi (8 1/2 feet), the service stairs and the depth of the steps."
   accTitle "Villa La Rotonda, piano nobile, after Palladio's plate"
   accDescr "A square block 66 Vicentine feet (23.6 m) a side with a round hall 30 feet across at its centre and an identical columned loggia with steps on each of its four faces. Four halls lead in from the loggias to the round hall. Each corner holds a large room, a small room and a service stair."
 
@@ -55,7 +56,8 @@ plan "Villa La Rotonda: Piano Nobile" {
   let R    = 15 * F + DRUM / 2 # the drum's centreline: the sala is 30 feet across inside
 
   # The stanze stand 21 1/2 feet to the vault (the elevation on the same plate), so every wall
-  # is drawn that tall: 21.5 x 357 mm. The storey is the 3 m the service stairs climb.
+  # is drawn that tall: 21.5 x 357 mm. No storey height is written: the service stairs are
+  # spirals in the building, and lint cannot measure a quarter turn this small against one.
   set wall(height: 7675.5)
 
   # The anditi: 8 1/2 feet clear north and south, 6 feet east and west.

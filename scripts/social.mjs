@@ -166,6 +166,22 @@ function assertSyntaxContrast() {
    rather than silently colouring nothing.
    ══════════════════════════════════════════════════════════════════════════ */
 
+/**
+ * The quoted words of one array body, with each `...NAME` spread replaced by the words of
+ * `var NAME = [ … ]` in the same file (`...TITLE_FIELDS` inside `ATTRIBUTE_KEYWORDS`). A spread
+ * that cannot be resolved throws: silently dropping it would colour those words as plain text.
+ */
+function words(source, body, file, group, depth = 0) {
+  if (depth > 4) throw new Error(`KEYWORDS.${group} in ${file} nests spreads too deep.`);
+  const out = [...body.matchAll(/"([^"]+)"/g)].map((q) => q[1]);
+  for (const spread of body.matchAll(/\.\.\.([A-Za-z_$][\w$]*)/g)) {
+    const def = source.match(new RegExp(`var ${spread[1]} = \\[([^\\]]*)\\]`));
+    if (!def) throw new Error(`KEYWORDS.${group} in ${file} spreads ${spread[1]}, which is not an array in that file.`);
+    out.push(...words(source, def[1], file, group, depth + 1));
+  }
+  return out;
+}
+
 /** Pull `var KEYWORDS = { control: [...], … }` out of the installed bundle. */
 function readKeywords() {
   const entry = fileURLToPath(import.meta.resolve("@chanmeng666/archlang"));
@@ -190,7 +206,7 @@ function readKeywords() {
         m = source.match(new RegExp(`var ${ref[1]} = \\[([^\\]]*)\\]`));
       }
       if (!m) throw new Error(`KEYWORDS in ${file} has no "${group}" group.`);
-      groups[group] = new Set([...m[1].matchAll(/"([^"]+)"/g)].map((q) => q[1]));
+      groups[group] = new Set(words(source, m[1], file, group));
       if (groups[group].size === 0) throw new Error(`KEYWORDS.${group} in ${file} is empty.`);
     }
     return groups;

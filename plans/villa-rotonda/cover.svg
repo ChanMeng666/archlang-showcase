@@ -1011,76 +1011,51 @@ m-687 -344 c0 -33 -4 -60 -10 -60 -6 0 -10 27 -10 60 0 33 4 60 10 60 6 0 10
 <path d="M 104,198 L 496,198 L 496,402 L 104,402 Z" transform="translate(-10881.5 49653.5) scale(1)" fill="url(#hatch-paving)" fill-rule="nonzero"/>
 <polygon points="-10777.5,49851.5 -10385.5,49851.5 -10385.5,50055.5 -10777.5,50055.5" fill="none" stroke="#333333" stroke-width="18"/>
 <text x="-10277.5" y="49953.5" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">paving</text>
-<polygon points="-7831.5,49103.5 -481.5,49103.5 -481.5,51483.5 -7831.5,51483.5" fill="none" stroke="#333333" stroke-width="18"/>
+<polygon points="-7831.5,49103.5 -481.5,49103.5 -481.5,52163.5 -7831.5,52163.5" fill="none" stroke="#333333" stroke-width="18"/>
 <text x="-7684.5" y="49273.5" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central" font-weight="600">NOTES</text>
 <line x1="-7831.5" y1="49443.5" x2="-481.5" y2="49443.5" stroke="#333333" stroke-width="18"/>
 <text x="-7628.5" y="49613.5" font-size="190" fill="#333333" text-anchor="end" dominant-baseline="central">1.</text>
 <text x="-7481.5" y="49613.5" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">Drawn after Andrea Palladio, I quattro libri</text>
 <text x="-7481.5" y="49953.5" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">dell'architettura (1570), Book II, p. 19.</text>
 <text x="-7628.5" y="50293.5" font-size="190" fill="#333333" text-anchor="end" dominant-baseline="central">2.</text>
-<text x="-7481.5" y="50293.5" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">Room sizes are the plate's, in Vicentine feet; one foot</text>
-<text x="-7481.5" y="50633.5" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">is drawn as 357 mm.</text>
-<text x="-7628.5" y="50973.5" font-size="190" fill="#333333" text-anchor="end" dominant-baseline="central">3.</text>
-<text x="-7481.5" y="50973.5" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">Wall thicknesses and the depth of the steps are not</text>
-<text x="-7481.5" y="51313.5" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">printed on the plate.</text>
+<text x="-7481.5" y="50293.5" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">Loggia, stanza, camerino, east and west andito and sala</text>
+<text x="-7481.5" y="50633.5" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">are drawn at the sizes the plate prints, in Vicentine</text>
+<text x="-7481.5" y="50973.5" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">feet; one foot is drawn as 357 mm.</text>
+<text x="-7628.5" y="51313.5" font-size="190" fill="#333333" text-anchor="end" dominant-baseline="central">3.</text>
+<text x="-7481.5" y="51313.5" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">Not printed on the plate, and read by this drawing: the</text>
+<text x="-7481.5" y="51653.5" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">wall thicknesses, the north and south anditi (8 1/2</text>
+<text x="-7481.5" y="51993.5" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">feet), the service stairs and the depth of the steps.</text>
 </g>
 <g><polygon points="33108,-11271 32883,-10551 33108,-10708.5 33333,-10551" fill="#333333" transform="rotate(0 33108 -10821)"/><text x="33108" y="-11479" font-size="260" fill="#333333" text-anchor="middle" dominant-baseline="central">N</text></g>
 <g><rect x="-17281.5" y="56403.5" width="1000" height="140" fill="#333333"/><rect x="-16281.5" y="56403.5" width="1000" height="140" fill="none" stroke="#333333" stroke-width="18"/><text x="-17281.5" y="56743.5" font-size="200" fill="#333333" text-anchor="start" dominant-baseline="central">0</text><text x="-15281.5" y="56743.5" font-size="200" fill="#333333" text-anchor="middle" dominant-baseline="central">2 m</text></g>
 <g><rect x="35718.5" y="56403.5" width="3400" height="1380" fill="none" stroke="#333333" stroke-width="18"/><text x="35888.5" y="56633.5" font-size="152" fill="#888888" dominant-baseline="central">PROJECT</text><text x="38948.5" y="56633.5" font-size="190" fill="#333333" text-anchor="end" dominant-baseline="central">Villa La Rotonda</text><text x="35888.5" y="57093.5" font-size="152" fill="#888888" dominant-baseline="central">DRAWN BY</text><text x="38948.5" y="57093.5" font-size="190" fill="#333333" text-anchor="end" dominant-baseline="central">ArchLang</text><line x1="35718.5" y1="56863.5" x2="39118.5" y2="56863.5" stroke="#333333" stroke-width="9"/><text x="35888.5" y="57553.5" font-size="152" fill="#888888" dominant-baseline="central">SCALE</text><text x="38948.5" y="57553.5" font-size="190" fill="#333333" text-anchor="end" dominant-baseline="central">1:100</text><line x1="35718.5" y1="57323.5" x2="39118.5" y2="57323.5" stroke="#333333" stroke-width="9"/></g>
 </svg>
-<rect x="1077" y="647.1" width="405" height="123.9" rx="14" fill="#171b23" filter="url(#chipShadow)"/>
-<text x="1095" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="600" fill="#a78bff" text-anchor="start">place</text>
-<text x="1149" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#7fb0ff" text-anchor="start">corner</text>
-<text x="1203" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">(</text>
-<text x="1212" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">)</text>
-<text x="1230" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">as</text>
-<text x="1257" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">nw</text>
-<text x="1284" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">at</text>
-<text x="1311" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">(</text>
-<text x="1320" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">0</text>
-<text x="1329" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">,</text>
-<text x="1347" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">0</text>
-<text x="1356" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">)</text>
-<text x="1095" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="600" fill="#a78bff" text-anchor="start">place</text>
-<text x="1149" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#7fb0ff" text-anchor="start">corner</text>
-<text x="1203" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">(</text>
-<text x="1212" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">)</text>
-<text x="1230" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">as</text>
-<text x="1257" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">ne</text>
-<text x="1284" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">at</text>
-<text x="1311" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">(</text>
-<text x="1320" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">S</text>
-<text x="1329" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">,</text>
-<text x="1347" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">0</text>
-<text x="1356" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">)</text>
-<text x="1374" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">mirror</text>
-<text x="1437" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">x</text>
-<text x="1095" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="600" fill="#a78bff" text-anchor="start">place</text>
-<text x="1149" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#7fb0ff" text-anchor="start">corner</text>
-<text x="1203" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">(</text>
-<text x="1212" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">)</text>
-<text x="1230" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">as</text>
-<text x="1257" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">sw</text>
-<text x="1284" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">at</text>
-<text x="1311" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">(</text>
-<text x="1320" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">0</text>
-<text x="1329" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">,</text>
-<text x="1347" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">S</text>
-<text x="1356" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">)</text>
-<text x="1374" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">mirror</text>
-<text x="1437" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">y</text>
-<text x="1095" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="600" fill="#a78bff" text-anchor="start">place</text>
-<text x="1149" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#7fb0ff" text-anchor="start">corner</text>
-<text x="1203" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">(</text>
-<text x="1212" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">)</text>
-<text x="1230" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">as</text>
-<text x="1257" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">se</text>
-<text x="1284" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">at</text>
-<text x="1311" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">(</text>
-<text x="1320" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">S</text>
-<text x="1329" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">,</text>
-<text x="1347" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">S</text>
-<text x="1356" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">)</text>
-<text x="1374" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">rotate</text>
-<text x="1437" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">180</text>
+<rect x="1095" y="647.1" width="387" height="123.9" rx="14" fill="#171b23" filter="url(#chipShadow)"/>
+<text x="1113" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">}</text>
+<text x="1113" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="600" fill="#a78bff" text-anchor="start">place</text>
+<text x="1167" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#7fb0ff" text-anchor="start">corner</text>
+<text x="1221" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">(</text>
+<text x="1230" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">)</text>
+<text x="1248" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">as</text>
+<text x="1275" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">nw</text>
+<text x="1302" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">at</text>
+<text x="1329" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">(</text>
+<text x="1338" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">0</text>
+<text x="1347" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">,</text>
+<text x="1365" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">0</text>
+<text x="1374" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">)</text>
+<text x="1113" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="600" fill="#a78bff" text-anchor="start">place</text>
+<text x="1167" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#7fb0ff" text-anchor="start">corner</text>
+<text x="1221" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">(</text>
+<text x="1230" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">)</text>
+<text x="1248" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">as</text>
+<text x="1275" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">ne</text>
+<text x="1302" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">at</text>
+<text x="1329" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">(</text>
+<text x="1338" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">S</text>
+<text x="1347" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">,</text>
+<text x="1365" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">0</text>
+<text x="1374" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">)</text>
+<text x="1392" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">mirror</text>
+<text x="1455" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">x</text>
 </svg>
