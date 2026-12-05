@@ -1,7 +1,7 @@
 # Railroad Flat, Unit 3R
 
-**A walk-up apartment 3.7 m wide and 18.3 m deep, between two party walls. Only the street and
-the rear can hold glass, so an airshaft gets the middle rooms their light.**
+**A walk-up apartment 3.7 m wide and 18.3 m deep, between two party walls. The street and the
+rear are the two faces that can hold glass, so an airshaft lights the middle rooms.**
 
 ![Railroad flat, unit 3R](plan.png)
 

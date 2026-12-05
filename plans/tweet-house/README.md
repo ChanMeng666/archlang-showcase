@@ -1,7 +1,8 @@
 # One tweet = one house
 
 **A complete dwelling whose entire source is 280 bytes, and it passes the strict check. The tweet
-*is* the program. Paste it into the playground and you get this drawing, byte for byte.**
+*is* the program. Paste it into the playground and you get the same drawing `archlang compile`
+makes.**
 
 ```arch
 plan"Home"{room id=a at(0,0)size 4mx4m label"Living"
