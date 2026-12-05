@@ -1,7 +1,7 @@
 // Regenerates the generated regions of README.md from plans/*/:
-//   <!-- grid:start -->…<!-- grid:end -->        the 2x2 cover grid
+//   <!-- grid:start -->…<!-- grid:end -->        the cover grid
 //   <!-- three-d:start -->…<!-- three-d:end -->  the 3D line and its limits line (PS-D12), after the grid
-//   <!-- gallery:start -->…<!-- gallery:end -->  the full gallery, in three sections
+//   <!-- gallery:start -->…<!-- gallery:end -->  the full gallery, by section
 // Each gallery entry: thumbnail (plan-annotated.png if present, else plan.png), the plan README's
 // first heading as the title, links to story/source, and the playground link taken from the plan
 // README (keep those fresh with `npm run links`).
@@ -10,32 +10,14 @@ import { join } from "node:path";
 
 const ROOT = join(import.meta.dirname, "..");
 
-const NOTICE =
-  "These are original fan-art and illustrative drawings based on publicly available information, " +
-  "made for demonstration and educational purposes. They are approximations, not measured surveys. " +
-  "This project is not affiliated with, endorsed by, or sponsored by any rights holder, and uses no " +
-  "official logos or trademarks.";
-
-// Public-domain and real public buildings first, then original plans, then fan studies.
+// Historic buildings drawn after public-domain sources first, then original plans.
 const SECTIONS = [
-  { title: "Real buildings", slugs: ["villa-rotonda", "west-wing"] },
+  { title: "Historic buildings", slugs: ["villa-rotonda"] },
   { title: "Original plans", slugs: ["railroad-apartment", "tweet-house"] },
-  {
-    title: "Fan studies",
-    notice: NOTICE,
-    slugs: [
-      "dust2",
-      "skeld",
-      "bag-end",
-      "friends-apartments",
-      "evergreen-terrace",
-      "dunder-mifflin",
-      "mccallister-house",
-    ],
-  },
 ];
-// The 2x2 grid: real buildings and original plans only; fan studies are never the front door.
-const GRID = ["villa-rotonda", "west-wing", "railroad-apartment", "tweet-house"];
+// The cover grid, GRID_COLS covers to a row.
+const GRID = ["villa-rotonda", "railroad-apartment", "tweet-house"];
+const GRID_COLS = 3;
 
 // The 3D preview is always shown beside its plan, from the same source (archlang public-surfaces
 // PS-D12): the line and the limits line below are that ruling's wording. Pictures come from
@@ -99,15 +81,14 @@ ${links}
 }
 
 const gallery = SECTIONS.map(
-  (s) => `### ${s.title}\n\n${s.notice ? `> ${s.notice}\n\n` : ""}${s.slugs.map(entry).join("\n")}`,
+  (s) => `### ${s.title}\n\n${s.slugs.map(entry).join("\n")}`,
 ).join("\n");
 
 const cell = (slug) =>
-  `<td align="center" width="50%"><a href="plans/${slug}/README.md"><img src="plans/${slug}/cover.png" alt="${shortName(slug)}" width="100%"></a><br><sub>${shortName(slug)}</sub></td>`;
-const grid =
-  "<table>\n" +
-  [GRID.slice(0, 2), GRID.slice(2, 4)].map((row) => `<tr>${row.map(cell).join("")}</tr>`).join("\n") +
-  "\n</table>";
+  `<td align="center" width="${Math.floor(100 / GRID_COLS)}%"><a href="plans/${slug}/README.md"><img src="plans/${slug}/cover.png" alt="${shortName(slug)}" width="100%"></a><br><sub>${shortName(slug)}</sub></td>`;
+const rows = [];
+for (let i = 0; i < GRID.length; i += GRID_COLS) rows.push(GRID.slice(i, i + GRID_COLS));
+const grid = "<table>\n" + rows.map((row) => `<tr>${row.map(cell).join("")}</tr>`).join("\n") + "\n</table>";
 
 function replaceRegion(md, name, body) {
   const start = `<!-- ${name}:start -->`;

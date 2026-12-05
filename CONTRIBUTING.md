@@ -1,7 +1,8 @@
 # Contributing
 
 The easiest contribution is a new building. Ask your AI for one you know (a childhood home, a
-landmark, a game map), have it write the `.arch` source, compile it, and send a pull request.
+house type from your street, a historic building whose published plan is in the public domain),
+have it write the `.arch` source, compile it, and send a pull request.
 Everything under a plan directory except the hand-written files is generated, so the diff is small.
 
 1. Add `plans/<slug>/plan.arch` and a `README.md` story (see `plans/README.md` for the layout).
@@ -34,7 +35,7 @@ one, the gallery above shows the annotated drawing instead of the plain one.
 
 Every plan can carry a set of images sized for posting. They are all generated, all deterministic,
 and all built from the plan's own source — the drawing on a card is the compiled **vector** output,
-framed in place, and the facts under the headline (`24 rooms · 1,568.98 m² · 1 warning`) come from
+framed in place, and the facts under the headline (`17 rooms · 530.25 m² · lint-clean`) come from
 `describe()` and `lint()` rather than from anyone typing a number.
 
 ```bash
@@ -63,13 +64,13 @@ drawing above it was compiled from the text inside it.
 
 ```json
 {
-  "title": "The West Wing",
-  "hook": "The most famous office in the world is an arc, not a polygon.",
-  "headline": ["The Oval Office", "is an arc."],
-  "features": "{rooms} · {area} · one arc clause · {lint}",
+  "title": "Villa La Rotonda",
+  "hook": "Palladio's villa is symmetric about both axes, so the source is one corner, placed four times by reflection.",
+  "headline": ["One corner,", "placed four times."],
+  "features": "{rooms} · {area} · after Palladio's plate · {lint}",
   "url": "archlang.uk/showcase",
-  "codeLines": [48, 48],
-  "planCrop": { "x": 0.62857, "y": 0.5226, "w": 0.19025, "h": 0.26936 }
+  "codeLines": [129, 132],
+  "planCrop": { "x": 0.13942, "y": 0.17023, "w": 0.75084, "h": 0.53032 }
 }
 ```
 
@@ -84,16 +85,15 @@ drawing above it was compiled from the text inside it.
   derived and can never go stale. Absent, it defaults to `{rooms} · {area} · {lint}`.
 - **`codeLines`** — a 1-based inclusive range of `plan.arch` for the chip. A line longer than the
   chip's ~60-character measure **wraps** (between tokens, with a hanging indent, so the highlighting
-  survives), which is what lets the chip carry a statement like the West Wing's ninety-character
-  `arc` clause. It is still a *teaser*: past twelve wrapped rows it stops being a chip in the corner
+  survives), which is what lets the chip carry a statement of ninety characters or more. It is still a *teaser*: past twelve wrapped rows it stops being a chip in the corner
   of a card, and the script says so rather than growing.
 - **`planCrop`** — the region of the drawing to fit on the sheet, as fractions of `plan.svg`'s own
   `viewBox`. Fractions rather than millimetres, so the framing survives the plan being re-issued at
   another paper size. `null` (or absent) fits the whole sheet. The region is always *fitted*, never
   cropped to fill, so the region you write is exactly the region you get.
 - **`code`** — its presence enables `--mode code`. `{ "full": true }` renders the whole source;
-  `{ "lines": [from, to] }` renders a range. Absent above, because only `tweet-house` has a source
-  short enough to put a whole plan on a card.
+  `{ "lines": [from, to] }` renders a range. Absent above; `tweet-house` has it, because its whole
+  source fits on a card.
 
 ### `overlay.json`
 
