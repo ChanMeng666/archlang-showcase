@@ -399,6 +399,171 @@
           "archlang3d": "0.11.1"
         }
       ]
+    },
+    {
+      "name": "mountain-hut",
+      "source": {
+        "path": "plans/mountain-hut/plan.arch",
+        "external": true,
+        "sha256": "6b346c51c96c140bd6c06998eb1c2d71f721fcd5a9aa08566cedd234f945d6e6"
+      },
+      "posters": [
+        {
+          "file": "poster",
+          "view": "all",
+          "width": 1600,
+          "height": 900,
+          "t": 1,
+          "theme": "light",
+          "supersample": 3,
+          "frameSha256": "448a87cf92520f00d53506227a3ee5da6a99ab26173c0cfc069602b2618e21cb",
+          "webpQuality": 0.9,
+          "environment": {
+            "platform": "win32",
+            "arch": "x64",
+            "chromium": "156.0.8078.4"
+          }
+        }
+      ],
+      "glb": {
+        "sha256": "3cf35a6e0df15e86e251ddc2de15352d3ec28b357c5d880254939147ceddd79e",
+        "contentSha256": "25495976dc739d58a40b95411b704ae8030cd76fb21ca60cd5ebe8f667a12389",
+        "doors": "closed",
+        "validator": {
+          "errors": 0,
+          "warnings": 0
+        }
+      },
+      "files": [
+        {
+          "path": "plans/mountain-hut/plan-3d.poster.webp",
+          "bytes": 63676,
+          "archlang": "1.71.0",
+          "archlang3d": "0.11.1"
+        },
+        {
+          "path": "plans/mountain-hut/plan-3d.poster.png",
+          "bytes": 232649,
+          "archlang": "1.71.0",
+          "archlang3d": "0.11.1"
+        },
+        {
+          "path": "plans/mountain-hut/plan.glb",
+          "bytes": 952132,
+          "archlang": "1.71.0",
+          "archlang3d": "0.11.1"
+        }
+      ]
+    },
+    {
+      "name": "fire-station",
+      "source": {
+        "path": "plans/fire-station/plan.arch",
+        "external": true,
+        "sha256": "f9c90eaf9d8ae3fbe0dd0b379192e107095515d35030844c5892bbcd93d91c3a"
+      },
+      "posters": [
+        {
+          "file": "poster",
+          "view": "all",
+          "width": 1600,
+          "height": 900,
+          "t": 1,
+          "theme": "light",
+          "supersample": 3,
+          "frameSha256": "da0bedda85dbf754c09ba3b1bfe5a71031456959e8d95c304303863b635383ac",
+          "webpQuality": 0.9,
+          "environment": {
+            "platform": "win32",
+            "arch": "x64",
+            "chromium": "156.0.8078.4"
+          }
+        }
+      ],
+      "glb": {
+        "sha256": "6204a45bea98e95c39663c06b5438a85479c956896a053fca73dc69a8a4e06fa",
+        "contentSha256": "1ed924d9287eb25465acf0ba800d75e02405f8c5b5a0c2127cbf2c5ffefa79a5",
+        "doors": "closed",
+        "validator": {
+          "errors": 0,
+          "warnings": 0
+        }
+      },
+      "files": [
+        {
+          "path": "plans/fire-station/plan-3d.poster.webp",
+          "bytes": 53266,
+          "archlang": "1.71.0",
+          "archlang3d": "0.11.1"
+        },
+        {
+          "path": "plans/fire-station/plan-3d.poster.png",
+          "bytes": 214678,
+          "archlang": "1.71.0",
+          "archlang3d": "0.11.1"
+        },
+        {
+          "path": "plans/fire-station/plan.glb",
+          "bytes": 893236,
+          "archlang": "1.71.0",
+          "archlang3d": "0.11.1"
+        }
+      ]
+    },
+    {
+      "name": "tea-pavilion",
+      "source": {
+        "path": "plans/tea-pavilion/plan.arch",
+        "external": true,
+        "sha256": "59d66ca71dbfdf3a522e9829dfeed8ef6b6134e2cee2ceb4eb675df2fb6f43fa"
+      },
+      "posters": [
+        {
+          "file": "poster",
+          "view": "all",
+          "width": 1600,
+          "height": 900,
+          "t": 1,
+          "theme": "light",
+          "supersample": 3,
+          "frameSha256": "5fa8c627df120f7631de8f82f87008a435e496186972da17df2c8b8918b32cb9",
+          "webpQuality": 0.9,
+          "environment": {
+            "platform": "win32",
+            "arch": "x64",
+            "chromium": "156.0.8078.4"
+          }
+        }
+      ],
+      "glb": {
+        "sha256": "74eea5dfe97505ce94249041c05082190e32ed0b48c7dfd5da896bf062d0d0e8",
+        "contentSha256": "267d9a584f71b1b26ac01438f2e32757f66c0a66e6f3a510beaeaeb9c7c0c3ee",
+        "doors": "closed",
+        "validator": {
+          "errors": 0,
+          "warnings": 0
+        }
+      },
+      "files": [
+        {
+          "path": "plans/tea-pavilion/plan-3d.poster.webp",
+          "bytes": 44422,
+          "archlang": "1.71.0",
+          "archlang3d": "0.11.1"
+        },
+        {
+          "path": "plans/tea-pavilion/plan-3d.poster.png",
+          "bytes": 180442,
+          "archlang": "1.71.0",
+          "archlang3d": "0.11.1"
+        },
+        {
+          "path": "plans/tea-pavilion/plan.glb",
+          "bytes": 255480,
+          "archlang": "1.71.0",
+          "archlang3d": "0.11.1"
+        }
+      ]
     }
   ]
 }

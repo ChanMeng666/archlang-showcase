@@ -1,0 +1,1065 @@
+{
+  "ok": true,
+  "plan": "Tea Pavilion",
+  "caption": "\"Tea Pavilion\" — a 4-room floor plan, 30 m² total: WC (3 m²), Vestibule (4 m²), Preparation room (7 m²), Tea room (16 m²); 6 doors, 5 windows, entrances via d_entry, d_serv, and 1 more.",
+  "units": "mm",
+  "scale": "1:50",
+  "sheet": {
+    "paper": "A2",
+    "orientation": "landscape",
+    "scale_denominator": 50,
+    "scale_auto": false,
+    "fits": true
+  },
+  "bbox": {
+    "w": 7500,
+    "h": 4000
+  },
+  "bbox_outer": {
+    "w": 7800,
+    "h": 4300
+  },
+  "site": {
+    "street": "N",
+    "back": "S",
+    "equator_side": "S",
+    "sunrise_side": "E",
+    "sunset_side": "W",
+    "hemisphere": "north",
+    "lot_area_m2": 280,
+    "lot_bbox": {
+      "x": 0,
+      "y": 0,
+      "w": 20000,
+      "h": 14000
+    }
+  },
+  "rooms": [
+    {
+      "id": "r_wc",
+      "label": "WC",
+      "uses": [
+        "wc"
+      ],
+      "room_type": "Bathroom",
+      "area_m2": 3,
+      "net_area_m2": 2.34,
+      "bbox": {
+        "x": 5500,
+        "y": 4000,
+        "w": 1500,
+        "h": 2000
+      },
+      "floor_polygon": [
+        {
+          "x": 5500,
+          "y": 4000
+        },
+        {
+          "x": 7000,
+          "y": 4000
+        },
+        {
+          "x": 7000,
+          "y": 6000
+        },
+        {
+          "x": 5500,
+          "y": 6000
+        }
+      ],
+      "adjacent": [
+        "r_ent",
+        "r_prep"
+      ]
+    },
+    {
+      "id": "r_ent",
+      "label": "Vestibule",
+      "uses": [
+        "entry"
+      ],
+      "room_type": "Entrance",
+      "area_m2": 4,
+      "net_area_m2": 3.42,
+      "bbox": {
+        "x": 7000,
+        "y": 4000,
+        "w": 2000,
+        "h": 2000
+      },
+      "floor_polygon": [
+        {
+          "x": 7000,
+          "y": 4000
+        },
+        {
+          "x": 9000,
+          "y": 4000
+        },
+        {
+          "x": 9000,
+          "y": 6000
+        },
+        {
+          "x": 7000,
+          "y": 6000
+        }
+      ],
+      "adjacent": [
+        "r_wc",
+        "r_prep",
+        "r_tea"
+      ]
+    },
+    {
+      "id": "r_prep",
+      "label": "Preparation room",
+      "uses": [
+        "kitchen"
+      ],
+      "room_type": "Kitchen",
+      "area_m2": 7,
+      "net_area_m2": 5.94,
+      "bbox": {
+        "x": 5500,
+        "y": 6000,
+        "w": 3500,
+        "h": 2000
+      },
+      "floor_polygon": [
+        {
+          "x": 5500,
+          "y": 6000
+        },
+        {
+          "x": 9000,
+          "y": 6000
+        },
+        {
+          "x": 9000,
+          "y": 8000
+        },
+        {
+          "x": 5500,
+          "y": 8000
+        }
+      ],
+      "adjacent": [
+        "r_wc",
+        "r_ent",
+        "r_tea"
+      ]
+    },
+    {
+      "id": "r_tea",
+      "label": "Tea room",
+      "uses": [
+        "living"
+      ],
+      "room_type": "LivingRoom",
+      "area_m2": 16,
+      "net_area_m2": 14.06,
+      "bbox": {
+        "x": 9000,
+        "y": 4000,
+        "w": 4000,
+        "h": 4000
+      },
+      "floor_polygon": [
+        {
+          "x": 9000,
+          "y": 4000
+        },
+        {
+          "x": 13000,
+          "y": 4000
+        },
+        {
+          "x": 13000,
+          "y": 8000
+        },
+        {
+          "x": 9000,
+          "y": 8000
+        }
+      ],
+      "adjacent": [
+        "r_ent",
+        "r_prep"
+      ]
+    }
+  ],
+  "doors": [
+    {
+      "id": "d_entry",
+      "between": [
+        "exterior",
+        "r_ent"
+      ],
+      "width": 900,
+      "relation": "on r_ent.top at center",
+      "head": 2100
+    },
+    {
+      "id": "d_wc",
+      "between": [
+        "r_wc",
+        "r_ent"
+      ],
+      "width": 800,
+      "relation": "between r_ent and r_wc at 1000 from r_wc.top",
+      "kind": "sliding",
+      "head": 2100,
+      "centreline_at": {
+        "x": 7000,
+        "y": 5000
+      }
+    },
+    {
+      "id": "d_tea",
+      "between": [
+        "r_ent",
+        "r_tea"
+      ],
+      "width": 800,
+      "relation": "between r_ent and r_tea at 1300 from r_tea.top",
+      "kind": "sliding",
+      "head": 2100,
+      "centreline_at": {
+        "x": 9000,
+        "y": 5300
+      }
+    },
+    {
+      "id": "d_host",
+      "between": [
+        "r_prep",
+        "r_tea"
+      ],
+      "width": 800,
+      "relation": "between r_prep and r_tea at 1000 from r_prep.top",
+      "kind": "sliding",
+      "head": 2100,
+      "centreline_at": {
+        "x": 9000,
+        "y": 7000
+      }
+    },
+    {
+      "id": "d_serv",
+      "between": [
+        "exterior",
+        "r_prep"
+      ],
+      "width": 800,
+      "relation": "on r_prep.bottom at 900 from r_prep.left",
+      "head": 2100
+    },
+    {
+      "id": "d_deck",
+      "between": [
+        "exterior",
+        "r_tea"
+      ],
+      "width": 3000,
+      "relation": "on r_tea.right at center",
+      "kind": "glazed_sliding",
+      "head": 2100
+    }
+  ],
+  "windows": [
+    {
+      "id": "window_1",
+      "room": "r_tea",
+      "width": 2400,
+      "relation": "on r_tea.bottom at center",
+      "kind": "fixed",
+      "facing": "S",
+      "sill": 300,
+      "head": 2100
+    },
+    {
+      "id": "window_2",
+      "room": "r_tea",
+      "width": 1200,
+      "relation": "on r_tea.top at 2900 from r_tea.left",
+      "kind": "casement",
+      "facing": "N",
+      "sill": 900,
+      "head": 2100
+    },
+    {
+      "id": "window_3",
+      "room": "r_wc",
+      "width": 500,
+      "relation": "on r_wc.top",
+      "kind": "tilt",
+      "facing": "N",
+      "sill": 1500,
+      "head": 2100
+    },
+    {
+      "id": "window_4",
+      "room": "r_prep",
+      "width": 900,
+      "relation": "on r_prep.left",
+      "kind": "casement",
+      "facing": "W",
+      "sill": 1100,
+      "head": 2100
+    },
+    {
+      "id": "window_5",
+      "room": "r_prep",
+      "width": 900,
+      "relation": "on r_prep.bottom at 2300 from r_prep.left",
+      "kind": "casement",
+      "facing": "S",
+      "sill": 1100,
+      "head": 2100
+    }
+  ],
+  "openings": [],
+  "furniture": [
+    {
+      "id": "console_table_1",
+      "category": "console_table",
+      "room": "r_tea",
+      "relation": "against r_tea.top offset 1000"
+    },
+    {
+      "id": "wall_art_2",
+      "category": "wall_art",
+      "room": "r_tea",
+      "relation": "against r_tea.top offset 1000"
+    },
+    {
+      "id": "shoe_cabinet_3",
+      "category": "shoe_cabinet",
+      "room": "r_ent",
+      "rotate": 180,
+      "relation": "against r_ent.bottom offset 1000"
+    },
+    {
+      "id": "wc_4",
+      "category": "wc",
+      "room": "r_wc",
+      "rotate": 270,
+      "relation": "against r_wc.left offset 1300"
+    },
+    {
+      "id": "basin_5",
+      "category": "basin",
+      "room": "r_wc",
+      "relation": "against r_wc.top offset 600"
+    },
+    {
+      "id": "stove_6",
+      "category": "stove",
+      "room": "r_prep",
+      "relation": "against r_prep.top offset 600"
+    },
+    {
+      "id": "counter_7",
+      "category": "counter",
+      "room": "r_prep",
+      "relation": "against r_prep.top offset 1500"
+    },
+    {
+      "id": "upper_cabinet_8",
+      "category": "upper_cabinet",
+      "room": "r_prep",
+      "relation": "against r_prep.top offset 1500"
+    },
+    {
+      "id": "kitchen_sink_9",
+      "category": "kitchen_sink",
+      "room": "r_prep",
+      "relation": "against r_prep.top offset 2500"
+    },
+    {
+      "id": "garden_gate_10",
+      "category": "garden_gate"
+    },
+    {
+      "id": "stepping_stones_11",
+      "category": "stepping_stones"
+    },
+    {
+      "id": "stepping_stones_12",
+      "category": "stepping_stones"
+    },
+    {
+      "id": "stepping_stones_13",
+      "category": "stepping_stones"
+    },
+    {
+      "id": "bench_14",
+      "category": "bench"
+    },
+    {
+      "id": "conifer_15",
+      "category": "conifer"
+    },
+    {
+      "id": "conifer_16",
+      "category": "conifer"
+    },
+    {
+      "id": "stepping_stones_17",
+      "category": "stepping_stones"
+    },
+    {
+      "id": "tree_18",
+      "category": "tree"
+    },
+    {
+      "id": "boulder_19",
+      "category": "boulder"
+    },
+    {
+      "id": "boulder_20",
+      "category": "boulder"
+    },
+    {
+      "id": "boulder_21",
+      "category": "boulder"
+    },
+    {
+      "id": "bamboo_22",
+      "category": "bamboo"
+    },
+    {
+      "id": "shrub_23",
+      "category": "shrub"
+    },
+    {
+      "id": "shrub_24",
+      "category": "shrub"
+    },
+    {
+      "id": "shrub_25",
+      "category": "shrub"
+    }
+  ],
+  "outdoor": [
+    {
+      "id": "g_deck",
+      "kind": "deck",
+      "label": "Veranda",
+      "area_m2": 15.15,
+      "bbox": {
+        "x": 8850,
+        "y": 3850,
+        "w": 5800,
+        "h": 5800
+      }
+    },
+    {
+      "id": "g_pond",
+      "kind": "water",
+      "label": "Pond",
+      "area_m2": 17.83,
+      "bbox": {
+        "x": 10100,
+        "y": 10500,
+        "w": 8200,
+        "h": 2900
+      }
+    },
+    {
+      "id": "g_gravel",
+      "kind": "gravel",
+      "label": "Raked gravel",
+      "area_m2": 36.12,
+      "bbox": {
+        "x": 15200,
+        "y": 1200,
+        "w": 4200,
+        "h": 8600
+      }
+    },
+    {
+      "id": "g_moss",
+      "kind": "lawn",
+      "label": "Moss",
+      "area_m2": 62.08,
+      "bbox": {
+        "x": 600,
+        "y": 3200,
+        "w": 9000,
+        "h": 10200
+      }
+    },
+    {
+      "id": "g_yard",
+      "kind": "paving",
+      "area_m2": 3.13,
+      "bbox": {
+        "x": 5500,
+        "y": 8150,
+        "w": 2500,
+        "h": 1250
+      }
+    },
+    {
+      "id": "g_bed_n",
+      "kind": "planting",
+      "area_m2": 14.4,
+      "bbox": {
+        "x": 5000,
+        "y": 600,
+        "w": 14400,
+        "h": 1000
+      }
+    },
+    {
+      "id": "g_bed_s",
+      "kind": "planting",
+      "area_m2": 3,
+      "bbox": {
+        "x": 18400,
+        "y": 10400,
+        "w": 1000,
+        "h": 3000
+      }
+    }
+  ],
+  "derived_walls": [
+    {
+      "from": "rooms",
+      "name": "exterior"
+    },
+    {
+      "from": "rooms",
+      "name": "r_wc|r_ent",
+      "between": [
+        "r_wc",
+        "r_ent"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_wc|r_prep",
+      "between": [
+        "r_wc",
+        "r_prep"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_ent|r_prep",
+      "between": [
+        "r_ent",
+        "r_prep"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_ent|r_tea",
+      "between": [
+        "r_ent",
+        "r_tea"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_prep|r_tea",
+      "between": [
+        "r_prep",
+        "r_tea"
+      ]
+    }
+  ],
+  "heights": {
+    "storey_height": 3000,
+    "elevation": 0,
+    "walls": [
+      {
+        "id": "exterior",
+        "height": 3000
+      },
+      {
+        "id": "r_wc|r_ent",
+        "height": 3000
+      },
+      {
+        "id": "r_wc|r_prep",
+        "height": 3000
+      },
+      {
+        "id": "r_ent|r_prep",
+        "height": 3000
+      },
+      {
+        "id": "r_ent|r_tea",
+        "height": 3000
+      },
+      {
+        "id": "r_prep|r_tea",
+        "height": 3000
+      }
+    ]
+  },
+  "access": {
+    "entrances": [
+      "d_entry",
+      "d_serv",
+      "d_deck"
+    ],
+    "hasEntrance": true,
+    "edges": [
+      {
+        "doorId": "d_entry",
+        "kind": "door",
+        "between": [
+          "exterior",
+          "r_ent"
+        ],
+        "nominalWidth": 900,
+        "estimatedClearWidth": 840,
+        "hostCategory": "exterior",
+        "hostWallId": "exterior",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_wc",
+        "kind": "door",
+        "between": [
+          "r_wc",
+          "r_ent"
+        ],
+        "nominalWidth": 800,
+        "estimatedClearWidth": 740,
+        "hostCategory": "partition",
+        "hostWallId": "r_wc|r_ent",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_tea",
+        "kind": "door",
+        "between": [
+          "r_ent",
+          "r_tea"
+        ],
+        "nominalWidth": 800,
+        "estimatedClearWidth": 740,
+        "hostCategory": "partition",
+        "hostWallId": "r_ent|r_tea",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_host",
+        "kind": "door",
+        "between": [
+          "r_prep",
+          "r_tea"
+        ],
+        "nominalWidth": 800,
+        "estimatedClearWidth": 740,
+        "hostCategory": "partition",
+        "hostWallId": "r_prep|r_tea",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_serv",
+        "kind": "door",
+        "between": [
+          "exterior",
+          "r_prep"
+        ],
+        "nominalWidth": 800,
+        "estimatedClearWidth": 740,
+        "hostCategory": "exterior",
+        "hostWallId": "exterior",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_deck",
+        "kind": "door",
+        "between": [
+          "exterior",
+          "r_tea"
+        ],
+        "nominalWidth": 3000,
+        "estimatedClearWidth": 1440,
+        "hostCategory": "exterior",
+        "hostWallId": "exterior",
+        "exterior": true,
+        "ambiguous": false
+      }
+    ],
+    "rooms": [
+      {
+        "id": "r_wc",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 740,
+        "depthFromMainEntrance": 2
+      },
+      {
+        "id": "r_ent",
+        "depthFromEntrance": 1,
+        "reachable": true,
+        "bottleneckClearWidth": 840,
+        "depthFromMainEntrance": 1
+      },
+      {
+        "id": "r_prep",
+        "depthFromEntrance": 1,
+        "reachable": true,
+        "bottleneckClearWidth": 740,
+        "depthFromMainEntrance": 3
+      },
+      {
+        "id": "r_tea",
+        "depthFromEntrance": 1,
+        "reachable": true,
+        "bottleneckClearWidth": 1440,
+        "depthFromMainEntrance": 2
+      }
+    ],
+    "mainEntrance": {
+      "door": "d_entry",
+      "basis": "street",
+      "candidates": [
+        "d_entry"
+      ]
+    }
+  },
+  "circulation": {
+    "entranceId": "d_entry",
+    "cellSizeMm": 100,
+    "bodyRadiusMm": 300,
+    "rooms": [
+      {
+        "roomId": "r_wc",
+        "walkDistanceMm": 2000,
+        "bottleneckClearWidthMm": 740,
+        "detourRatio": 1.35,
+        "entranceId": "d_entry"
+      },
+      {
+        "roomId": "r_ent",
+        "walkDistanceMm": 700,
+        "bottleneckClearWidthMm": 840,
+        "detourRatio": 1,
+        "entranceId": "d_entry"
+      },
+      {
+        "roomId": "r_prep",
+        "walkDistanceMm": 1500,
+        "bottleneckClearWidthMm": 740,
+        "detourRatio": 1.41,
+        "entranceId": "d_serv"
+      },
+      {
+        "roomId": "r_tea",
+        "walkDistanceMm": 1700,
+        "bottleneckClearWidthMm": 1440,
+        "detourRatio": 1,
+        "entranceId": "d_deck"
+      }
+    ],
+    "routes": [
+      {
+        "fromRoomId": "r_prep",
+        "toRoomId": "r_tea",
+        "walkDistanceMm": 4800,
+        "bottleneckClearWidthMm": 740,
+        "detourRatio": 1.22
+      }
+    ]
+  },
+  "totals": {
+    "rooms": 4,
+    "doors": 6,
+    "windows": 5,
+    "floor_area_m2": 30,
+    "gross_internal_area_m2": 26.64,
+    "gross_internal_area_all_levels_m2": 26.64,
+    "net_floor_area_m2": 25.76,
+    "outdoor_area_m2": 151.71
+  },
+  "input_graph": {
+    "r_wc": [
+      "r_ent"
+    ],
+    "r_ent": [
+      "r_wc",
+      "r_tea"
+    ],
+    "r_prep": [
+      "r_tea"
+    ],
+    "r_tea": [
+      "r_ent",
+      "r_prep"
+    ]
+  },
+  "freedom": {
+    "rooms": {
+      "total": 4,
+      "absolute": 4,
+      "relational": 0,
+      "strip": 0
+    },
+    "openings": {
+      "total": 11,
+      "attached": 0,
+      "absolute": 0,
+      "relational": 11
+    },
+    "furniture": {
+      "total": 25,
+      "anchored": 0,
+      "againstWall": 0,
+      "absolute": 16,
+      "relational": 9
+    },
+    "elements": [
+      {
+        "id": "r_wc",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "r_ent",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "r_prep",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "r_tea",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "d_entry",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "d_wc",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "d_tea",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "d_host",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "d_serv",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "d_deck",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "window_1",
+        "kind": "window",
+        "placement": "relational"
+      },
+      {
+        "id": "window_2",
+        "kind": "window",
+        "placement": "relational"
+      },
+      {
+        "id": "window_3",
+        "kind": "window",
+        "placement": "relational"
+      },
+      {
+        "id": "window_4",
+        "kind": "window",
+        "placement": "relational"
+      },
+      {
+        "id": "window_5",
+        "kind": "window",
+        "placement": "relational"
+      },
+      {
+        "id": "console_table_1",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "wall_art_2",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "shoe_cabinet_3",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "wc_4",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "basin_5",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "stove_6",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "counter_7",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "upper_cabinet_8",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "kitchen_sink_9",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "garden_gate_10",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "stepping_stones_11",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "stepping_stones_12",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "stepping_stones_13",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "bench_14",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "conifer_15",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "conifer_16",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "stepping_stones_17",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "tree_18",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "boulder_19",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "boulder_20",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "boulder_21",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "bamboo_22",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "shrub_23",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "shrub_24",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "shrub_25",
+        "kind": "furniture",
+        "placement": "absolute"
+      }
+    ],
+    "walls": {
+      "total": 6,
+      "derived": 6,
+      "absolute": 0
+    }
+  },
+  "schedule": [
+    {
+      "no": "01",
+      "id": "r_wc",
+      "name": "WC",
+      "area_m2": 3,
+      "net_area_m2": 2.34
+    },
+    {
+      "no": "02",
+      "id": "r_ent",
+      "name": "Vestibule",
+      "area_m2": 4,
+      "net_area_m2": 3.42
+    },
+    {
+      "no": "03",
+      "id": "r_prep",
+      "name": "Preparation room",
+      "area_m2": 7,
+      "net_area_m2": 5.94
+    },
+    {
+      "no": "04",
+      "id": "r_tea",
+      "name": "Tea room",
+      "area_m2": 16,
+      "net_area_m2": 14.06
+    }
+  ],
+  "diagnostics": []
+}

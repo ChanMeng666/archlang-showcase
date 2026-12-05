@@ -1,0 +1,83 @@
+{
+  "highlights": [
+    {
+      "rect": [
+        0,
+        0,
+        5500,
+        4200
+      ],
+      "n": 1,
+      "color": "#8052ff"
+    },
+    {
+      "rect": [
+        5550,
+        150,
+        2000,
+        2750
+      ],
+      "n": 2,
+      "color": "#8052ff"
+    },
+    {
+      "rect": [
+        150,
+        4350,
+        12000,
+        5650
+      ],
+      "n": 3,
+      "color": "#8052ff"
+    },
+    {
+      "rect": [
+        -150,
+        10150,
+        15300,
+        2700
+      ],
+      "n": 4,
+      "color": "#8052ff"
+    }
+  ],
+  "markers": [
+    {
+      "at": [
+        -150,
+        -6600
+      ],
+      "n": 1,
+      "text": "Boots and wet gear stay at the door",
+      "color": "#8052ff"
+    },
+    {
+      "at": [
+        8000,
+        -6600
+      ],
+      "n": 2,
+      "text": "One stair on both storeys: one shaft",
+      "color": "#8052ff"
+    },
+    {
+      "at": [
+        -150,
+        -5500
+      ],
+      "n": 3,
+      "text": "Forty seats: five tables, one loop",
+      "color": "#8052ff"
+    },
+    {
+      "at": [
+        8000,
+        -5500
+      ],
+      "n": 4,
+      "text": "The deck faces south, to the valley",
+      "color": "#8052ff"
+    }
+  ],
+  "note": "Ground floor. 1: walkers come in through the boot room and leave boots and wet gear there and in the drying room beside it, then step into the stair hall. 2: the stair is written with the same id on both storeys, so it is one shaft; the upper floor cuts a void over it. 3: five long tables of eight, placed by one for loop. 4: two sliding doors open the dining room onto the deck. The four bunk rooms are upstairs, in plan.L2.png."
+}

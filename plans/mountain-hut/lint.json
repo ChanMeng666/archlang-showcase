@@ -1,0 +1,84 @@
+{
+  "summary": "no warnings",
+  "ok": true,
+  "strict": false,
+  "diagnostics": [],
+  "coverage": {
+    "families": [
+      {
+        "family": "rooms",
+        "status": "ran"
+      },
+      {
+        "family": "furniture",
+        "status": "ran"
+      },
+      {
+        "family": "reachability",
+        "status": "ran"
+      },
+      {
+        "family": "doors",
+        "status": "partial",
+        "skipped": [
+          {
+            "reason": "no-entrance",
+            "why": "the storey has no way in",
+            "levels": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "family": "circulation",
+        "status": "ran"
+      },
+      {
+        "family": "classification",
+        "status": "ran"
+      },
+      {
+        "family": "annotation",
+        "status": "ran"
+      },
+      {
+        "family": "vertical",
+        "status": "ran"
+      },
+      {
+        "family": "orientation",
+        "status": "ran"
+      },
+      {
+        "family": "outdoor",
+        "status": "ran"
+      },
+      {
+        "family": "privacy",
+        "status": "ran"
+      },
+      {
+        "family": "openings",
+        "status": "ran"
+      },
+      {
+        "family": "daylight",
+        "status": "ran"
+      },
+      {
+        "family": "contents",
+        "status": "ran"
+      },
+      {
+        "family": "enclosure",
+        "status": "ran"
+      },
+      {
+        "family": "stairs",
+        "status": "ran"
+      }
+    ],
+    "unclassifiedRooms": []
+  }
+}

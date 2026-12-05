@@ -69,7 +69,7 @@ plan "Tea Pavilion" {
   furniture upper_cabinet against r_prep.top offset 1500 size 1200x350 in r_prep
   furniture kitchen_sink against r_prep.top offset 2500 size 800x600 in r_prep
 
-  # ---- dimensions: the pavilion only. Each list runs outer face, walls, outer face. ----
+  # ---- dimensions: the pavilion, not the garden. Each list runs outer face, walls, outer face. ----
   let WX = [X0 - 150, TX, TX + TEA + 150]
   for i in 0..2 {
     dim (WX[i], Y0 + TEA + 150)->(WX[i + 1], Y0 + TEA + 150) offset 1800

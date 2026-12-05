@@ -30,6 +30,9 @@ const PLANS = [
   "house-of-the-faun",
   "railroad-apartment",
   "tweet-house",
+  "mountain-hut",
+  "fire-station",
+  "tea-pavilion",
 ];
 // generator output name -> file in plans/<slug>/
 const RENAME = { "poster.webp": "plan-3d.poster.webp", "poster.png": "plan-3d.poster.png", "glb": "plan.glb", "replay.mp4": "plan-3d.replay.mp4" };

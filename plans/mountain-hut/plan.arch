@@ -5,7 +5,7 @@
 # room face south over the deck and the valley.
 #
 # The ground floor is planned round one rule of mountain huts: boots stay at the door. Walkers
-# come in through the boot room, hang wet gear in the drying room beside it, and only then step
+# come in through the boot room, hang wet gear in the drying room beside it, and then step
 # into the stair hall, the dining room and the stair up to bed. The warden's room opens off the
 # dining room, next to the kitchen.
 #
@@ -35,7 +35,7 @@ plan "Mountain Hut" {
   let EXT   = 300
   let PART  = 100
 
-  # The stair: two flights of seven goings and a half landing, 14 risers of 214 mm for the
+  # The stair: two flights of seven goings and a half landing, 14 risers of about 214 mm for the
   # 3.0 m ground storey. The same pieces are drawn on both storeys, so they are one shaft.
   let SX = 5550
 
@@ -145,12 +145,12 @@ plan "Mountain Hut" {
     frame_dims(2400)
 
     outdoor id=g_porch paving at (2750, -1650) size 2000x1500 label "Porch"
-    outdoor id=g_path gravel at (3250, -4500) size 1000x2850
+    outdoor id=g_path gravel at (2750, -4500) size 550x2850
     outdoor id=g_yard paving at (15150, 2400) size 2600x2600 label "Supply yard"
     outdoor id=g_deck deck at (-150, 10150) size 15300x2700 label "Deck"
     furniture bin at (16950, 2600) size 600x600
     furniture bin at (16950, 3300) size 600x600
-    furniture boulder at (-2600, 1200) size 1400x900
+    furniture boulder at (15500, -2400) size 1400x900
     furniture boulder at (12000, -1300) size 1100x800
     furniture boulder at (16500, 10400) size 1300x1000
     for i in 0..3 {

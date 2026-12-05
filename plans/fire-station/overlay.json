@@ -1,0 +1,83 @@
+{
+  "highlights": [
+    {
+      "rect": [
+        300,
+        1500,
+        10400,
+        14000
+      ],
+      "n": 1,
+      "color": "#8052ff"
+    },
+    {
+      "rect": [
+        11100,
+        4600,
+        3300,
+        6300
+      ],
+      "n": 2,
+      "color": "#8052ff"
+    },
+    {
+      "rect": [
+        11100,
+        11100,
+        3300,
+        5800
+      ],
+      "n": 3,
+      "color": "#8052ff"
+    },
+    {
+      "rect": [
+        14600,
+        13200,
+        10800,
+        3700
+      ],
+      "n": 4,
+      "color": "#8052ff"
+    }
+  ],
+  "markers": [
+    {
+      "at": [
+        -150,
+        -14600
+      ],
+      "n": 1,
+      "text": "Drive-through appliance bay",
+      "color": "#8052ff"
+    },
+    {
+      "at": [
+        13000,
+        -14600
+      ],
+      "n": 2,
+      "text": "Sixteen lockers, one loop",
+      "color": "#8052ff"
+    },
+    {
+      "at": [
+        -150,
+        -13200
+      ],
+      "n": 3,
+      "text": "Dirty kit straight in",
+      "color": "#8052ff"
+    },
+    {
+      "at": [
+        13000,
+        -13200
+      ],
+      "n": 4,
+      "text": "Four dorms, south side",
+      "color": "#8052ff"
+    }
+  ],
+  "note": "1: the bay is drive-through, with two 4.2 m doors to the street and two to the drill yard, so an engine never reverses across the footpath. 2: the gear room opens off the bay by a double door; its sixteen turnout lockers are one for loop. 3: the decontamination room and the workshop take dirty kit in from the bay as the engines come back. 4: the dorms and the kitchen and mess are one corridor away from the bay. The engines are not drawn: the furniture catalogue has a car, not a fire engine."
+}

@@ -13,7 +13,7 @@ const ROOT = join(import.meta.dirname, "..");
 // Historic buildings drawn after public-domain sources first, then original plans.
 const SECTIONS = [
   { title: "Historic buildings", slugs: ["house-of-the-faun", "pantheon", "tempietto", "villa-rotonda", "monticello"] },
-  { title: "Original plans", slugs: ["railroad-apartment", "tweet-house"] },
+  { title: "Original plans", slugs: ["mountain-hut", "fire-station", "tea-pavilion", "railroad-apartment", "tweet-house"] },
 ];
 // The cover grid, GRID_COLS covers to a row.
 const GRID = [
@@ -22,6 +22,9 @@ const GRID = [
   "monticello",
   "tempietto",
   "house-of-the-faun",
+  "mountain-hut",
+  "fire-station",
+  "tea-pavilion",
   "railroad-apartment",
   "tweet-house",
 ];
