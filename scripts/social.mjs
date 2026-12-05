@@ -23,10 +23,10 @@
  *
  * ── plans/<slug>/social.json ──────────────────────────────────────────────────
  * {
- *   "title":    "The West Wing",
- *   "hook":     "The most famous office in the world is an arc.",
- *   "headline": ["The most famous office", "in the world is an arc."],
- *   "features": "{rooms} · {area} · one arc clause · {lint}",
+ *   "title":    "Villa La Rotonda",
+ *   "hook":     "One corner, written once, placed four times by reflection.",
+ *   "headline": ["One corner,", "four times."],
+ *   "features": "{rooms} · {area} · after Palladio · {lint}",
  *   "url":      "archlang.uk/showcase",
  *   "codeLines": [201, 203],      // 1-based inclusive; the chip's excerpt
  *   "planCrop": { "x": 0.45, "y": 0.55, "w": 0.5, "h": 0.42 },
@@ -182,7 +182,13 @@ function readKeywords() {
     for (const group of ["control", "element", "attribute", "enum"]) {
       // Each group is a plain array of quoted words; the interleaved `//`
       // comments are why this is a string scan and not a JSON parse.
-      const m = source.slice(at).match(new RegExp(`${group}: \\[([^\\]]*)\\]`));
+      // A group is either the array itself or the name of an array declared in the same file
+      // (`attribute: ATTRIBUTE_KEYWORDS`).
+      let m = source.slice(at).match(new RegExp(`${group}: \\[([^\\]]*)\\]`));
+      const ref = source.slice(at).match(new RegExp(`${group}: ([A-Z_][A-Z0-9_]*),`));
+      if (ref && (!m || source.slice(at).indexOf(ref[0]) < source.slice(at).indexOf(m[0]))) {
+        m = source.match(new RegExp(`var ${ref[1]} = \\[([^\\]]*)\\]`));
+      }
       if (!m) throw new Error(`KEYWORDS in ${file} has no "${group}" group.`);
       groups[group] = new Set([...m[1].matchAll(/"([^"]+)"/g)].map((q) => q[1]));
       if (groups[group].size === 0) throw new Error(`KEYWORDS.${group} in ${file} is empty.`);
