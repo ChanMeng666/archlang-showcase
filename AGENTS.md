@@ -34,16 +34,22 @@ Author a plan with the ArchLang loop (`compile`, `describe`, `validate --strict`
 
 The main repository's showcase-redesign programme (card SR5, ruling SR-D4) redoes this repository. Its
 plan and resume point are `docs/plans/showcase-redesign/README.md` and `handoff.md` in
-ChanMeng666/archlang. It covers:
+ChanMeng666/archlang.
 
-- Bump `@chanmeng666/archlang` from `^1.55.0` to the newest release.
-- Redraw `villa-rotonda`, `railroad-apartment` and `tweet-house` with that release and give each a 3D
+Done (SR5a):
+
+- `@chanmeng666/archlang` is `^1.71.0`.
+- `villa-rotonda` (drawn after Palladio's plate in *I quattro libri*), `railroad-apartment` and
+  `tweet-house` are redrawn with that release, `validate --strict` and `lint` clean, each with a 3D
   preview.
-- Retire the eight film, TV and game recreations (`bag-end`, `dunder-mifflin`, `dust2`,
-  `evergreen-terrace`, `friends-apartments`, `mccallister-house`, `skeld`, `west-wing`): take them off
-  the public gallery and leave them in git history. Do not redraw them.
-- Add original designs and public-domain historic buildings.
-- Re-run every generator. The main repository's `docs-site/public/showcase/*.png` and the `#z=` links
+- The eight film, TV and game recreations are retired: off the gallery, still in git history.
+- Every generator was re-run.
+
+Still to come:
+
+- SR5b: public-domain historic buildings, each drawn after a named published plan.
+- SR5c: original designs.
+- SR5d: sync back to the main repository. Its `docs-site/public/showcase/*.png` and the `#z=` links
   in its `docs/showcase.md` are copied from here, so update them there too.
 
-Until that card is done, add no new recreation of a film, TV or game set.
+Add no recreation of a film, TV or game set.
