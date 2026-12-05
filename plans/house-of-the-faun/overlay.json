@@ -1,0 +1,53 @@
+{
+  "highlights": [
+    {
+      "rect": [
+        9600,
+        6400,
+        14800,
+        9000
+      ],
+      "n": 1,
+      "label": "Tuscan atrium, about 53 by 33 ft in Mau",
+      "side": "below",
+      "color": "#8052ff"
+    },
+    {
+      "rect": [
+        13300,
+        20000,
+        11100,
+        10400
+      ],
+      "n": 2,
+      "label": "tetrastyle atrium, four columns",
+      "side": "below",
+      "color": "#8052ff"
+    },
+    {
+      "rect": [
+        30000,
+        1900,
+        19600,
+        23400
+      ],
+      "n": 3,
+      "label": "peristyle G",
+      "side": "below",
+      "color": "#8052ff"
+    },
+    {
+      "rect": [
+        55300,
+        1900,
+        35600,
+        32700
+      ],
+      "n": 4,
+      "label": "peristyle K, more than a third of the block",
+      "side": "below",
+      "color": "#8052ff"
+    }
+  ],
+  "note": "Drawn after Fig. 137 in August Mau, Pompeii: Its Life and Art, tr. F. W. Kelsey. Every size is scaled off the figure by its printed scale of metres. 1: Mau gives the Tuscan atrium as about 53 by 33 ft; the figure gives 14.8 by 9.0 m. 2: the small atrium's four columns are one component placed by a for loop. 3, 4: the two peristyles, whose 76 columns come from the same component. The rooms tile the block, and one walls-from-rooms statement walls all fifty. North is to the right."
+}

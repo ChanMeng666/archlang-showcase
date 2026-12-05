@@ -71,6 +71,226 @@
       ]
     },
     {
+      "name": "pantheon",
+      "source": {
+        "path": "plans/pantheon/plan.arch",
+        "external": true,
+        "sha256": "cb1dc4c10cb3f1a7412d3d6fde45b0a544af63fd6ef6af73f0c1a166c2a55619"
+      },
+      "posters": [
+        {
+          "file": "poster",
+          "view": "all",
+          "width": 1600,
+          "height": 900,
+          "t": 1,
+          "theme": "light",
+          "supersample": 3,
+          "frameSha256": "5460e81486a92593e5e697d5f18cb0621830e12f7f0695b284affc314308b428",
+          "webpQuality": 0.9,
+          "environment": {
+            "platform": "win32",
+            "arch": "x64",
+            "chromium": "156.0.8078.4"
+          }
+        }
+      ],
+      "glb": {
+        "sha256": "1e731d3a4dd793acf209152ccdb69db2b1e08ac3d9ca386b35c02f62a7d59ffd",
+        "contentSha256": "1ed9b3131b54d1074a3efc7670146bc773666bbc691803d7a96548b76a6386b8",
+        "doors": "closed",
+        "validator": {
+          "errors": 0,
+          "warnings": 0
+        }
+      },
+      "files": [
+        {
+          "path": "plans/pantheon/plan-3d.poster.webp",
+          "bytes": 28176,
+          "archlang": "1.71.0",
+          "archlang3d": "0.11.1"
+        },
+        {
+          "path": "plans/pantheon/plan-3d.poster.png",
+          "bytes": 137063,
+          "archlang": "1.71.0",
+          "archlang3d": "0.11.1"
+        },
+        {
+          "path": "plans/pantheon/plan.glb",
+          "bytes": 309184,
+          "archlang": "1.71.0",
+          "archlang3d": "0.11.1"
+        }
+      ]
+    },
+    {
+      "name": "monticello",
+      "source": {
+        "path": "plans/monticello/plan.arch",
+        "external": true,
+        "sha256": "883098f168f6b646342d8d885e6759b8b4951d5bf9dc8ffdbb73d445598870a5"
+      },
+      "posters": [
+        {
+          "file": "poster",
+          "view": "all",
+          "width": 1600,
+          "height": 900,
+          "t": 1,
+          "theme": "light",
+          "supersample": 3,
+          "frameSha256": "fbb0151dff104250a4504666ac0bcccdf08a363351ef39a366f3311a55d9b1d6",
+          "webpQuality": 0.9,
+          "environment": {
+            "platform": "win32",
+            "arch": "x64",
+            "chromium": "156.0.8078.4"
+          }
+        }
+      ],
+      "glb": {
+        "sha256": "e6ac7a275edf0058f068d3d88aa5523d04e445e4a23ce33083204b01c7ec58f8",
+        "contentSha256": "73f0065a5fa031e9db041c97c1a3af4a0d323ddcbfcacefbd1b510a3ac904db6",
+        "doors": "closed",
+        "validator": {
+          "errors": 0,
+          "warnings": 0
+        }
+      },
+      "files": [
+        {
+          "path": "plans/monticello/plan-3d.poster.webp",
+          "bytes": 49778,
+          "archlang": "1.71.0",
+          "archlang3d": "0.11.1"
+        },
+        {
+          "path": "plans/monticello/plan-3d.poster.png",
+          "bytes": 182522,
+          "archlang": "1.71.0",
+          "archlang3d": "0.11.1"
+        },
+        {
+          "path": "plans/monticello/plan.glb",
+          "bytes": 343676,
+          "archlang": "1.71.0",
+          "archlang3d": "0.11.1"
+        }
+      ]
+    },
+    {
+      "name": "tempietto",
+      "source": {
+        "path": "plans/tempietto/plan.arch",
+        "external": true,
+        "sha256": "4aeafa72d5b0f155dabfa8d3039b0374cc0d361c02f95322e46eba3fa9e1bf6c"
+      },
+      "posters": [
+        {
+          "file": "poster",
+          "view": "all",
+          "width": 1600,
+          "height": 900,
+          "t": 1,
+          "theme": "light",
+          "supersample": 3,
+          "frameSha256": "753bc67b84d05d5dd2050409c88bc9118a2218ebbb509f236efb6538473d944d",
+          "webpQuality": 0.9,
+          "environment": {
+            "platform": "win32",
+            "arch": "x64",
+            "chromium": "156.0.8078.4"
+          }
+        }
+      ],
+      "glb": {
+        "sha256": "f6da77f65c1773e6e7b2f03cd97d6f99dff20afafb842daba006750f28ab0a7f",
+        "contentSha256": "81250f596c9d07cf1bf872c632beae85d5cc61aa206cdd2a166c0ec358adbfc5",
+        "doors": "closed",
+        "validator": {
+          "errors": 0,
+          "warnings": 0
+        }
+      },
+      "files": [
+        {
+          "path": "plans/tempietto/plan-3d.poster.webp",
+          "bytes": 38814,
+          "archlang": "1.71.0",
+          "archlang3d": "0.11.1"
+        },
+        {
+          "path": "plans/tempietto/plan-3d.poster.png",
+          "bytes": 183842,
+          "archlang": "1.71.0",
+          "archlang3d": "0.11.1"
+        },
+        {
+          "path": "plans/tempietto/plan.glb",
+          "bytes": 206904,
+          "archlang": "1.71.0",
+          "archlang3d": "0.11.1"
+        }
+      ]
+    },
+    {
+      "name": "house-of-the-faun",
+      "source": {
+        "path": "plans/house-of-the-faun/plan.arch",
+        "external": true,
+        "sha256": "958447de1ee0b5818c825c0c6f94be6896d165241f105730bfc27db240a7d3a0"
+      },
+      "posters": [
+        {
+          "file": "poster",
+          "view": "all",
+          "width": 1600,
+          "height": 900,
+          "t": 1,
+          "theme": "light",
+          "supersample": 3,
+          "frameSha256": "84d31c6bdf86ea7662509c4f7a8feb272c4c74a1ee0556367a5e2b1fdea18b1d",
+          "webpQuality": 0.9,
+          "environment": {
+            "platform": "win32",
+            "arch": "x64",
+            "chromium": "156.0.8078.4"
+          }
+        }
+      ],
+      "glb": {
+        "sha256": "0f97aa4bf3900f105f8ce0eb0bd526d6e7c55b261da052935cb9b085da1707d8",
+        "contentSha256": "43a41519a3095cd7460c4c750c0d3e4bd70dd4c721a34104b050510a9931c2cd",
+        "doors": "closed",
+        "validator": {
+          "errors": 0,
+          "warnings": 0
+        }
+      },
+      "files": [
+        {
+          "path": "plans/house-of-the-faun/plan-3d.poster.webp",
+          "bytes": 72488,
+          "archlang": "1.71.0",
+          "archlang3d": "0.11.1"
+        },
+        {
+          "path": "plans/house-of-the-faun/plan-3d.poster.png",
+          "bytes": 255662,
+          "archlang": "1.71.0",
+          "archlang3d": "0.11.1"
+        },
+        {
+          "path": "plans/house-of-the-faun/plan.glb",
+          "bytes": 532656,
+          "archlang": "1.71.0",
+          "archlang3d": "0.11.1"
+        }
+      ]
+    },
+    {
       "name": "railroad-apartment",
       "source": {
         "path": "plans/railroad-apartment/plan.arch",

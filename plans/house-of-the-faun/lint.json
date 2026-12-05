@@ -1,0 +1,692 @@
+{
+  "summary": "no warnings",
+  "ok": true,
+  "strict": false,
+  "diagnostics": [],
+  "coverage": {
+    "families": [
+      {
+        "family": "rooms",
+        "status": "partial",
+        "skipped": [
+          {
+            "reason": "no-uses",
+            "why": "no classified use",
+            "rooms": [
+              "Shop 1",
+              "Fauces",
+              "Shop 2",
+              "Shop 3",
+              "Shop 4",
+              "Sleeping room",
+              "Sleeping room",
+              "Sleeping room",
+              "Ala",
+              "Tuscan atrium",
+              "Sleeping room",
+              "Sleeping room",
+              "Ala",
+              "Ala",
+              "Tetrastyle atrium",
+              "Room g",
+              "Room h",
+              "Room h'",
+              "Ala",
+              "Room i",
+              "Tablinum",
+              "Room k",
+              "Room l",
+              "Room d",
+              "Room d'",
+              "Peristyle G",
+              "Room m",
+              "Room n'",
+              "Room n",
+              "Exedra",
+              "Room p",
+              "Room w",
+              "Niche",
+              "Room u",
+              "Room t",
+              "Room s",
+              "Doorkeeper",
+              "Gardener",
+              "Peristyle K"
+            ],
+            "roomIds": [
+              "shop1",
+              "fauces",
+              "shop2",
+              "shop3",
+              "shop4",
+              "f1",
+              "f2",
+              "f3",
+              "ala_w",
+              "atrium",
+              "f4",
+              "f5",
+              "ala_c",
+              "ala_e",
+              "tetra",
+              "g",
+              "h",
+              "h2",
+              "ala_c2",
+              "i",
+              "tablinum",
+              "k",
+              "l",
+              "d",
+              "d2",
+              "peristyle1",
+              "m",
+              "n2",
+              "n",
+              "exedra",
+              "p",
+              "w",
+              "niche",
+              "u",
+              "t",
+              "s",
+              "doorkeeper",
+              "gardener",
+              "peristyle2"
+            ]
+          }
+        ]
+      },
+      {
+        "family": "furniture",
+        "status": "ran"
+      },
+      {
+        "family": "reachability",
+        "status": "partial",
+        "skipped": [
+          {
+            "reason": "no-uses",
+            "why": "no classified use",
+            "rooms": [
+              "Shop 1",
+              "Fauces",
+              "Shop 2",
+              "Shop 3",
+              "Shop 4",
+              "Sleeping room",
+              "Sleeping room",
+              "Sleeping room",
+              "Ala",
+              "Tuscan atrium",
+              "Sleeping room",
+              "Sleeping room",
+              "Ala",
+              "Ala",
+              "Tetrastyle atrium",
+              "Room g",
+              "Room h",
+              "Room h'",
+              "Ala",
+              "Room i",
+              "Tablinum",
+              "Room k",
+              "Room l",
+              "Room d",
+              "Room d'",
+              "Peristyle G",
+              "Room m",
+              "Room n'",
+              "Room n",
+              "Exedra",
+              "Room p",
+              "Room w",
+              "Niche",
+              "Room u",
+              "Room t",
+              "Room s",
+              "Doorkeeper",
+              "Gardener",
+              "Peristyle K"
+            ],
+            "roomIds": [
+              "shop1",
+              "fauces",
+              "shop2",
+              "shop3",
+              "shop4",
+              "f1",
+              "f2",
+              "f3",
+              "ala_w",
+              "atrium",
+              "f4",
+              "f5",
+              "ala_c",
+              "ala_e",
+              "tetra",
+              "g",
+              "h",
+              "h2",
+              "ala_c2",
+              "i",
+              "tablinum",
+              "k",
+              "l",
+              "d",
+              "d2",
+              "peristyle1",
+              "m",
+              "n2",
+              "n",
+              "exedra",
+              "p",
+              "w",
+              "niche",
+              "u",
+              "t",
+              "s",
+              "doorkeeper",
+              "gardener",
+              "peristyle2"
+            ]
+          }
+        ]
+      },
+      {
+        "family": "doors",
+        "status": "ran"
+      },
+      {
+        "family": "circulation",
+        "status": "partial",
+        "skipped": [
+          {
+            "reason": "no-main-entrance",
+            "why": "no main entrance could be named"
+          }
+        ]
+      },
+      {
+        "family": "classification",
+        "status": "ran"
+      },
+      {
+        "family": "annotation",
+        "status": "ran"
+      },
+      {
+        "family": "vertical",
+        "status": "ran"
+      },
+      {
+        "family": "orientation",
+        "status": "skipped",
+        "skipped": [
+          {
+            "reason": "no-site",
+            "why": "the plan declares no site"
+          }
+        ]
+      },
+      {
+        "family": "outdoor",
+        "status": "ran"
+      },
+      {
+        "family": "privacy",
+        "status": "partial",
+        "skipped": [
+          {
+            "reason": "no-uses",
+            "why": "no classified use",
+            "rooms": [
+              "Shop 1",
+              "Fauces",
+              "Shop 2",
+              "Shop 3",
+              "Shop 4",
+              "Sleeping room",
+              "Sleeping room",
+              "Sleeping room",
+              "Ala",
+              "Tuscan atrium",
+              "Sleeping room",
+              "Sleeping room",
+              "Ala",
+              "Ala",
+              "Tetrastyle atrium",
+              "Room g",
+              "Room h",
+              "Room h'",
+              "Ala",
+              "Room i",
+              "Tablinum",
+              "Room k",
+              "Room l",
+              "Room d",
+              "Room d'",
+              "Peristyle G",
+              "Room m",
+              "Room n'",
+              "Room n",
+              "Exedra",
+              "Room p",
+              "Room w",
+              "Niche",
+              "Room u",
+              "Room t",
+              "Room s",
+              "Doorkeeper",
+              "Gardener",
+              "Peristyle K"
+            ],
+            "roomIds": [
+              "shop1",
+              "fauces",
+              "shop2",
+              "shop3",
+              "shop4",
+              "f1",
+              "f2",
+              "f3",
+              "ala_w",
+              "atrium",
+              "f4",
+              "f5",
+              "ala_c",
+              "ala_e",
+              "tetra",
+              "g",
+              "h",
+              "h2",
+              "ala_c2",
+              "i",
+              "tablinum",
+              "k",
+              "l",
+              "d",
+              "d2",
+              "peristyle1",
+              "m",
+              "n2",
+              "n",
+              "exedra",
+              "p",
+              "w",
+              "niche",
+              "u",
+              "t",
+              "s",
+              "doorkeeper",
+              "gardener",
+              "peristyle2"
+            ]
+          },
+          {
+            "reason": "no-main-entrance",
+            "why": "no main entrance could be named"
+          },
+          {
+            "reason": "non-dwelling",
+            "why": "the plan reads as non-residential"
+          }
+        ]
+      },
+      {
+        "family": "openings",
+        "status": "ran"
+      },
+      {
+        "family": "daylight",
+        "status": "partial",
+        "skipped": [
+          {
+            "reason": "no-uses",
+            "why": "no classified use",
+            "rooms": [
+              "Shop 1",
+              "Fauces",
+              "Shop 2",
+              "Shop 3",
+              "Shop 4",
+              "Sleeping room",
+              "Sleeping room",
+              "Sleeping room",
+              "Ala",
+              "Tuscan atrium",
+              "Sleeping room",
+              "Sleeping room",
+              "Ala",
+              "Ala",
+              "Tetrastyle atrium",
+              "Room g",
+              "Room h",
+              "Room h'",
+              "Ala",
+              "Room i",
+              "Tablinum",
+              "Room k",
+              "Room l",
+              "Room d",
+              "Room d'",
+              "Peristyle G",
+              "Room m",
+              "Room n'",
+              "Room n",
+              "Exedra",
+              "Room p",
+              "Room w",
+              "Niche",
+              "Room u",
+              "Room t",
+              "Room s",
+              "Doorkeeper",
+              "Gardener",
+              "Peristyle K"
+            ],
+            "roomIds": [
+              "shop1",
+              "fauces",
+              "shop2",
+              "shop3",
+              "shop4",
+              "f1",
+              "f2",
+              "f3",
+              "ala_w",
+              "atrium",
+              "f4",
+              "f5",
+              "ala_c",
+              "ala_e",
+              "tetra",
+              "g",
+              "h",
+              "h2",
+              "ala_c2",
+              "i",
+              "tablinum",
+              "k",
+              "l",
+              "d",
+              "d2",
+              "peristyle1",
+              "m",
+              "n2",
+              "n",
+              "exedra",
+              "p",
+              "w",
+              "niche",
+              "u",
+              "t",
+              "s",
+              "doorkeeper",
+              "gardener",
+              "peristyle2"
+            ]
+          }
+        ]
+      },
+      {
+        "family": "contents",
+        "status": "partial",
+        "skipped": [
+          {
+            "reason": "no-uses",
+            "why": "no classified use",
+            "rooms": [
+              "Shop 1",
+              "Fauces",
+              "Shop 2",
+              "Shop 3",
+              "Shop 4",
+              "Sleeping room",
+              "Sleeping room",
+              "Sleeping room",
+              "Ala",
+              "Tuscan atrium",
+              "Sleeping room",
+              "Sleeping room",
+              "Ala",
+              "Ala",
+              "Tetrastyle atrium",
+              "Room g",
+              "Room h",
+              "Room h'",
+              "Ala",
+              "Room i",
+              "Tablinum",
+              "Room k",
+              "Room l",
+              "Room d",
+              "Room d'",
+              "Peristyle G",
+              "Room m",
+              "Room n'",
+              "Room n",
+              "Exedra",
+              "Room p",
+              "Room w",
+              "Niche",
+              "Room u",
+              "Room t",
+              "Room s",
+              "Doorkeeper",
+              "Gardener",
+              "Peristyle K"
+            ],
+            "roomIds": [
+              "shop1",
+              "fauces",
+              "shop2",
+              "shop3",
+              "shop4",
+              "f1",
+              "f2",
+              "f3",
+              "ala_w",
+              "atrium",
+              "f4",
+              "f5",
+              "ala_c",
+              "ala_e",
+              "tetra",
+              "g",
+              "h",
+              "h2",
+              "ala_c2",
+              "i",
+              "tablinum",
+              "k",
+              "l",
+              "d",
+              "d2",
+              "peristyle1",
+              "m",
+              "n2",
+              "n",
+              "exedra",
+              "p",
+              "w",
+              "niche",
+              "u",
+              "t",
+              "s",
+              "doorkeeper",
+              "gardener",
+              "peristyle2"
+            ]
+          }
+        ]
+      },
+      {
+        "family": "enclosure",
+        "status": "ran"
+      },
+      {
+        "family": "stairs",
+        "status": "ran"
+      }
+    ],
+    "unclassifiedRooms": [
+      {
+        "name": "Shop 1",
+        "id": "shop1"
+      },
+      {
+        "name": "Fauces",
+        "id": "fauces"
+      },
+      {
+        "name": "Shop 2",
+        "id": "shop2"
+      },
+      {
+        "name": "Shop 3",
+        "id": "shop3"
+      },
+      {
+        "name": "Shop 4",
+        "id": "shop4"
+      },
+      {
+        "name": "Sleeping room",
+        "id": "f1"
+      },
+      {
+        "name": "Sleeping room",
+        "id": "f2"
+      },
+      {
+        "name": "Sleeping room",
+        "id": "f3"
+      },
+      {
+        "name": "Ala",
+        "id": "ala_w"
+      },
+      {
+        "name": "Tuscan atrium",
+        "id": "atrium"
+      },
+      {
+        "name": "Sleeping room",
+        "id": "f4"
+      },
+      {
+        "name": "Sleeping room",
+        "id": "f5"
+      },
+      {
+        "name": "Ala",
+        "id": "ala_c"
+      },
+      {
+        "name": "Ala",
+        "id": "ala_e"
+      },
+      {
+        "name": "Tetrastyle atrium",
+        "id": "tetra"
+      },
+      {
+        "name": "Room g",
+        "id": "g"
+      },
+      {
+        "name": "Room h",
+        "id": "h"
+      },
+      {
+        "name": "Room h'",
+        "id": "h2"
+      },
+      {
+        "name": "Ala",
+        "id": "ala_c2"
+      },
+      {
+        "name": "Room i",
+        "id": "i"
+      },
+      {
+        "name": "Tablinum",
+        "id": "tablinum"
+      },
+      {
+        "name": "Room k",
+        "id": "k"
+      },
+      {
+        "name": "Room l",
+        "id": "l"
+      },
+      {
+        "name": "Room d",
+        "id": "d"
+      },
+      {
+        "name": "Room d'",
+        "id": "d2"
+      },
+      {
+        "name": "Peristyle G",
+        "id": "peristyle1"
+      },
+      {
+        "name": "Room m",
+        "id": "m"
+      },
+      {
+        "name": "Room n'",
+        "id": "n2"
+      },
+      {
+        "name": "Room n",
+        "id": "n"
+      },
+      {
+        "name": "Exedra",
+        "id": "exedra"
+      },
+      {
+        "name": "Room p",
+        "id": "p"
+      },
+      {
+        "name": "Room w",
+        "id": "w"
+      },
+      {
+        "name": "Niche",
+        "id": "niche"
+      },
+      {
+        "name": "Room u",
+        "id": "u"
+      },
+      {
+        "name": "Room t",
+        "id": "t"
+      },
+      {
+        "name": "Room s",
+        "id": "s"
+      },
+      {
+        "name": "Doorkeeper",
+        "id": "doorkeeper"
+      },
+      {
+        "name": "Gardener",
+        "id": "gardener"
+      },
+      {
+        "name": "Peristyle K",
+        "id": "peristyle2"
+      }
+    ]
+  }
+}

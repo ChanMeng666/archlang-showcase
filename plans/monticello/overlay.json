@@ -1,0 +1,53 @@
+{
+  "highlights": [
+    {
+      "rect": [
+        12999,
+        1874,
+        7468,
+        8918
+      ],
+      "n": 1,
+      "label": "Entrance Hall, 27'-11\" x 23'-9\"",
+      "side": "below",
+      "color": "#8052ff"
+    },
+    {
+      "rect": [
+        2700,
+        0,
+        10400,
+        5200
+      ],
+      "n": 2,
+      "label": "one wing front, mirrored",
+      "side": "above",
+      "color": "#8052ff"
+    },
+    {
+      "rect": [
+        12225,
+        17983,
+        9016,
+        5358
+      ],
+      "n": 3,
+      "label": "Garden Portico, 17'-7\" x 29'-7\"",
+      "side": "right",
+      "color": "#8052ff"
+    },
+    {
+      "rect": [
+        30776,
+        10872,
+        2615,
+        2286
+      ],
+      "n": 4,
+      "label": "Porch SW, 7'-6\" x 8'-7\"",
+      "side": "below",
+      "color": "#8052ff"
+    }
+  ],
+  "note": "Drawn after HABS VA-241, sheet 3, Library of Congress. 1: the sheet prints the size of every named room; the hall is drawn to its 27'-11\" x 23'-9\" inside its walls, at 304.8 mm to the foot. 2: the front part of each wing (the chimney wall, the wall behind the two front rooms and the angled corner) is one component, placed for the north side and mirrored for the south. 3: the porticos are drawn as the sheet sizes them; their columns are this drawing's reading. 4: each porch is the size printed in it. North is to the left, as on the sheet."
+}

@@ -1,0 +1,231 @@
+# The Pantheon, Rome: the rotunda and the portico. Drawn after the plan in J. H. Middleton,
+# The Remains of Ancient Rome (1892), vol. II, Fig. 67, page 127, and after the figures its
+# text gives:
+#
+#   the rotunda, across inside        142 feet 6 inches   (p. 130)
+#   the walls of the rotunda          nearly 20 feet thick (p. 134)
+#   the portico                       eight columns on its front and three at the sides (p. 136)
+#
+# Fig. 67 prints no figures and no scale, so every other size is this drawing's reading,
+# scaled off the figure against those 142 1/2 feet: the seven recesses (22 feet wide, 11 deep),
+# the columns that screen them (3 1/2 feet), the entrance block (108 feet wide, its face 102 1/2
+# feet from the centre), its two great niches (18 1/2 feet across), the door (21 feet) and the
+# portico (112 feet wide; columns 5 1/2 feet thick, 14 2/5 feet apart, in rows 13 4/5 feet
+# apart). The wall is drawn 20 feet thick. One English foot is 304.8 mm.
+#
+# THE SYMMETRY. The rotunda is drawn round its centre: the recesses on the four diagonals are
+# one component, written for the upper right of the sheet and turned three times; the pieces of wall between
+# recesses are one component placed six times. The entrance block is one half, mirrored.
+#
+# LIBERTIES. The figure's rotunda wall is hollowed by chambers that open to the outside, and
+# its inner face carries eight shrines between the recesses; neither is drawn. The apse
+# opposite the door is drawn like the side recesses, though the figure shows it a little
+# deeper. The stairs in the thickness of the entrance block are not drawn. The rotunda's
+# walls stand at the default storey height: the dome draws nothing in a plan, and the 3D
+# preview has no roof.
+plan "The Pantheon, Rome" {
+  units mm
+  paper A2 portrait
+  scale 1:200
+  north down
+  schedule rooms
+  legend
+  notes "Drawn after J. H. Middleton, The Remains of Ancient Rome (1892), vol. II, Fig. 67, p. 127." "From Middleton's text: the rotunda 142 ft 6 in across inside (p. 130), its walls nearly 20 ft thick (p. 134), eight columns on the front of the portico and three at the sides (p. 136). One foot is drawn as 304.8 mm." "Fig. 67 prints no sizes. Read off it by this drawing: the recesses, their columns, the entrance block, its niches, the door and the portico." "Not drawn: the chambers inside the rotunda wall, the shrines between the recesses, and the stairs in the entrance block."
+  accTitle "The Pantheon, after Middleton's plan"
+  accDescr "A round hall 142 1/2 feet (43.4 m) across inside, in a wall 20 feet thick hollowed by seven recesses, three of them round and four square, with a pair of columns across each recess but the apse opposite the door. To the north an entrance block with two great niches leads out to a portico of sixteen columns, eight across the front and three deep."
+
+  # Sepia ink, as on the villa: one hex value becomes the whole palette.
+  theme from "#5b4636"
+
+  # ---- the foot, and the rotunda -----------------------------------------------------------
+  # The rotunda is centred on (0, 0). As in Middleton's figure, north is down the sheet (+y):
+  # the portico faces north, and the top of the sheet is south.
+  let F   = 304.8              # one English foot, in mm
+  let RI  = 142.5 * F / 2      # the inner face: 142 ft 6 in across (Middleton, p. 130)
+  let RO  = RI + 20 * F        # the outer face: walls 20 ft thick (p. 134: "nearly 20")
+  let RK  = RO - 4.25 * F      # the inner face of an outer skin of the wall
+  let RC  = (RI + RK) / 2      # the centreline of the wall's inner layer
+  let T   = RK - RI
+  let W   = 11 * F             # half a recess: 22 ft wide (reading)
+  let DEP = 11 * F             # a recess's depth (reading)
+  let TH  = 5 * F              # the wall round a recess
+  let s   = sqrt(2) / 2        # sine and cosine of 45 degrees
+  let H   = sqrt(RC * RC - W * W)
+
+  # A wall's free end is drawn squared off, half its thickness past its last point, and on an
+  # arc that half-thickness runs on along the tangent. So each piece of wall below stops short
+  # by that much: SN and CN are the sine and cosine of the angle, from a recess's axis, at
+  # which a piece of the inner layer must end for its squared end to fall W from the axis.
+  let G2 = RC * RC + T * T / 4
+  let SN = (W * RC + sqrt(G2 - W * W) * T / 2) / G2
+  let CN = (sqrt(G2 - W * W) * RC - W * T / 2) / G2
+  let WP = RC * SN
+  let HP = RC * CN
+
+  # ---- the wall: an outer skin, broken by the door alone -----------------------------------
+  let DOOR = 21 * F            # the door (reading)
+  let RS   = (RK + RO) / 2
+  let XS   = 16 * F + (RO - RK) / 2   # its ends hide in the entrance block's walls
+  let YS   = sqrt(RS * RS - XS * XS)
+  wall exterior thickness RO - RK material concrete {
+    (XS, YS) arc (0, 0 - RS) radius RS arc (0 - XS, YS) radius RS
+  }
+
+  # ---- and an inner layer, in pieces between the recesses ----------------------------------
+  # One piece, from the recess at the top to the one at the upper right, drawn clockwise, so its arc is `cw`.
+  component piece() {
+    wall exterior thickness T material concrete {
+      (WP, 0 - HP) arc (s * (HP - WP), 0 - s * (WP + HP)) radius RC cw
+    }
+  }
+  place piece() as top_r at (0, 0)
+  place piece() as top_l at (0, 0) mirror x
+  place piece() as right_t at (0, 0) rotate 90 mirror x
+  place piece() as right_b at (0, 0) rotate 90
+  place piece() as left_t at (0, 0) rotate 270
+  place piece() as left_b at (0, 0) rotate 270 mirror x
+
+  # The bottom piece carries the door: one arc from the lower-right recess to the lower-left one.
+  wall id=w_door exterior thickness T material concrete {
+    (s * (HP - WP), s * (HP + WP)) arc (0 - s * (HP - WP), s * (HP + WP)) radius RC cw
+  }
+  opening id=door on w_door at 50% width DOOR
+
+  # ---- the recesses ------------------------------------------------------------------------
+  # Round ones on the axes, at the top and to either side: a half circle on the inner face, its wall
+  # thick enough to reach the drum's outer skin. The two columns across a recess stand 11 ft
+  # apart, 3 1/2 ft thick (reading). The apse at the top, opposite the door, has none.
+  let TR  = 8.8 * F
+  let RR  = W + TR / 2
+  let XE  = sqrt(RR * RR - TR * TR / 4)  # its ends stop TR / 2 short of the inner face
+  let COL = 3.5 * F
+  component round_recess() {
+    wall exterior thickness TR material concrete {
+      (0 - XE, 0 - RI - TR / 2) arc (XE, 0 - RI - TR / 2) radius RR cw
+    }
+  }
+  component recess_columns() {
+    for i in 0..2 {
+      let cx = (2 * i - 1) * 5.5 * F
+      let cy = 0 - RI - F
+      wall partition thickness COL / 2 material poche {
+        (cx + COL / 4, cy) arc (cx - COL / 4, cy) radius COL / 4 arc (cx + COL / 4, cy) radius COL / 4
+      }
+    }
+  }
+  place round_recess() as apse at (0, 0)
+  place round_recess() as recess_r at (0, 0) rotate 90
+  place round_recess() as recess_l at (0, 0) rotate 270
+  place recess_columns() as cols_r at (0, 0) rotate 90
+  place recess_columns() as cols_l at (0, 0) rotate 270
+
+  # Square ones on the diagonals, written for the upper right: a run of three walls round a
+  # recess 22 ft wide and 11 deep, turned 45 degrees by hand, since a component turns by
+  # quarters.
+  let XU  = W + TH / 2                         # the side walls' centreline, across the axis
+  let YU0 = sqrt(RI * RI - W * W) + TH / 2      # where they start: TH / 2 short of the inner face
+  let YU1 = RI + DEP + TH / 2                   # the back wall's centreline, along the axis
+  component square_recess() {
+    wall exterior thickness TH material concrete {
+      (s * (YU0 - XU), 0 - s * (XU + YU0)) (s * (YU1 - XU), 0 - s * (XU + YU1))
+      (s * (XU + YU1), s * (XU - YU1)) (s * (XU + YU0), s * (XU - YU0))
+    }
+    for i in 0..2 {
+      let lx = (2 * i - 1) * 5.5 * F
+      let ly = RI + F
+      let cx = s * (lx + ly)
+      let cy = s * (lx - ly)
+      wall partition thickness COL / 2 material poche {
+        (cx + COL / 4, cy) arc (cx - COL / 4, cy) radius COL / 4 arc (cx + COL / 4, cy) radius COL / 4
+      }
+    }
+  }
+  place square_recess() as recess_tr at (0, 0)
+  place square_recess() as recess_br at (0, 0) rotate 90
+  place square_recess() as recess_bl at (0, 0) rotate 180
+  place square_recess() as recess_tl at (0, 0) rotate 270
+
+  # The rotunda runs to the centreline of the wall's inner layer, as every room does, and into
+  # each recess along the centreline of the wall round it. Written in each recess's own frame:
+  # across the axis, then along it. XR: where a round recess's centreline meets the ring.
+  let XR = sqrt(RR * RR - (H - RI) * (H - RI))
+  room id=rotunda polygon
+      (0 - W, 0 - H) (0 - XR, 0 - H) arc (XR, 0 - H) radius RR cw (W, 0 - H)
+      arc (s * (H + (0 - W)), s * (0 - W - H)) radius RC cw (s * (H + (0 - XU)), s * (0 - XU - H)) (s * (YU1 + (0 - XU)), s * (0 - XU - YU1)) (s * (YU1 + XU), s * (XU - YU1)) (s * (H + XU), s * (XU - H)) (s * (H + W), s * (W - H))
+      arc (H, 0 - W) radius RC cw (H, 0 - XR) arc (H, XR) radius RR cw (H, W)
+      arc (s * (H - (0 - W)), s * (H + (0 - W))) radius RC cw (s * (H - (0 - XU)), s * (H + (0 - XU))) (s * (YU1 - (0 - XU)), s * (YU1 + (0 - XU))) (s * (YU1 - XU), s * (YU1 + XU)) (s * (H - XU), s * (H + XU)) (s * (H - W), s * (H + W))
+      arc (0 - s * (H + (0 - W)), s * (H - (0 - W))) radius RC cw (0 - s * (H + (0 - XU)), s * (H - (0 - XU))) (0 - s * (YU1 + (0 - XU)), s * (YU1 - (0 - XU))) (0 - s * (YU1 + XU), s * (YU1 - XU)) (0 - s * (H + XU), s * (H - XU)) (0 - s * (H + W), s * (H - W))
+      arc (0 - H, 0 - (0 - W)) radius RC cw (0 - H, 0 - (0 - XR)) arc (0 - H, 0 - XR) radius RR cw (0 - H, 0 - W)
+      arc (s * (0 - W - H), 0 - s * (H + (0 - W))) radius RC cw (s * (0 - XU - H), 0 - s * (H + (0 - XU))) (s * (0 - XU - YU1), 0 - s * (YU1 + (0 - XU))) (s * (XU - YU1), 0 - s * (YU1 + XU)) (s * (XU - H), 0 - s * (H + XU)) (s * (W - H), 0 - s * (H + W))
+      arc (0 - W, 0 - H) radius RC cw
+      label "Rotunda" uses hall
+
+  # ---- the entrance block ------------------------------------------------------------------
+  # Its face stands 102 1/2 ft from the centre, down the sheet, 108 ft wide, with a passage 28 1/2 ft wide
+  # down its middle to the door. Each half holds a great niche, 18 1/2 ft across, facing the
+  # portico (readings). Written as the left half and mirrored.
+  let YF = 102.5 * F
+  let YB = 70 * F
+  let NX = 35.2 * F
+  let NR = 9.25 * F
+  # Three slabs side by side, outside to in, each stopped half its thickness short of its ends;
+  # the middle one stops short of the niche, whose wall closes it.
+  let T1 = 54 * F - NX - NR
+  let T2 = NX - NR - 14.25 * F
+  let NC = NR + 2 * F
+  let XN = sqrt(NC * NC - 4 * F * F)
+  component block_half() {
+    wall exterior thickness T1 material concrete { (T1 / 2 - 54 * F, YB + T1 / 2) (T1 / 2 - 54 * F, YF - T1 / 2) }
+    wall exterior thickness T2 material concrete { (0 - 14.25 * F - T2 / 2, YB + T2 / 2) (0 - 14.25 * F - T2 / 2, YF - T2 / 2) }
+    wall exterior thickness 2 * NR material concrete { (0 - NX, YB + NR) (0 - NX, YF - 2 * NR) }
+    wall exterior thickness 4 * F material concrete {
+      (0 - NX - XN, YF - 2 * F) arc (0 - NX + XN, YF - 2 * F) radius NC cw
+    }
+  }
+  place block_half() as block_l at (0, 0)
+  place block_half() as block_r at (0, 0) mirror x
+
+  # ---- the portico -------------------------------------------------------------------------
+  # Eight columns across the front, three deep at the sides and on the lines of the passage
+  # walls: 16 in all, 5 1/2 ft thick, 14 2/5 ft apart, in rows 13 4/5 ft apart (readings).
+  let PC = 5.5 * F
+  let PX = [-50.4, -36, -21.6, -7.2, 7.2, 21.6, 36, 50.4]
+  let ROWS = [115.2, 129, 142.8]
+  component portico_column(cx, cy) {
+    wall partition thickness PC / 2 material poche {
+      (cx + PC / 4, cy) arc (cx - PC / 4, cy) radius PC / 4 arc (cx + PC / 4, cy) radius PC / 4
+    }
+  }
+  for i in 0..8 {
+    portico_column(PX[i] * F, ROWS[2] * F)
+  }
+  let SIDE = [0, 2, 5, 7]
+  for r in 0..2 {
+    for j in 0..4 {
+      portico_column(PX[SIDE[j]] * F, ROWS[r] * F)
+    }
+  }
+  # The portico's floor, out to its edge 148 2/3 ft from the centre and 112 ft wide, and in
+  # through the passage to the door, where it stops on a line just outside the rotunda's edge
+  # (an outdoor surface has straight sides).
+  let RP = RC + 30
+  outdoor patio id=portico polygon (-56 * F, YF) (-14.25 * F, YF) (-14.25 * F, sqrt(RP * RP - 203.0625 * F * F))
+      (-10.5 * F, sqrt(RP * RP - 110.25 * F * F)) (-5.25 * F, sqrt(RP * RP - 27.5625 * F * F)) (0, RP)
+      (5.25 * F, sqrt(RP * RP - 27.5625 * F * F)) (10.5 * F, sqrt(RP * RP - 110.25 * F * F))
+      (14.25 * F, sqrt(RP * RP - 203.0625 * F * F)) (14.25 * F, YF) (56 * F, YF) (56 * F, 148.7 * F) (-56 * F, 148.7 * F)
+      label "Portico"
+
+  # ---- dimensions --------------------------------------------------------------------------
+  # The rotunda, 142 ft 6 in across inside: face to face on a line 22 1/2 degrees off the
+  # axes, between the recesses. Outside: the drum, down its right side (the north point takes
+  # the top corner), and the portico's width and the whole depth.
+  dim (0 - RI * 0.923880, RI * 0.382683)->(RI * 0.923880, 0 - RI * 0.382683) offset 0
+  dim (RO + 10 * F, 0 - RO)->(RO + 10 * F, RO) offset 0
+  dim (-56 * F, 160 * F)->(56 * F, 160 * F) offset 0
+  dim (0 - RO - 10 * F, 148.7 * F)->(0 - RO - 10 * F, 0 - RO) offset 0
+
+  title {
+    project "The Pantheon, Rome"
+    drawn_by "ArchLang"
+  }
+}

@@ -1,0 +1,2 @@
+  lint coverage: skipped circulation walk (no main entrance could be named); orientation (the plan declares no site); privacy checks (no main entrance could be named).
+✓ ok

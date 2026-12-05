@@ -1,0 +1,33 @@
+{
+  "highlights": [
+    {
+      "rect": [-21717, -21717, 43434, 43434],
+      "n": 1,
+      "label": "the rotunda, 142 ft 6 in across",
+      "side": "left",
+      "color": "#8052ff"
+    },
+    {
+      "rect": [2800, -25500, 12500, 7000],
+      "n": 2,
+      "label": "one arc of wall, placed six times",
+      "side": "above",
+      "color": "#8052ff"
+    },
+    {
+      "rect": [20500, -4200, 5300, 8400],
+      "n": 3,
+      "label": "a round recess, turned three ways",
+      "side": "right",
+      "color": "#8052ff"
+    },
+    {
+      "rect": [-17069, 33000, 34138, 12300],
+      "n": 4,
+      "label": "eight columns on the front, three at the sides",
+      "side": "below",
+      "color": "#8052ff"
+    }
+  ],
+  "note": "Drawn after Fig. 67 in J. H. Middleton, The Remains of Ancient Rome, vol. II. 1: the rotunda is 142 ft 6 in across inside and its wall 20 ft thick, as Middleton's text gives them. 2: the wall between two recesses is one component placed six times by rotation and reflection. 3: the recesses are this drawing's reading, scaled off the figure. 4: the portico has eight columns on its front and three at the sides, as the text says. North is down the sheet, as in the figure."
+}

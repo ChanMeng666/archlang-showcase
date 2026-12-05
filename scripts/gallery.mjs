@@ -12,11 +12,19 @@ const ROOT = join(import.meta.dirname, "..");
 
 // Historic buildings drawn after public-domain sources first, then original plans.
 const SECTIONS = [
-  { title: "Historic buildings", slugs: ["villa-rotonda"] },
+  { title: "Historic buildings", slugs: ["house-of-the-faun", "pantheon", "tempietto", "villa-rotonda", "monticello"] },
   { title: "Original plans", slugs: ["railroad-apartment", "tweet-house"] },
 ];
 // The cover grid, GRID_COLS covers to a row.
-const GRID = ["villa-rotonda", "railroad-apartment", "tweet-house"];
+const GRID = [
+  "villa-rotonda",
+  "pantheon",
+  "monticello",
+  "tempietto",
+  "house-of-the-faun",
+  "railroad-apartment",
+  "tweet-house",
+];
 const GRID_COLS = 3;
 
 // The 3D preview is always shown beside its plan, from the same source (archlang public-surfaces

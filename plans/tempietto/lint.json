@@ -1,0 +1,82 @@
+{
+  "summary": "no warnings",
+  "ok": true,
+  "strict": false,
+  "diagnostics": [],
+  "coverage": {
+    "families": [
+      {
+        "family": "rooms",
+        "status": "ran"
+      },
+      {
+        "family": "furniture",
+        "status": "ran"
+      },
+      {
+        "family": "reachability",
+        "status": "ran"
+      },
+      {
+        "family": "doors",
+        "status": "ran"
+      },
+      {
+        "family": "circulation",
+        "status": "ran"
+      },
+      {
+        "family": "classification",
+        "status": "ran"
+      },
+      {
+        "family": "annotation",
+        "status": "ran"
+      },
+      {
+        "family": "vertical",
+        "status": "ran"
+      },
+      {
+        "family": "orientation",
+        "status": "ran"
+      },
+      {
+        "family": "outdoor",
+        "status": "ran"
+      },
+      {
+        "family": "privacy",
+        "status": "ran"
+      },
+      {
+        "family": "openings",
+        "status": "ran"
+      },
+      {
+        "family": "daylight",
+        "status": "ran"
+      },
+      {
+        "family": "contents",
+        "status": "ran"
+      },
+      {
+        "family": "enclosure",
+        "status": "partial",
+        "skipped": [
+          {
+            "reason": "enclosure-budget",
+            "why": "too many point tests to measure",
+            "cap": "point-tests"
+          }
+        ]
+      },
+      {
+        "family": "stairs",
+        "status": "ran"
+      }
+    ],
+    "unclassifiedRooms": []
+  }
+}
