@@ -4,12 +4,18 @@
 # forwards through the front doors onto the apron and the street, and come back in from the drill
 # yard behind, so nothing ever reverses across the footpath.
 #
-# Everything a crew does on a call runs one way along the bay's east wall. The watch room at the
-# front sees the apron and the lobby; the gear room beside it holds the turnout lockers, one step
-# from the bay; the decontamination room and the workshop at the back take dirty kit straight in
-# from the bay as the engines return. The living side (kitchen and mess, showers, a small fitness
-# room, four dorms) is one corridor further east, away from the noise of the bay. The public come
-# in at the lobby; the crew come and go through the bay's side door.
+# The west side of the lot is its edge, and the return lane runs down it: an engine back from a
+# call turns off the street onto the apron, runs down the lane into the drill yard and enters the
+# bay from the south. The bay is a tall room: its walls stand 5.2 m and its four appliance doors
+# have a 4.3 m head, for an engine of about 3.3 m and its lights.
+#
+# Everything a crew does on a call runs along the bay's east wall. The watch room at the front
+# looks over the apron; the gear room holds the turnout lockers and opens to the bay alone, so
+# dirty kit never reaches the living side. Coming back, the crew strip in the decontamination
+# room, which has its own shower, and step through the turnout passage into the living corridor.
+# The living side (kitchen and mess, showers, a small fitness room, four dorms) lies east of the
+# bay, away from its noise. The public come in at the lobby, which has a door to the corridor;
+# the crew come and go by a door in the bay's south wall, on a path from the staff parking.
 plan "Fire Station" {
   units mm
   grid 50
@@ -25,6 +31,8 @@ plan "Fire Station" {
   let BAY_W = 11000           # two bays, 5.5 m each, centreline to centreline
   let BAY_D = 17000           # deep enough for an engine and walking room at both ends
   let DOOR  = 4200            # an appliance door, wide enough for a 2.55 m engine and mirrors
+  let HEAD  = 4300            # and tall enough for one about 3.3 m high with its light bar
+  let BAY_H = 5200            # the bay's walls, above the door heads
   let FRONT = 4500            # depth of the front rooms
   let BACK  = 11000           # where the back corridor starts
   let DORM  = 2750            # one dorm's width
@@ -34,8 +42,8 @@ plan "Fire Station" {
     room id=r_bay   at (0, 0)              size BAY_W x BAY_D label "Appliance bay" uses garage floor concrete
     room id=r_watch at (BAY_W, 0)          size 3500x4500     label "Watch room"    uses office floor carpeting
     room id=r_gear  at (BAY_W, FRONT)      size 3500x6500     label "Gear room"     uses storage floor concrete
-    room id=r_decon at (BAY_W, BACK)       size 3500x3000     label "Decon"         uses utility floor tile
-    room id=r_shop  at (BAY_W, BACK + 3000) size 3500x3000    label "Workshop"      uses utility floor concrete
+    room id=r_turn  at (BAY_W, BACK)       size 3500x1500     label "Turnout"       uses hall circulation floor tile
+    room id=r_decon at (BAY_W, BACK + 1500) size 3500x4500    label "Decon"         uses utility floor tile
   }
   zone public "Public" {
     room id=r_lobby  at (14500, 0) size 3000x4500 label "Lobby"  uses entry floor stone
@@ -53,34 +61,40 @@ plan "Fire Station" {
     room id=r_d4     at (14500 + 3 * DORM, BACK + 1500) size DORM x 4500 label "Dorm 4" uses bedroom floor carpeting
   }
 
+  # Every wall is a single storey of 3 m except the bay's: the bay is left out of the derived
+  # walls and walled on its own, taller. Where it meets the rooms beside it, its wall is the one.
+  height 3000
   walls from rooms exterior EXT partition PART {
-    open between r_lobby and r_corr width 1200
+    except r_bay
   }
+  wall exterior thickness EXT height BAY_H around [r_bay]
 
-  # ---- the appliance doors: two out to the front, two in from the yard ----
+  # ---- the appliance doors: two out to the front, two in from the yard, one engine each ----
+  let BAYS = [2500, 7300]
   for i in 0..2 {
-    door garage on r_bay.top    at 2750 + i * 5500 from start width DOOR
-    door garage on r_bay.bottom at 2750 + i * 5500 from start width DOOR
+    door garage on r_bay.top    at BAYS[i] from r_bay.left width DOOR head HEAD
+    door garage on r_bay.bottom at BAYS[i] from r_bay.left width DOOR head HEAD
   }
-  door id=d_bayside on r_bay.left at 8500 from start width 1000 swing outward
+  door id=d_crew on r_bay.bottom at 10100 from r_bay.left width 900 swing inward
 
   # ---- the call route along the bay's east wall ----
   door id=d_watch_bay between r_bay and r_watch at 3400 from start width 900 swing into r_watch
   door id=d_gear_bay  double between r_bay and r_gear at 1000 from r_gear.top width 1600 swing into r_bay
-  door id=d_decon_bay between r_bay and r_decon at 1200 from r_decon.top width 1000 swing into r_decon
-  door id=d_shop_bay  between r_bay and r_shop at 1700 from r_shop.top width 1000 swing into r_shop
+  door id=d_turn_bay  between r_bay and r_turn at center width 1000 swing into r_bay
+  door id=d_decon_bay between r_bay and r_decon at 2500 from r_decon.top width 1000 swing into r_decon
 
   # ---- public front ----
   door id=d_entry    on r_lobby.top at 1900 from r_lobby.left width 1000 swing inward
   door id=d_watch    between r_lobby and r_watch at 2400 from start width 900 swing into r_watch
   door id=d_office   between r_lobby and r_office at 2400 from start width 900 swing into r_office
+  door id=d_lobby    between r_lobby and r_corr at 750 from r_lobby.left width 900 swing into r_corr
 
   # ---- the living side ----
-  door id=d_gear     between r_gear and r_corr at 900 from r_gear.top width 900 swing into r_gear
   door id=d_shower   between r_corr and r_shower at 2900 from r_shower.top width 800 swing into r_shower
   door id=d_gym      between r_corr and r_gym at 2400 from r_gym.top width 800 swing into r_gym
   door id=d_mess     double between r_corr and r_mess at 1800 from r_mess.left width 1600 swing into r_mess
-  door id=d_decon    between r_corr and r_decon at 750 from r_decon.top width 900 swing into r_decon
+  door id=d_turn     between r_turn and r_corr at center width 900 swing into r_corr
+  door id=d_decon    between r_turn and r_decon at 1000 from r_decon.left width 900 swing into r_decon
   door id=d_d1       between r_corr and r_d1 at 2100 from r_d1.left width 800 swing into r_d1
   door id=d_d2       between r_corr and r_d2 at 2100 from r_d2.left width 800 swing into r_d2
   door id=d_d3       between r_corr and r_d3 at 2100 from r_d3.left width 800 swing into r_d3
@@ -96,7 +110,7 @@ plan "Fire Station" {
   window casement on r_mess.right at 4300 from r_mess.top width 1800
   window fixed    on r_bay.left at 3000 from start width 2400 sill 1500
   window fixed    on r_bay.left at 13000 from start width 2400 sill 1500
-  window casement on r_shop.bottom width 1200 sill 1100
+  window casement on r_decon.bottom at 2600 from r_decon.left width 900 sill 1500
   window casement on r_d1.bottom width 1200
   window casement on r_d2.bottom width 1200
   window casement on r_d3.bottom width 1200
@@ -119,7 +133,7 @@ plan "Fire Station" {
   furniture whiteboard against r_office.bottom offset 5300 size 1800x100 in r_office
 
   # ---- fitness ----
-  furniture treadmill against r_gym.right offset 1000 in r_gym
+  furniture rug at (17100, 8600) size 1200x1800 in r_gym
   furniture bench against r_gym.top offset 600 size 900x400 in r_gym
 
   # ---- gear room: turnout lockers down both long walls ----
@@ -129,13 +143,12 @@ plan "Fire Station" {
   }
   furniture bench at (12550, 7100) size 400x3200 in r_gear
 
-  # ---- decon and workshop ----
-  furniture washer against r_decon.bottom offset 1300 in r_decon
-  furniture washer against r_decon.bottom offset 1950 in r_decon
-  furniture dryer against r_decon.bottom offset 2600 in r_decon
-  furniture laundry_sink against r_decon.top offset 2000 in r_decon
-  furniture counter against r_shop.right offset 1500 size 2000x700 in r_shop
-  furniture tall_cabinet against r_shop.top offset 1500 size 1200x600 in r_shop
+  # ---- decon: kit into the machines, the crew into the shower ----
+  furniture shower in r_decon anchor top-right flush size 1000x1000
+  furniture washer against r_decon.bottom offset 1000 in r_decon
+  furniture washer against r_decon.bottom offset 1650 in r_decon
+  furniture dryer against r_decon.bottom offset 2300 in r_decon
+  furniture laundry_sink against r_decon.right offset 2400 in r_decon
 
   # ---- showers ----
   furniture shower in r_shower anchor top-left flush size 1000x1000
@@ -167,37 +180,37 @@ plan "Fire Station" {
   }
 
   # ---- dimensions: the doors and the overall width across the front, the rooms along the back
-  # over the yard, the depth down the west side. Each list runs outer face, walls, outer face. ----
-  let FX = [-150, 650, 4850, 6150, 10350, 11150]
+  # over the yard, the depth down the east side, clear of the lane. Each list runs outer face, walls, outer face. ----
+  let FX = [-150, 400, 4600, 5200, 9400, 11150]
   for i in 0..5 {
     dim (FX[i + 1], -150)->(FX[i], -150) offset 900
   }
   let BX = [-150, BAY_W, 14500, 14500 + DORM, 14500 + 2 * DORM, 14500 + 3 * DORM, 25650]
   for i in 0..6 {
-    dim (BX[i], BAY_D + 150)->(BX[i + 1], BAY_D + 150) offset 700
+    dim (BX[i], BAY_D + 150)->(BX[i + 1], BAY_D + 150) offset 1700
   }
   dim (25650, -150)->(-150, -150) offset 1800
-  dim (-150, -150)->(-150, BAY_D + 150) offset 1500
+  dim (25650, BAY_D + 150)->(25650, -150) offset 1000
 
-  # ---- the ground: apron and street to the north, drill yard to the south ----
-  outdoor id=g_walk   paving   at (-150, -10500) size 25800x1500 label "Footpath"
-  outdoor id=g_apron  driveway at (-150, -9000)  size 11200x8850 label "Apron"
-  outdoor id=g_lawn_w lawn     at (11050, -9000) size 4450x8850
+  # ---- the ground: apron and street to the north, the return lane down the west edge of the
+  # lot, the drill yard to the south ----
+  outdoor id=g_walk   paving   at (-4650, -10500) size 30300x1500 label "Footpath"
+  outdoor id=g_apron  driveway at (-4650, -9000)  size 20150x8850 label "Apron"
   outdoor id=g_path   paving   at (15500, -9000) size 1000x8850
   outdoor id=g_park   driveway at (16500, -9000) size 9150x4500 label "Visitor parking"
   outdoor id=g_lawn_e lawn     at (16500, -4500) size 9150x4350
-  outdoor id=g_yard   paving   at (-150, 17150)  size 16650x9000 label "Drill yard"
+  outdoor id=g_lane   driveway at (-4650, -150)  size 4500x17300 label "Return lane"
+  outdoor id=g_yard   paving polygon (-4650, 17150) (9450, 17150) (9450, 18350) (16500, 18350) (16500, 32150) (-4650, 32150)
+    label "Drill yard"
+  outdoor id=g_crew   paving   at (9450, 17150) size 7050x1200 label "Crew path"
   outdoor id=g_staff  driveway at (16500, 17150) size 9150x7000 label "Staff parking"
 
   for i in 0..3 {
     furniture car at (17200 + i * 2800, -8600) size 1900x4300
     furniture car at (17200 + i * 2800, 19400) size 1900x4300
   }
-  furniture tree at (12000, -7800) size 2500x2500
-  furniture tree at (12500, -4800) size 2500x2500
+  furniture tree at (18200, -4250) size 2000x2000
   furniture tree at (22700, -4250) size 2000x2000
-  furniture picnic_table at (12000, 19800) size 1800x1500
-  furniture bbq at (14300, 19800) size 900x600
 
   title {
     project "Fire Station"

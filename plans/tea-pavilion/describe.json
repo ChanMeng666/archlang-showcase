@@ -273,7 +273,7 @@
       "id": "window_1",
       "room": "r_tea",
       "width": 2400,
-      "relation": "on r_tea.bottom at center",
+      "relation": "on r_tea.bottom",
       "kind": "fixed",
       "facing": "S",
       "sill": 300,

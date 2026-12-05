@@ -1,8 +1,8 @@
 # Mountain Hut: a two-storey refuge for thirty-two walkers on an alpine col.
 #
-# An original design, not a real hut. The slope rises to the north, so the hut is dug into it:
-# the entrance and the service rooms sit on the uphill side, and the dining room and every bunk
-# room face south over the deck and the valley.
+# An original design, not a real hut. The slope rises to the north: the entrance and the service
+# rooms sit on the uphill side, and the dining room and every bunk room face south over the deck
+# and the valley.
 #
 # The ground floor is planned round one rule of mountain huts: boots stay at the door. Walkers
 # come in through the boot room, hang wet gear in the drying room beside it, and then step
@@ -10,7 +10,9 @@
 # dining room, next to the kitchen.
 #
 # Four bunk rooms upstairs sleep thirty-two, eight to a room on four bunk beds, all facing south.
-# A washroom, two WCs, a linen room and a store take the uphill side of the same landing.
+# A washroom, two WCs, a linen room and a store take the uphill side of the same landing. The
+# landing has two ways down: the stair in the stair hall, and at its west end a door to an
+# outside escape stair that comes down beside the dining room to the deck.
 plan "Mountain Hut" {
   units mm
   grid 50
@@ -35,13 +37,14 @@ plan "Mountain Hut" {
   let EXT   = 300
   let PART  = 100
 
-  # The stair: two flights of seven goings and a half landing, 14 risers of about 214 mm for the
-  # 3.0 m ground storey. The same pieces are drawn on both storeys, so they are one shaft.
+  # The stair: two flights of eight goings of 250 mm and a half landing, 18 risers of about
+  # 167 mm for the 3.0 m ground storey. The same pieces are drawn on both storeys, so they are
+  # one shaft.
   let SX = 5550
 
   # The frame's dimensions, the same on both storeys: written once, called on each with how far
   # out the north chain stands (clear of the porch on the ground floor). The chains run on the
-  # uphill side and the west, where the ground is clear; the deck takes the south. Each list runs
+  # uphill side and the west, outside the escape stair; the deck takes the south. Each list runs
   # outer face, partitions, outer face.
   let XS = [-150, 2000, 5500, 9100, 10900, 15150]
   let YS = [-150, NORTH, 10150]
@@ -51,9 +54,9 @@ plan "Mountain Hut" {
     }
     dim (LEN + 150, -150)->(-150, -150) offset n + 800
     for i in 0..2 {
-      dim (-150, YS[i])->(-150, YS[i + 1]) offset 900
+      dim (-150, YS[i])->(-150, YS[i + 1]) offset 1900
     }
-    dim (-150, -150)->(-150, DEP + 150) offset 1700
+    dim (-150, -150)->(-150, DEP + 150) offset 2700
   }
 
   # =============================================================== GROUND FLOOR
@@ -71,15 +74,15 @@ plan "Mountain Hut" {
     walls from rooms exterior EXT partition PART
 
     stair id=st dir up width 1000 {
-      flight  at (SX, 1150)        size 1000x1750
+      flight  at (SX, 1150)        size 1000x2000
       landing at (SX, 150)         size 2000x1000
-      flight  at (SX + 1000, 1150) size 1000x1750
+      flight  at (SX + 1000, 1150) size 1000x2000
     }
 
     # ---- doors: in at the boot room, through the stair hall to the dining room ----
     door id=d_entry on r_boot.top at center width 1000 swing inward
     door id=d_dry   between r_boot and r_dry at 2900 from start width 800 swing into r_dry
-    door id=d_boot  between r_boot and r_hall at 3550 from start width 900 swing into r_boot
+    door id=d_boot  between r_boot and r_hall at 3600 from start width 900 swing into r_boot
     door id=d_wc1   between r_hall and r_wc1 at 1050 from start width 800 swing into r_wc1
     door id=d_wc2   between r_hall and r_wc2 at 1050 from start width 800 swing into r_wc2
     door id=d_hall  double between r_hall and r_dining at 2400 from start width 1800 swing into r_dining
@@ -87,6 +90,10 @@ plan "Mountain Hut" {
     door id=d_ward  between r_dining and r_warden at 900 from r_warden.top width 800 swing into r_warden
     door id=d_wsh   between r_warden and r_wbath at 600 from r_wbath.left width 800 swing into r_wbath
     door id=d_serv  on r_kitchen.right at 3400 from start width 900 swing inward
+    # The escape stair, outside the west wall: 16 goings of 250 mm down from the landing's west
+    # door, 17 risers of about 176 mm, to a paved foot beside the deck.
+    stair id=esc at (-1350, 5400) size 1200x4000 dir up width 1200
+    outdoor id=g_escfoot paving at (-1350, 9400) size 1200x1200
     door id=d_deck1 glazed_sliding on r_dining.bottom at 2700 from start width 2400
     door id=d_deck2 glazed_sliding on r_dining.bottom at 8700 from start width 2400
 
@@ -96,7 +103,6 @@ plan "Mountain Hut" {
     window fixed    on r_wc1.top width 500 sill 1500
     window casement on r_kitchen.top at 1350 from start width 1000 sill 1100
     window casement on r_kitchen.right at 1300 from start width 900 sill 1100
-    window casement on r_dining.left width 1400
     window fixed    on r_dining.bottom at 5700 from start width 1800
     window fixed    on r_dining.bottom at 11100 from start width 1200
     window casement on r_warden.right width 900
@@ -107,7 +113,7 @@ plan "Mountain Hut" {
     furniture radiator against r_dry.left offset 1600 size 1200x100 in r_dry
     furniture radiator against r_dry.right offset 900 size 1000x100 in r_dry
     furniture bench against r_boot.left offset 1500 size 1600x400 in r_boot
-    furniture shoe_cabinet against r_boot.bottom offset 1700 size 2400x350 in r_boot
+    furniture shoe_cabinet against r_boot.bottom offset 1500 size 2000x350 in r_boot
     furniture coat_rack against r_boot.right offset 1000 size 500x500 in r_boot
 
     # ---- WCs ----
@@ -126,7 +132,7 @@ plan "Mountain Hut" {
     furniture kitchen_sink against r_kitchen.right offset 1300 size 1000x600 in r_kitchen
     furniture dishwasher against r_kitchen.right offset 2100 in r_kitchen
 
-    # ---- dining room: five long tables, each seating eight ----
+    # ---- dining room: five long tables, each seating ten ----
     for i in 0..5 {
       furniture dining_table at (900 + i * 2200, 5300) size 1000x2400 in r_dining
     }
@@ -142,10 +148,9 @@ plan "Mountain Hut" {
     furniture basin against r_wbath.left offset 700 in r_wbath
 
     # ---- the ground: porch to the slope, deck to the valley ----
-    frame_dims(2400)
+    frame_dims(1900)
 
     outdoor id=g_porch paving at (2750, -1650) size 2000x1500 label "Porch"
-    outdoor id=g_path gravel at (2750, -4500) size 550x2850
     outdoor id=g_yard paving at (15150, 2400) size 2600x2600 label "Supply yard"
     outdoor id=g_deck deck at (-150, 10150) size 15300x2700 label "Deck"
     furniture bin at (16950, 2600) size 600x600
@@ -175,13 +180,16 @@ plan "Mountain Hut" {
     walls from rooms exterior EXT partition PART
 
     stair id=st dir down width 1000 {
-      flight  at (SX, 1150)        size 1000x1750
+      flight  at (SX, 1150)        size 1000x2000
       landing at (SX, 150)         size 2000x1000
-      flight  at (SX + 1000, 1150) size 1000x1750
+      flight  at (SX + 1000, 1150) size 1000x2000
     }
-    void id=v_stair polygon (SX, 150) (SX + 2000, 150) (SX + 2000, 2900) (SX + 1000, 2900) (SX, 2900) rail 1 3
+    void id=v_stair polygon (SX, 150) (SX + 2000, 150) (SX + 2000, 3150) (SX + 1000, 3150) (SX, 3150) rail 1 3
 
     roof overhang 600
+    stair id=esc at (-1350, 5400) size 1200x4000 dir down width 1200
+    outdoor id=g_escape deck at (-1350, 4200) size 1200x1200
+    door id=d_escape on r_land.left at center width 800 swing inward
     frame_dims(900)
 
     door between r_land and r_linen at center width 800 swing into r_linen
@@ -203,7 +211,6 @@ plan "Mountain Hut" {
     window casement on r_b3.bottom width 1200
     window casement on r_b4.bottom width 1200
     window casement on r_b1.left width 900
-    window fixed    on r_land.left width 600
 
     # ---- four bunk beds a room, written once and repeated along the south side ----
     for i in 0..4 {

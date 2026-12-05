@@ -4,7 +4,7 @@
 # room, and behind it the rooms that serve it, a preparation room, a vestibule and a WC. What the
 # design spends its space on is the approach and the view.
 #
-# Guests come in at the gate from the street, wait on the bench under the pines, and cross the
+# Guests come in at the gate from the street, wait on the bench inside it, and cross the
 # moss on stepping stones to the vestibule, where shoes come off. The tea room opens east onto a
 # veranda under the deep eaves, and a low window in its south wall frames the pond, set at the
 # height of someone kneeling. The host works from the preparation room behind, with its own door
@@ -52,13 +52,13 @@ plan "Tea Pavilion" {
   door id=d_deck  glazed_sliding on r_tea.right at center width 3000
 
   # ---- windows ----
-  window fixed    on r_tea.bottom at center width 2400 sill 300
+  window fixed on r_tea.bottom width 2400 sill 300
   window casement on r_tea.top at 2900 from r_tea.left width 1200
   window tilt     on r_wc.top width 500 sill 1500
   window casement on r_prep.left width 900 sill 1100
   window casement on r_prep.bottom at 2300 from r_prep.left width 900 sill 1100
 
-  # ---- furniture: the tea room is almost empty; the alcove holds a scroll and a flower ----
+  # ---- furniture: the tea room is almost empty; on its north wall a scroll hangs above a low table for a flower ----
   furniture console_table against r_tea.top offset 1000 size 1400x400 in r_tea
   furniture wall_art against r_tea.top offset 1000 size 900x50 in r_tea
   furniture shoe_cabinet against r_ent.bottom offset 1000 size 1200x350 in r_ent
@@ -69,12 +69,12 @@ plan "Tea Pavilion" {
   furniture upper_cabinet against r_prep.top offset 1500 size 1200x350 in r_prep
   furniture kitchen_sink against r_prep.top offset 2500 size 800x600 in r_prep
 
-  # ---- dimensions: the pavilion, not the garden. Each list runs outer face, walls, outer face. ----
+  # ---- dimensions: the pavilion, not the garden. Each list runs outer face, walls, outer face;
+  # the south chain adds up to the overall width. ----
   let WX = [X0 - 150, TX, TX + TEA + 150]
   for i in 0..2 {
     dim (WX[i], Y0 + TEA + 150)->(WX[i + 1], Y0 + TEA + 150) offset 1800
   }
-  dim (TX + TEA + 150, Y0 - 150)->(X0 - 150, Y0 - 150) offset 600
   let WY = [Y0 - 150, Y0 + 2000, Y0 + TEA + 150]
   for i in 0..2 {
     dim (X0 - 150, WY[i])->(X0 - 150, WY[i + 1]) offset 700

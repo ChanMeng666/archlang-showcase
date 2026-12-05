@@ -301,12 +301,6 @@
 <line x1="9042.43" y1="9992.43" x2="8957.57" y2="9907.57" stroke="#0E5484" stroke-width="9"/>
 <line x1="13192.43" y1="9992.43" x2="13107.57" y2="9907.57" stroke="#0E5484" stroke-width="9"/>
 <text x="11075" y="10037.5" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(0 11075 10037.5)">4150</text>
-<line x1="13150" y1="3850" x2="13150" y2="3250" stroke="#0E5484" stroke-width="6.3"/>
-<line x1="5350" y1="3850" x2="5350" y2="3250" stroke="#0E5484" stroke-width="6.3"/>
-<line x1="13150" y1="3250" x2="5350" y2="3250" stroke="#0E5484" stroke-width="9"/>
-<line x1="13107.57" y1="3207.57" x2="13192.43" y2="3292.43" stroke="#0E5484" stroke-width="9"/>
-<line x1="5307.57" y1="3207.57" x2="5392.43" y2="3292.43" stroke="#0E5484" stroke-width="9"/>
-<text x="9250" y="3162.5" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(0 9250 3162.5)">7800</text>
 <line x1="5350" y1="3850" x2="4650" y2="3850" stroke="#0E5484" stroke-width="6.3"/>
 <line x1="5350" y1="6000" x2="4650" y2="6000" stroke="#0E5484" stroke-width="6.3"/>
 <line x1="4650" y1="3850" x2="4650" y2="6000" stroke="#0E5484" stroke-width="9"/>
@@ -442,10 +436,10 @@
 
 
 <g id="overlay">
-<polyline points="2400,700 2400,2500 8000,2500 8000,3700" fill="none" stroke="#c1121f" stroke-width="68.18" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" stroke-dasharray="272.73 204.55"/>
+<polyline points="2400,-600 2400,2500 8000,2500 8000,3700" fill="none" stroke="#c1121f" stroke-width="68.18" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" stroke-dasharray="272.73 204.55"/>
 <polygon points="8000,3700 7856.81,3359.08 8143.19,3359.08" fill="#c1121f"/>
-<circle cx="2400" cy="700" r="368.19" fill="#c1121f" stroke="#ffffff" stroke-width="61.37"/>
-<text x="2400" y="700" font-size="333.13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">1</text>
+<circle cx="2400" cy="-600" r="368.19" fill="#c1121f" stroke="#ffffff" stroke-width="61.37"/>
+<text x="2400" y="-600" font-size="333.13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">1</text>
 <circle cx="0" cy="-2700" r="368.19" fill="#c1121f" stroke="#ffffff" stroke-width="61.37"/>
 <text x="0" y="-2700" font-size="333.13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">1</text>
 <text x="552.29" y="-2700" font-size="350.66" font-weight="600" fill="#1b1b1f" text-anchor="start" dominant-baseline="central" stroke="#ffffff" stroke-width="98.18" stroke-linejoin="round" paint-order="stroke fill">Gate, bench, stepping stones</text>
@@ -469,11 +463,11 @@
 <text x="5650" y="6150" font-size="333.13" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">4</text>
 <rect x="-885.9" y="14275.53" width="21177.43" height="4172.83" fill="#ffffff"/>
 <rect x="-631.77" y="14591.12" width="20669.17" height="3541.65" rx="122.73" fill="#ffffff" stroke="#8052ff" stroke-width="47.73"/>
-<text x="-386.31" y="15090.8" font-size="280.53" fill="#1b1b1f" dominant-baseline="central">1: guests come in at the gate, wait on the bench under the pines and cross the moss on stepping</text>
-<text x="-386.31" y="15599.26" font-size="280.53" fill="#1b1b1f" dominant-baseline="central">stones to the vestibule, where shoes come off. 2: the veranda wraps the tea room's east and</text>
-<text x="-386.31" y="16107.71" font-size="280.53" fill="#1b1b1f" dominant-baseline="central">south sides; one roof polygon covers the rooms and the deck. 3: the window in the tea room's</text>
-<text x="-386.31" y="16616.17" font-size="280.53" fill="#1b1b1f" dominant-baseline="central">south wall has a 300 mm sill, so it frames the pond for guests kneeling on the floor. 4: the</text>
-<text x="-386.31" y="17124.62" font-size="280.53" fill="#1b1b1f" dominant-baseline="central">host works from the preparation room, with a sliding door into the tea room and a door out to</text>
-<text x="-386.31" y="17633.08" font-size="280.53" fill="#1b1b1f" dominant-baseline="central">the garden.</text>
+<text x="-386.31" y="15090.8" font-size="280.53" fill="#1b1b1f" dominant-baseline="central">1: guests come in at the gate, wait on the bench inside it and cross the moss on stepping stones</text>
+<text x="-386.31" y="15599.26" font-size="280.53" fill="#1b1b1f" dominant-baseline="central">to the vestibule, where shoes come off. 2: the veranda wraps the tea room's east and south</text>
+<text x="-386.31" y="16107.71" font-size="280.53" fill="#1b1b1f" dominant-baseline="central">sides; one roof polygon covers the rooms and the deck. 3: the window in the tea room's south</text>
+<text x="-386.31" y="16616.17" font-size="280.53" fill="#1b1b1f" dominant-baseline="central">wall has a 300 mm sill, so it frames the pond for guests kneeling on the floor. 4: the host</text>
+<text x="-386.31" y="17124.62" font-size="280.53" fill="#1b1b1f" dominant-baseline="central">works from the preparation room, with a sliding door into the tea room and a door out to the</text>
+<text x="-386.31" y="17633.08" font-size="280.53" fill="#1b1b1f" dominant-baseline="central">garden.</text>
 </g>
 </svg>

@@ -405,7 +405,7 @@
       "source": {
         "path": "plans/mountain-hut/plan.arch",
         "external": true,
-        "sha256": "6b346c51c96c140bd6c06998eb1c2d71f721fcd5a9aa08566cedd234f945d6e6"
+        "sha256": "53b6d8a49fc4ba954f537a924f9c1e3c4bd3cda2078d902270f453ceaf052ee4"
       },
       "posters": [
         {
@@ -416,7 +416,7 @@
           "t": 1,
           "theme": "light",
           "supersample": 3,
-          "frameSha256": "448a87cf92520f00d53506227a3ee5da6a99ab26173c0cfc069602b2618e21cb",
+          "frameSha256": "7ace9866d706664c28df0fce454d7542323782afbb1c301d3786b550e872c6a7",
           "webpQuality": 0.9,
           "environment": {
             "platform": "win32",
@@ -426,8 +426,8 @@
         }
       ],
       "glb": {
-        "sha256": "3cf35a6e0df15e86e251ddc2de15352d3ec28b357c5d880254939147ceddd79e",
-        "contentSha256": "25495976dc739d58a40b95411b704ae8030cd76fb21ca60cd5ebe8f667a12389",
+        "sha256": "0109b04946aa4acc515a2abb2fbca92fb0457e02277b8597ad5be57fc8a7e5c6",
+        "contentSha256": "261dc4c01fb8286089a9a29b1f8c4778f99403c4f323346b7e2ebe837c8b8d2e",
         "doors": "closed",
         "validator": {
           "errors": 0,
@@ -437,19 +437,19 @@
       "files": [
         {
           "path": "plans/mountain-hut/plan-3d.poster.webp",
-          "bytes": 63676,
+          "bytes": 70144,
           "archlang": "1.71.0",
           "archlang3d": "0.11.1"
         },
         {
           "path": "plans/mountain-hut/plan-3d.poster.png",
-          "bytes": 232649,
+          "bytes": 256648,
           "archlang": "1.71.0",
           "archlang3d": "0.11.1"
         },
         {
           "path": "plans/mountain-hut/plan.glb",
-          "bytes": 952132,
+          "bytes": 950564,
           "archlang": "1.71.0",
           "archlang3d": "0.11.1"
         }
@@ -460,7 +460,7 @@
       "source": {
         "path": "plans/fire-station/plan.arch",
         "external": true,
-        "sha256": "f9c90eaf9d8ae3fbe0dd0b379192e107095515d35030844c5892bbcd93d91c3a"
+        "sha256": "a0147296f34a10770d37a3a75e8523a78b45f5769bf4e853d63978c9b2cd996c"
       },
       "posters": [
         {
@@ -471,7 +471,7 @@
           "t": 1,
           "theme": "light",
           "supersample": 3,
-          "frameSha256": "da0bedda85dbf754c09ba3b1bfe5a71031456959e8d95c304303863b635383ac",
+          "frameSha256": "8e91bd580e6de2630a8515540cb5f02971a8d84597dcb5452456c145f86c8763",
           "webpQuality": 0.9,
           "environment": {
             "platform": "win32",
@@ -481,8 +481,8 @@
         }
       ],
       "glb": {
-        "sha256": "6204a45bea98e95c39663c06b5438a85479c956896a053fca73dc69a8a4e06fa",
-        "contentSha256": "1ed924d9287eb25465acf0ba800d75e02405f8c5b5a0c2127cbf2c5ffefa79a5",
+        "sha256": "11191530e245a0384641fbe1a086e3b1b57dd0a4039750938b2f95aee969aa46",
+        "contentSha256": "359dea36e2f0ead5f98d35a119727136c46b0f343585a2203b7766c1ee7299ee",
         "doors": "closed",
         "validator": {
           "errors": 0,
@@ -492,19 +492,19 @@
       "files": [
         {
           "path": "plans/fire-station/plan-3d.poster.webp",
-          "bytes": 53266,
+          "bytes": 42294,
           "archlang": "1.71.0",
           "archlang3d": "0.11.1"
         },
         {
           "path": "plans/fire-station/plan-3d.poster.png",
-          "bytes": 214678,
+          "bytes": 173454,
           "archlang": "1.71.0",
           "archlang3d": "0.11.1"
         },
         {
           "path": "plans/fire-station/plan.glb",
-          "bytes": 893236,
+          "bytes": 851796,
           "archlang": "1.71.0",
           "archlang3d": "0.11.1"
         }
@@ -515,7 +515,7 @@
       "source": {
         "path": "plans/tea-pavilion/plan.arch",
         "external": true,
-        "sha256": "59d66ca71dbfdf3a522e9829dfeed8ef6b6134e2cee2ceb4eb675df2fb6f43fa"
+        "sha256": "23794eb772f94a82e05d011626e39e34ab5fc8bd2f4c2853ca567f55bd93b62b"
       },
       "posters": [
         {

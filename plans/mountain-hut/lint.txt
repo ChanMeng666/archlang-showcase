@@ -1,2 +1,1 @@
-  lint coverage: skipped door checks on level 2 (the storey has no way in).
 ✓ ok

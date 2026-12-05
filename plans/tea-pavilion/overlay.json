@@ -4,7 +4,7 @@
       "points": [
         [
           2400,
-          700
+          -600
         ],
         [
           2400,
@@ -59,7 +59,7 @@
     {
       "at": [
         2400,
-        700
+        -600
       ],
       "n": 1,
       "color": "#c1121f"
@@ -101,5 +101,5 @@
       "color": "#8052ff"
     }
   ],
-  "note": "1: guests come in at the gate, wait on the bench under the pines and cross the moss on stepping stones to the vestibule, where shoes come off. 2: the veranda wraps the tea room's east and south sides; one roof polygon covers the rooms and the deck. 3: the window in the tea room's south wall has a 300 mm sill, so it frames the pond for guests kneeling on the floor. 4: the host works from the preparation room, with a sliding door into the tea room and a door out to the garden."
+  "note": "1: guests come in at the gate, wait on the bench inside it and cross the moss on stepping stones to the vestibule, where shoes come off. 2: the veranda wraps the tea room's east and south sides; one roof polygon covers the rooms and the deck. 3: the window in the tea room's south wall has a 300 mm sill, so it frames the pond for guests kneeling on the floor. 4: the host works from the preparation room, with a sliding door into the tea room and a door out to the garden."
 }

@@ -301,12 +301,6 @@
 <line x1="9042.43" y1="9992.43" x2="8957.57" y2="9907.57" stroke="#0E5484" stroke-width="9"/>
 <line x1="13192.43" y1="9992.43" x2="13107.57" y2="9907.57" stroke="#0E5484" stroke-width="9"/>
 <text x="11075" y="10037.5" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(0 11075 10037.5)">4150</text>
-<line x1="13150" y1="3850" x2="13150" y2="3250" stroke="#0E5484" stroke-width="6.3"/>
-<line x1="5350" y1="3850" x2="5350" y2="3250" stroke="#0E5484" stroke-width="6.3"/>
-<line x1="13150" y1="3250" x2="5350" y2="3250" stroke="#0E5484" stroke-width="9"/>
-<line x1="13107.57" y1="3207.57" x2="13192.43" y2="3292.43" stroke="#0E5484" stroke-width="9"/>
-<line x1="5307.57" y1="3207.57" x2="5392.43" y2="3292.43" stroke="#0E5484" stroke-width="9"/>
-<text x="9250" y="3162.5" font-size="125" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(0 9250 3162.5)">7800</text>
 <line x1="5350" y1="3850" x2="4650" y2="3850" stroke="#0E5484" stroke-width="6.3"/>
 <line x1="5350" y1="6000" x2="4650" y2="6000" stroke="#0E5484" stroke-width="6.3"/>
 <line x1="4650" y1="3850" x2="4650" y2="6000" stroke="#0E5484" stroke-width="9"/>

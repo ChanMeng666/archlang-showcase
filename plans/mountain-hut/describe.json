@@ -1,7 +1,7 @@
 {
   "ok": true,
   "plan": "Mountain Hut",
-  "caption": "\"Mountain Hut\" — a 2-level floor plan, 19 rooms, 300 m² total; level 1 \"Ground floor\" (9 rooms, 150 m², 12 doors, 11 windows; entrances via d_entry, d_serv, and 2 more): Drying room (8.4 m²), Boot room (14.7 m²), Stair hall (15.12 m²), WC (3.78 m²), WC (3.78 m²), Kitchen (17.22 m²), Dining room (71.34 m²), Shower (5.94 m²), and 1 more.",
+  "caption": "\"Mountain Hut\" — a 2-level floor plan, 19 rooms, 300 m² total; level 1 \"Ground floor\" (9 rooms, 150 m², 12 doors, 10 windows; entrances via d_entry, d_serv, and 2 more): Drying room (8.4 m²), Boot room (14.7 m²), Stair hall (15.12 m²), WC (3.78 m²), WC (3.78 m²), Kitchen (17.22 m²), Dining room (71.34 m²), Shower (5.94 m²), and 1 more.",
   "units": "mm",
   "scale": "1:100",
   "sheet": {
@@ -418,11 +418,11 @@
         "r_hall"
       ],
       "width": 900,
-      "relation": "between r_boot and r_hall at 3550 from start",
+      "relation": "between r_boot and r_hall at 3600 from start",
       "head": 2100,
       "centreline_at": {
         "x": 5500,
-        "y": 3550
+        "y": 3600
       }
     },
     {
@@ -597,16 +597,6 @@
     {
       "id": "window_6",
       "room": "r_dining",
-      "width": 1400,
-      "relation": "on r_dining.left",
-      "kind": "casement",
-      "facing": "W",
-      "sill": 900,
-      "head": 2100
-    },
-    {
-      "id": "window_7",
-      "room": "r_dining",
       "width": 1800,
       "relation": "on r_dining.bottom at 5700 from start",
       "kind": "fixed",
@@ -615,7 +605,7 @@
       "head": 2100
     },
     {
-      "id": "window_8",
+      "id": "window_7",
       "room": "r_dining",
       "width": 1200,
       "relation": "on r_dining.bottom at 11100 from start",
@@ -625,7 +615,7 @@
       "head": 2100
     },
     {
-      "id": "window_9",
+      "id": "window_8",
       "room": "r_warden",
       "width": 900,
       "relation": "on r_warden.right",
@@ -635,7 +625,7 @@
       "head": 2100
     },
     {
-      "id": "window_10",
+      "id": "window_9",
       "room": "r_warden",
       "width": 1200,
       "relation": "on r_warden.bottom",
@@ -645,7 +635,7 @@
       "head": 2100
     },
     {
-      "id": "window_11",
+      "id": "window_10",
       "room": "r_wbath",
       "width": 600,
       "relation": "on r_wbath.right",
@@ -683,7 +673,7 @@
       "category": "shoe_cabinet",
       "room": "r_boot",
       "rotate": 180,
-      "relation": "against r_boot.bottom offset 1700"
+      "relation": "against r_boot.bottom offset 1500"
     },
     {
       "id": "coat_rack_5",
@@ -890,7 +880,7 @@
         "x": 5550,
         "y": 150,
         "w": 2000,
-        "h": 2750
+        "h": 3000
       },
       "flight_width": 1000,
       "flights": [
@@ -899,9 +889,9 @@
             "x": 5550,
             "y": 1150,
             "w": 1000,
-            "h": 1750
+            "h": 2000
           },
-          "run_mm": 1750,
+          "run_mm": 2000,
           "entry": "bottom"
         },
         {
@@ -909,9 +899,9 @@
             "x": 6550,
             "y": 1150,
             "w": 1000,
-            "h": 1750
+            "h": 2000
           },
-          "run_mm": 1750,
+          "run_mm": 2000,
           "entry": "top"
         }
       ],
@@ -927,9 +917,33 @@
         }
       ],
       "turn": "half"
+    },
+    {
+      "id": "esc",
+      "kind": "stair",
+      "dir": "up",
+      "room": null,
+      "bbox": {
+        "x": -1350,
+        "y": 5400,
+        "w": 1200,
+        "h": 4000
+      },
+      "flight_width": 1200
     }
   ],
   "outdoor": [
+    {
+      "id": "g_escfoot",
+      "kind": "paving",
+      "area_m2": 1.44,
+      "bbox": {
+        "x": -1350,
+        "y": 9400,
+        "w": 1200,
+        "h": 1200
+      }
+    },
     {
       "id": "g_porch",
       "kind": "paving",
@@ -940,17 +954,6 @@
         "y": -1650,
         "w": 2000,
         "h": 1500
-      }
-    },
-    {
-      "id": "g_path",
-      "kind": "gravel",
-      "area_m2": 1.57,
-      "bbox": {
-        "x": 2750,
-        "y": -4500,
-        "w": 550,
-        "h": 2850
       }
     },
     {
@@ -1458,10 +1461,10 @@
       },
       {
         "roomId": "r_hall",
-        "walkDistanceMm": 8300,
+        "walkDistanceMm": 8600,
         "bottleneckClearWidthMm": 840,
-        "detourRatio": 1.8,
-        "entranceId": "d_entry"
+        "detourRatio": 1.13,
+        "entranceId": "d_deck2"
       },
       {
         "roomId": "r_wc1",
@@ -1526,13 +1529,13 @@
   "totals": {
     "rooms": 9,
     "doors": 12,
-    "windows": 11,
+    "windows": 10,
     "floor_area_m2": 150,
     "gross_internal_area_m2": 142.59,
     "gross_internal_area_all_levels_m2": 285.18,
     "floor_area_all_levels_m2": 300,
     "net_floor_area_m2": 138.54,
-    "outdoor_area_m2": 52.64
+    "outdoor_area_m2": 52.51
   },
   "input_graph": {
     "r_dry": [
@@ -1578,10 +1581,10 @@
       "strip": 0
     },
     "openings": {
-      "total": 23,
+      "total": 22,
       "attached": 0,
       "absolute": 0,
-      "relational": 23
+      "relational": 22
     },
     "furniture": {
       "total": 38,
@@ -1743,11 +1746,6 @@
       },
       {
         "id": "window_10",
-        "kind": "window",
-        "placement": "relational"
-      },
-      {
-        "id": "window_11",
         "kind": "window",
         "placement": "relational"
       },
@@ -2018,7 +2016,7 @@
       "level": 1,
       "name": "Ground floor",
       "plan": "Mountain Hut",
-      "caption": "\"Mountain Hut\" — a 2-level floor plan, 19 rooms, 300 m² total; level 1 \"Ground floor\" (9 rooms, 150 m², 12 doors, 11 windows; entrances via d_entry, d_serv, and 2 more): Drying room (8.4 m²), Boot room (14.7 m²), Stair hall (15.12 m²), WC (3.78 m²), WC (3.78 m²), Kitchen (17.22 m²), Dining room (71.34 m²), Shower (5.94 m²), and 1 more.",
+      "caption": "\"Mountain Hut\" — a 2-level floor plan, 19 rooms, 300 m² total; level 1 \"Ground floor\" (9 rooms, 150 m², 12 doors, 10 windows; entrances via d_entry, d_serv, and 2 more): Drying room (8.4 m²), Boot room (14.7 m²), Stair hall (15.12 m²), WC (3.78 m²), WC (3.78 m²), Kitchen (17.22 m²), Dining room (71.34 m²), Shower (5.94 m²), and 1 more.",
       "units": "mm",
       "scale": "1:100",
       "sheet": {
@@ -2435,11 +2433,11 @@
             "r_hall"
           ],
           "width": 900,
-          "relation": "between r_boot and r_hall at 3550 from start",
+          "relation": "between r_boot and r_hall at 3600 from start",
           "head": 2100,
           "centreline_at": {
             "x": 5500,
-            "y": 3550
+            "y": 3600
           }
         },
         {
@@ -2614,16 +2612,6 @@
         {
           "id": "window_6",
           "room": "r_dining",
-          "width": 1400,
-          "relation": "on r_dining.left",
-          "kind": "casement",
-          "facing": "W",
-          "sill": 900,
-          "head": 2100
-        },
-        {
-          "id": "window_7",
-          "room": "r_dining",
           "width": 1800,
           "relation": "on r_dining.bottom at 5700 from start",
           "kind": "fixed",
@@ -2632,7 +2620,7 @@
           "head": 2100
         },
         {
-          "id": "window_8",
+          "id": "window_7",
           "room": "r_dining",
           "width": 1200,
           "relation": "on r_dining.bottom at 11100 from start",
@@ -2642,7 +2630,7 @@
           "head": 2100
         },
         {
-          "id": "window_9",
+          "id": "window_8",
           "room": "r_warden",
           "width": 900,
           "relation": "on r_warden.right",
@@ -2652,7 +2640,7 @@
           "head": 2100
         },
         {
-          "id": "window_10",
+          "id": "window_9",
           "room": "r_warden",
           "width": 1200,
           "relation": "on r_warden.bottom",
@@ -2662,7 +2650,7 @@
           "head": 2100
         },
         {
-          "id": "window_11",
+          "id": "window_10",
           "room": "r_wbath",
           "width": 600,
           "relation": "on r_wbath.right",
@@ -2700,7 +2688,7 @@
           "category": "shoe_cabinet",
           "room": "r_boot",
           "rotate": 180,
-          "relation": "against r_boot.bottom offset 1700"
+          "relation": "against r_boot.bottom offset 1500"
         },
         {
           "id": "coat_rack_5",
@@ -2907,7 +2895,7 @@
             "x": 5550,
             "y": 150,
             "w": 2000,
-            "h": 2750
+            "h": 3000
           },
           "flight_width": 1000,
           "flights": [
@@ -2916,9 +2904,9 @@
                 "x": 5550,
                 "y": 1150,
                 "w": 1000,
-                "h": 1750
+                "h": 2000
               },
-              "run_mm": 1750,
+              "run_mm": 2000,
               "entry": "bottom"
             },
             {
@@ -2926,9 +2914,9 @@
                 "x": 6550,
                 "y": 1150,
                 "w": 1000,
-                "h": 1750
+                "h": 2000
               },
-              "run_mm": 1750,
+              "run_mm": 2000,
               "entry": "top"
             }
           ],
@@ -2944,9 +2932,33 @@
             }
           ],
           "turn": "half"
+        },
+        {
+          "id": "esc",
+          "kind": "stair",
+          "dir": "up",
+          "room": null,
+          "bbox": {
+            "x": -1350,
+            "y": 5400,
+            "w": 1200,
+            "h": 4000
+          },
+          "flight_width": 1200
         }
       ],
       "outdoor": [
+        {
+          "id": "g_escfoot",
+          "kind": "paving",
+          "area_m2": 1.44,
+          "bbox": {
+            "x": -1350,
+            "y": 9400,
+            "w": 1200,
+            "h": 1200
+          }
+        },
         {
           "id": "g_porch",
           "kind": "paving",
@@ -2957,17 +2969,6 @@
             "y": -1650,
             "w": 2000,
             "h": 1500
-          }
-        },
-        {
-          "id": "g_path",
-          "kind": "gravel",
-          "area_m2": 1.57,
-          "bbox": {
-            "x": 2750,
-            "y": -4500,
-            "w": 550,
-            "h": 2850
           }
         },
         {
@@ -3475,10 +3476,10 @@
           },
           {
             "roomId": "r_hall",
-            "walkDistanceMm": 8300,
+            "walkDistanceMm": 8600,
             "bottleneckClearWidthMm": 840,
-            "detourRatio": 1.8,
-            "entranceId": "d_entry"
+            "detourRatio": 1.13,
+            "entranceId": "d_deck2"
           },
           {
             "roomId": "r_wc1",
@@ -3543,11 +3544,11 @@
       "totals": {
         "rooms": 9,
         "doors": 12,
-        "windows": 11,
+        "windows": 10,
         "floor_area_m2": 150,
         "gross_internal_area_m2": 142.59,
         "net_floor_area_m2": 138.54,
-        "outdoor_area_m2": 52.64
+        "outdoor_area_m2": 52.51
       },
       "input_graph": {
         "r_dry": [
@@ -3593,10 +3594,10 @@
           "strip": 0
         },
         "openings": {
-          "total": 23,
+          "total": 22,
           "attached": 0,
           "absolute": 0,
-          "relational": 23
+          "relational": 22
         },
         "furniture": {
           "total": 38,
@@ -3758,11 +3759,6 @@
           },
           {
             "id": "window_10",
-            "kind": "window",
-            "placement": "relational"
-          },
-          {
-            "id": "window_11",
             "kind": "window",
             "placement": "relational"
           },
@@ -4033,7 +4029,7 @@
       "level": 2,
       "name": "Upper floor",
       "plan": "Mountain Hut",
-      "caption": "\"Mountain Hut\" — a 2-level floor plan, 19 rooms, 300 m² total; level 2 \"Upper floor\" (10 rooms, 150 m², 9 doors, 10 windows): Linen (8.4 m²), Washroom (14.7 m²), Landing (33.12 m²), WC (3.78 m²), WC (3.78 m²), Store (17.22 m²), Bunk room 1 (17.25 m²), Bunk room 2 (17.25 m²), and 2 more.",
+      "caption": "\"Mountain Hut\" — a 2-level floor plan, 19 rooms, 300 m² total; level 2 \"Upper floor\" (10 rooms, 150 m², 10 doors, 9 windows; entrance via d_escape): Linen (8.4 m²), Washroom (14.7 m²), Landing (33.12 m²), WC (3.78 m²), WC (3.78 m²), Store (17.22 m²), Bunk room 1 (17.25 m²), Bunk room 2 (17.25 m²), and 2 more.",
       "units": "mm",
       "scale": "1:100",
       "sheet": {
@@ -4472,7 +4468,17 @@
       ],
       "doors": [
         {
-          "id": "door_1",
+          "id": "d_escape",
+          "between": [
+            "exterior",
+            "r_land"
+          ],
+          "width": 800,
+          "relation": "on r_land.left at center",
+          "head": 2100
+        },
+        {
+          "id": "door_2",
           "between": [
             "r_linen",
             "r_land"
@@ -4486,7 +4492,7 @@
           }
         },
         {
-          "id": "door_2",
+          "id": "door_3",
           "between": [
             "r_wash",
             "r_land"
@@ -4500,7 +4506,7 @@
           }
         },
         {
-          "id": "door_3",
+          "id": "door_4",
           "between": [
             "r_land",
             "r_uwc1"
@@ -4514,7 +4520,7 @@
           }
         },
         {
-          "id": "door_4",
+          "id": "door_5",
           "between": [
             "r_land",
             "r_uwc2"
@@ -4528,7 +4534,7 @@
           }
         },
         {
-          "id": "door_5",
+          "id": "door_6",
           "between": [
             "r_land",
             "r_store"
@@ -4542,7 +4548,7 @@
           }
         },
         {
-          "id": "door_6",
+          "id": "door_7",
           "between": [
             "r_land",
             "r_b1"
@@ -4556,7 +4562,7 @@
           }
         },
         {
-          "id": "door_7",
+          "id": "door_8",
           "between": [
             "r_land",
             "r_b2"
@@ -4570,7 +4576,7 @@
           }
         },
         {
-          "id": "door_8",
+          "id": "door_9",
           "between": [
             "r_land",
             "r_b3"
@@ -4584,7 +4590,7 @@
           }
         },
         {
-          "id": "door_9",
+          "id": "door_10",
           "between": [
             "r_land",
             "r_b4"
@@ -4685,16 +4691,6 @@
           "width": 900,
           "relation": "on r_b1.left",
           "kind": "casement",
-          "facing": "W",
-          "sill": 900,
-          "head": 2100
-        },
-        {
-          "id": "window_10",
-          "room": "r_land",
-          "width": 600,
-          "relation": "on r_land.left",
-          "kind": "fixed",
           "facing": "W",
           "sill": 900,
           "head": 2100
@@ -4855,7 +4851,7 @@
             "x": 5550,
             "y": 150,
             "w": 2000,
-            "h": 2750
+            "h": 3000
           },
           "flight_width": 1000,
           "flights": [
@@ -4864,9 +4860,9 @@
                 "x": 5550,
                 "y": 1150,
                 "w": 1000,
-                "h": 1750
+                "h": 2000
               },
-              "run_mm": 1750,
+              "run_mm": 2000,
               "entry": "top"
             },
             {
@@ -4874,9 +4870,9 @@
                 "x": 6550,
                 "y": 1150,
                 "w": 1000,
-                "h": 1750
+                "h": 2000
               },
-              "run_mm": 1750,
+              "run_mm": 2000,
               "entry": "bottom"
             }
           ],
@@ -4892,6 +4888,19 @@
             }
           ],
           "turn": "half"
+        },
+        {
+          "id": "esc",
+          "kind": "stair",
+          "dir": "down",
+          "room": null,
+          "bbox": {
+            "x": -1350,
+            "y": 5400,
+            "w": 1200,
+            "h": 4000
+          },
+          "flight_width": 1200
         }
       ],
       "voids": [
@@ -4903,7 +4912,7 @@
           },
           "size": {
             "w": 2000,
-            "h": 2750
+            "h": 3000
           },
           "room": "r_land",
           "polygon": [
@@ -4917,22 +4926,35 @@
             },
             {
               "x": 7550,
-              "y": 2900
+              "y": 3150
             },
             {
               "x": 6550,
-              "y": 2900
+              "y": 3150
             },
             {
               "x": 5550,
-              "y": 2900
+              "y": 3150
             }
           ],
-          "area_m2": 5.5,
+          "area_m2": 6,
           "rail": [
             1,
             3
           ]
+        }
+      ],
+      "outdoor": [
+        {
+          "id": "g_escape",
+          "kind": "deck",
+          "area_m2": 1.44,
+          "bbox": {
+            "x": -1350,
+            "y": 4200,
+            "w": 1200,
+            "h": 1200
+          }
         }
       ],
       "derived_walls": [
@@ -5168,11 +5190,27 @@
         ]
       },
       "access": {
-        "entrances": [],
-        "hasEntrance": false,
+        "entrances": [
+          "d_escape"
+        ],
+        "hasEntrance": true,
         "edges": [
           {
-            "doorId": "door_1",
+            "doorId": "d_escape",
+            "kind": "door",
+            "between": [
+              "exterior",
+              "r_land"
+            ],
+            "nominalWidth": 800,
+            "estimatedClearWidth": 740,
+            "hostCategory": "exterior",
+            "hostWallId": "exterior",
+            "exterior": true,
+            "ambiguous": false
+          },
+          {
+            "doorId": "door_2",
             "kind": "door",
             "between": [
               "r_linen",
@@ -5186,7 +5224,7 @@
             "ambiguous": false
           },
           {
-            "doorId": "door_2",
+            "doorId": "door_3",
             "kind": "door",
             "between": [
               "r_wash",
@@ -5200,7 +5238,7 @@
             "ambiguous": false
           },
           {
-            "doorId": "door_3",
+            "doorId": "door_4",
             "kind": "door",
             "between": [
               "r_land",
@@ -5214,7 +5252,7 @@
             "ambiguous": false
           },
           {
-            "doorId": "door_4",
+            "doorId": "door_5",
             "kind": "door",
             "between": [
               "r_land",
@@ -5228,7 +5266,7 @@
             "ambiguous": false
           },
           {
-            "doorId": "door_5",
+            "doorId": "door_6",
             "kind": "door",
             "between": [
               "r_land",
@@ -5242,7 +5280,7 @@
             "ambiguous": false
           },
           {
-            "doorId": "door_6",
+            "doorId": "door_7",
             "kind": "door",
             "between": [
               "r_land",
@@ -5256,7 +5294,7 @@
             "ambiguous": false
           },
           {
-            "doorId": "door_7",
+            "doorId": "door_8",
             "kind": "door",
             "between": [
               "r_land",
@@ -5270,7 +5308,7 @@
             "ambiguous": false
           },
           {
-            "doorId": "door_8",
+            "doorId": "door_9",
             "kind": "door",
             "between": [
               "r_land",
@@ -5284,7 +5322,7 @@
             "ambiguous": false
           },
           {
-            "doorId": "door_9",
+            "doorId": "door_10",
             "kind": "door",
             "between": [
               "r_land",
@@ -5309,13 +5347,13 @@
             "id": "r_wash",
             "depthFromEntrance": 2,
             "reachable": true,
-            "bottleneckClearWidth": 840
+            "bottleneckClearWidth": 740
           },
           {
             "id": "r_land",
             "depthFromEntrance": 1,
             "reachable": true,
-            "bottleneckClearWidth": 1000
+            "bottleneckClearWidth": 740
           },
           {
             "id": "r_uwc1",
@@ -5333,7 +5371,7 @@
             "id": "r_store",
             "depthFromEntrance": 2,
             "reachable": true,
-            "bottleneckClearWidth": 840
+            "bottleneckClearWidth": 740
           },
           {
             "id": "r_b1",
@@ -5362,69 +5400,69 @@
         ]
       },
       "circulation": {
-        "entranceId": "st",
+        "entranceId": "d_escape",
         "cellSizeMm": 100,
         "bodyRadiusMm": 300,
         "rooms": [
           {
             "roomId": "r_linen",
-            "walkDistanceMm": 9400,
+            "walkDistanceMm": 3300,
             "bottleneckClearWidthMm": 740,
-            "detourRatio": 1.61
+            "detourRatio": 1.23
           },
           {
             "roomId": "r_wash",
-            "walkDistanceMm": 6700,
-            "bottleneckClearWidthMm": 840,
-            "detourRatio": 2.09
+            "walkDistanceMm": 6100,
+            "bottleneckClearWidthMm": 740,
+            "detourRatio": 1.4
           },
           {
             "roomId": "r_land",
-            "walkDistanceMm": 600,
-            "bottleneckClearWidthMm": 1000,
-            "detourRatio": 1
+            "walkDistanceMm": 8400,
+            "bottleneckClearWidthMm": 740,
+            "detourRatio": 1.15
           },
           {
             "roomId": "r_uwc1",
-            "walkDistanceMm": 4200,
-            "bottleneckClearWidthMm": 740,
-            "detourRatio": 1.41
-          },
-          {
-            "roomId": "r_uwc2",
-            "walkDistanceMm": 2500,
-            "bottleneckClearWidthMm": 740,
-            "detourRatio": 1.08
-          },
-          {
-            "roomId": "r_store",
-            "walkDistanceMm": 9400,
-            "bottleneckClearWidthMm": 840,
-            "detourRatio": 1.72
-          },
-          {
-            "roomId": "r_b1",
-            "walkDistanceMm": 9700,
-            "bottleneckClearWidthMm": 740,
-            "detourRatio": 1.41
-          },
-          {
-            "roomId": "r_b2",
-            "walkDistanceMm": 5900,
-            "bottleneckClearWidthMm": 740,
-            "detourRatio": 1.22
-          },
-          {
-            "roomId": "r_b3",
-            "walkDistanceMm": 6500,
+            "walkDistanceMm": 13300,
             "bottleneckClearWidthMm": 740,
             "detourRatio": 1.29
           },
           {
-            "roomId": "r_b4",
-            "walkDistanceMm": 10300,
+            "roomId": "r_uwc2",
+            "walkDistanceMm": 11200,
             "bottleneckClearWidthMm": 740,
-            "detourRatio": 1.41
+            "detourRatio": 1.15
+          },
+          {
+            "roomId": "r_store",
+            "walkDistanceMm": 15300,
+            "bottleneckClearWidthMm": 740,
+            "detourRatio": 1.18
+          },
+          {
+            "roomId": "r_b1",
+            "walkDistanceMm": 4400,
+            "bottleneckClearWidthMm": 740,
+            "detourRatio": 1.36
+          },
+          {
+            "roomId": "r_b2",
+            "walkDistanceMm": 8200,
+            "bottleneckClearWidthMm": 740,
+            "detourRatio": 1.35
+          },
+          {
+            "roomId": "r_b3",
+            "walkDistanceMm": 11900,
+            "bottleneckClearWidthMm": 740,
+            "detourRatio": 1.25
+          },
+          {
+            "roomId": "r_b4",
+            "walkDistanceMm": 15700,
+            "bottleneckClearWidthMm": 740,
+            "detourRatio": 1.19
           }
         ],
         "routes": [
@@ -5460,11 +5498,12 @@
       },
       "totals": {
         "rooms": 10,
-        "doors": 9,
-        "windows": 10,
+        "doors": 10,
+        "windows": 9,
         "floor_area_m2": 150,
         "gross_internal_area_m2": 142.59,
-        "net_floor_area_m2": 136.91
+        "net_floor_area_m2": 136.91,
+        "outdoor_area_m2": 1.44
       },
       "input_graph": {
         "r_linen": [
@@ -5578,7 +5617,7 @@
             "placement": "absolute"
           },
           {
-            "id": "door_1",
+            "id": "d_escape",
             "kind": "door",
             "placement": "relational"
           },
@@ -5619,6 +5658,11 @@
           },
           {
             "id": "door_9",
+            "kind": "door",
+            "placement": "relational"
+          },
+          {
+            "id": "door_10",
             "kind": "door",
             "placement": "relational"
           },
@@ -5664,11 +5708,6 @@
           },
           {
             "id": "window_9",
-            "kind": "window",
-            "placement": "relational"
-          },
-          {
-            "id": "window_10",
             "kind": "window",
             "placement": "relational"
           },
@@ -5912,6 +5951,26 @@
             "level": 2,
             "dir": "down",
             "room": "r_land"
+          }
+        ]
+      },
+      {
+        "id": "esc",
+        "kind": "stair",
+        "levels": [
+          1,
+          2
+        ],
+        "stops": [
+          {
+            "level": 1,
+            "dir": "up",
+            "room": null
+          },
+          {
+            "level": 2,
+            "dir": "down",
+            "room": null
           }
         ]
       }

@@ -19,16 +19,7 @@
       },
       {
         "family": "doors",
-        "status": "partial",
-        "skipped": [
-          {
-            "reason": "no-entrance",
-            "why": "the storey has no way in",
-            "levels": [
-              2
-            ]
-          }
-        ]
+        "status": "ran"
       },
       {
         "family": "circulation",

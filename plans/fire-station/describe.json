@@ -1,7 +1,7 @@
 {
   "ok": true,
   "plan": "Fire Station",
-  "caption": "\"Fire Station\" — a 15-room floor plan, 433.52 m² total: Appliance bay (187 m²), Watch room (15.75 m²), Gear room (22.75 m²), Decon (10.5 m²), Workshop (10.5 m²), Lobby (13.5 m²), Office / training (36 m²), Corridor (26.25 m²), and 7 more; 21 doors, 14 windows, entrances via door_1, door_2, and 4 more.",
+  "caption": "\"Fire Station\" — a 15-room floor plan, 433.52 m² total: Appliance bay (187 m²), Watch room (15.75 m²), Gear room (22.75 m²), Turnout (5.25 m²), Decon (15.75 m²), Lobby (13.5 m²), Office / training (36 m²), Corridor (26.25 m²), and 7 more; 22 doors, 14 windows, entrances via door_1, door_2, and 4 more.",
   "units": "mm",
   "scale": "1:100",
   "sheet": {
@@ -28,7 +28,7 @@
       ],
       "room_type": "Storage",
       "area_m2": 187,
-      "net_area_m2": 180.36,
+      "net_area_m2": 178.69,
       "bbox": {
         "x": 0,
         "y": 0,
@@ -56,8 +56,8 @@
       "adjacent": [
         "r_watch",
         "r_gear",
-        "r_decon",
-        "r_shop"
+        "r_turn",
+        "r_decon"
       ]
     },
     {
@@ -68,7 +68,7 @@
       ],
       "room_type": "StudyRoom",
       "area_m2": 15.75,
-      "net_area_m2": 14.62,
+      "net_area_m2": 14.19,
       "bbox": {
         "x": 11000,
         "y": 0,
@@ -107,7 +107,7 @@
       ],
       "room_type": "Storage",
       "area_m2": 22.75,
-      "net_area_m2": 21.76,
+      "net_area_m2": 21.12,
       "bbox": {
         "x": 11000,
         "y": 4500,
@@ -135,6 +135,47 @@
       "adjacent": [
         "r_bay",
         "r_watch",
+        "r_turn",
+        "r_corr"
+      ]
+    },
+    {
+      "id": "r_turn",
+      "label": "Turnout",
+      "uses": [
+        "hall",
+        "circulation"
+      ],
+      "room_type": "Entrance",
+      "area_m2": 5.25,
+      "net_area_m2": 4.62,
+      "bbox": {
+        "x": 11000,
+        "y": 11000,
+        "w": 3500,
+        "h": 1500
+      },
+      "floor_polygon": [
+        {
+          "x": 11000,
+          "y": 11000
+        },
+        {
+          "x": 14500,
+          "y": 11000
+        },
+        {
+          "x": 14500,
+          "y": 12500
+        },
+        {
+          "x": 11000,
+          "y": 12500
+        }
+      ],
+      "adjacent": [
+        "r_bay",
+        "r_gear",
         "r_decon",
         "r_corr"
       ]
@@ -146,63 +187,22 @@
         "utility"
       ],
       "room_type": "Storage",
-      "area_m2": 10.5,
-      "net_area_m2": 9.86,
+      "area_m2": 15.75,
+      "net_area_m2": 14.19,
       "bbox": {
         "x": 11000,
-        "y": 11000,
+        "y": 12500,
         "w": 3500,
-        "h": 3000
+        "h": 4500
       },
       "floor_polygon": [
         {
           "x": 11000,
-          "y": 11000
+          "y": 12500
         },
         {
           "x": 14500,
-          "y": 11000
-        },
-        {
-          "x": 14500,
-          "y": 14000
-        },
-        {
-          "x": 11000,
-          "y": 14000
-        }
-      ],
-      "adjacent": [
-        "r_bay",
-        "r_gear",
-        "r_shop",
-        "r_corr",
-        "r_d1"
-      ]
-    },
-    {
-      "id": "r_shop",
-      "label": "Workshop",
-      "uses": [
-        "utility"
-      ],
-      "room_type": "Storage",
-      "area_m2": 10.5,
-      "net_area_m2": 9.52,
-      "bbox": {
-        "x": 11000,
-        "y": 14000,
-        "w": 3500,
-        "h": 3000
-      },
-      "floor_polygon": [
-        {
-          "x": 11000,
-          "y": 14000
-        },
-        {
-          "x": 14500,
-          "y": 14000
+          "y": 12500
         },
         {
           "x": 14500,
@@ -215,7 +215,7 @@
       ],
       "adjacent": [
         "r_bay",
-        "r_decon",
+        "r_turn",
         "r_d1"
       ]
     },
@@ -342,7 +342,7 @@
       ],
       "adjacent": [
         "r_gear",
-        "r_decon",
+        "r_turn",
         "r_lobby",
         "r_shower",
         "r_gym",
@@ -510,7 +510,6 @@
       ],
       "adjacent": [
         "r_decon",
-        "r_shop",
         "r_corr",
         "r_d2"
       ]
@@ -640,9 +639,9 @@
         "r_bay"
       ],
       "width": 4200,
-      "relation": "on r_bay.top at 2750 + i * 5500 from start",
+      "relation": "on r_bay.top at BAYS[i] from r_bay.left",
       "kind": "garage",
-      "head": 2100
+      "head": 4300
     },
     {
       "id": "door_2",
@@ -651,9 +650,9 @@
         "r_bay"
       ],
       "width": 4200,
-      "relation": "on r_bay.bottom at 2750 + i * 5500 from start",
+      "relation": "on r_bay.bottom at BAYS[i] from r_bay.left",
       "kind": "garage",
-      "head": 2100
+      "head": 4300
     },
     {
       "id": "door_3",
@@ -662,9 +661,9 @@
         "r_bay"
       ],
       "width": 4200,
-      "relation": "on r_bay.top at 2750 + i * 5500 from start",
+      "relation": "on r_bay.top at BAYS[i] from r_bay.left",
       "kind": "garage",
-      "head": 2100
+      "head": 4300
     },
     {
       "id": "door_4",
@@ -673,18 +672,18 @@
         "r_bay"
       ],
       "width": 4200,
-      "relation": "on r_bay.bottom at 2750 + i * 5500 from start",
+      "relation": "on r_bay.bottom at BAYS[i] from r_bay.left",
       "kind": "garage",
-      "head": 2100
+      "head": 4300
     },
     {
-      "id": "d_bayside",
+      "id": "d_crew",
       "between": [
         "exterior",
         "r_bay"
       ],
-      "width": 1000,
-      "relation": "on r_bay.left at 8500 from start",
+      "width": 900,
+      "relation": "on r_bay.bottom at 10100 from r_bay.left",
       "head": 2100
     },
     {
@@ -717,31 +716,31 @@
       }
     },
     {
+      "id": "d_turn_bay",
+      "between": [
+        "r_bay",
+        "r_turn"
+      ],
+      "width": 1000,
+      "relation": "between r_bay and r_turn at center",
+      "head": 2100,
+      "centreline_at": {
+        "x": 11000,
+        "y": 11750
+      }
+    },
+    {
       "id": "d_decon_bay",
       "between": [
         "r_bay",
         "r_decon"
       ],
       "width": 1000,
-      "relation": "between r_bay and r_decon at 1200 from r_decon.top",
+      "relation": "between r_bay and r_decon at 2500 from r_decon.top",
       "head": 2100,
       "centreline_at": {
         "x": 11000,
-        "y": 12200
-      }
-    },
-    {
-      "id": "d_shop_bay",
-      "between": [
-        "r_bay",
-        "r_shop"
-      ],
-      "width": 1000,
-      "relation": "between r_bay and r_shop at 1700 from r_shop.top",
-      "head": 2100,
-      "centreline_at": {
-        "x": 11000,
-        "y": 15700
+        "y": 15000
       }
     },
     {
@@ -783,17 +782,17 @@
       }
     },
     {
-      "id": "d_gear",
+      "id": "d_lobby",
       "between": [
-        "r_gear",
+        "r_lobby",
         "r_corr"
       ],
       "width": 900,
-      "relation": "between r_gear and r_corr at 900 from r_gear.top",
+      "relation": "between r_lobby and r_corr at 750 from r_lobby.left",
       "head": 2100,
       "centreline_at": {
-        "x": 14500,
-        "y": 5400
+        "x": 15250,
+        "y": 4500
       }
     },
     {
@@ -840,17 +839,31 @@
       }
     },
     {
-      "id": "d_decon",
+      "id": "d_turn",
       "between": [
-        "r_decon",
+        "r_turn",
         "r_corr"
       ],
       "width": 900,
-      "relation": "between r_corr and r_decon at 750 from r_decon.top",
+      "relation": "between r_turn and r_corr at center",
       "head": 2100,
       "centreline_at": {
         "x": 14500,
         "y": 11750
+      }
+    },
+    {
+      "id": "d_decon",
+      "between": [
+        "r_turn",
+        "r_decon"
+      ],
+      "width": 900,
+      "relation": "between r_turn and r_decon at 1000 from r_decon.left",
+      "head": 2100,
+      "centreline_at": {
+        "x": 12000,
+        "y": 12500
       }
     },
     {
@@ -1003,12 +1016,12 @@
     },
     {
       "id": "window_10",
-      "room": "r_shop",
-      "width": 1200,
-      "relation": "on r_shop.bottom",
+      "room": "r_decon",
+      "width": 900,
+      "relation": "on r_decon.bottom at 2600 from r_decon.left",
       "kind": "casement",
       "facing": "S",
-      "sill": 1100,
+      "sill": 1500,
       "head": 2100
     },
     {
@@ -1052,17 +1065,7 @@
       "head": 2100
     }
   ],
-  "openings": [
-    {
-      "id": "r_lobby|r_corr:open",
-      "between": [
-        "r_lobby",
-        "r_corr"
-      ],
-      "width": 1200,
-      "head": 3000
-    }
-  ],
+  "openings": [],
   "furniture": [
     {
       "id": "f_console",
@@ -1158,11 +1161,9 @@
       "relation": "against r_office.bottom offset 5300"
     },
     {
-      "id": "treadmill_15",
-      "category": "treadmill",
-      "room": "r_gym",
-      "rotate": 90,
-      "relation": "against r_gym.right offset 1000"
+      "id": "rug_15",
+      "category": "rug",
+      "room": "r_gym"
     },
     {
       "id": "bench_16",
@@ -1288,44 +1289,42 @@
       "room": "r_gear"
     },
     {
-      "id": "washer_34",
-      "category": "washer",
-      "room": "r_decon",
-      "rotate": 180,
-      "relation": "against r_decon.bottom offset 1300"
+      "id": "shower_34",
+      "category": "shower",
+      "room": "r_decon"
     },
     {
       "id": "washer_35",
       "category": "washer",
       "room": "r_decon",
       "rotate": 180,
-      "relation": "against r_decon.bottom offset 1950"
+      "relation": "against r_decon.bottom offset 1000"
     },
     {
-      "id": "dryer_36",
+      "id": "washer_36",
+      "category": "washer",
+      "room": "r_decon",
+      "rotate": 180,
+      "relation": "against r_decon.bottom offset 1650"
+    },
+    {
+      "id": "dryer_37",
       "category": "dryer",
       "room": "r_decon",
       "rotate": 180,
-      "relation": "against r_decon.bottom offset 2600"
+      "relation": "against r_decon.bottom offset 2300"
     },
     {
-      "id": "laundry_sink_37",
+      "id": "laundry_sink_38",
       "category": "laundry_sink",
       "room": "r_decon",
-      "relation": "against r_decon.top offset 2000"
-    },
-    {
-      "id": "counter_38",
-      "category": "counter",
-      "room": "r_shop",
       "rotate": 90,
-      "relation": "against r_shop.right offset 1500"
+      "relation": "against r_decon.right offset 2400"
     },
     {
-      "id": "tall_cabinet_39",
-      "category": "tall_cabinet",
-      "room": "r_shop",
-      "relation": "against r_shop.top offset 1500"
+      "id": "shower_39",
+      "category": "shower",
+      "room": "r_shower"
     },
     {
       "id": "shower_40",
@@ -1333,82 +1332,77 @@
       "room": "r_shower"
     },
     {
-      "id": "shower_41",
-      "category": "shower",
-      "room": "r_shower"
-    },
-    {
-      "id": "wc_42",
+      "id": "wc_41",
       "category": "wc",
       "room": "r_shower",
       "rotate": 90,
       "relation": "against r_shower.right offset 1900"
     },
     {
-      "id": "basin_43",
+      "id": "basin_42",
       "category": "basin",
       "room": "r_shower",
       "rotate": 90,
       "relation": "against r_shower.right offset 2800"
     },
     {
-      "id": "fridge_44",
+      "id": "fridge_43",
       "category": "fridge",
       "room": "r_mess",
       "rotate": 270,
       "relation": "against r_mess.left offset 500"
     },
     {
-      "id": "fridge_45",
+      "id": "fridge_44",
       "category": "fridge",
       "room": "r_mess",
       "rotate": 270,
       "relation": "against r_mess.left offset 1250"
     },
     {
-      "id": "counter_46",
+      "id": "counter_45",
       "category": "counter",
       "room": "r_mess",
       "rotate": 270,
       "relation": "against r_mess.left offset 2150"
     },
     {
-      "id": "stove_47",
+      "id": "stove_46",
       "category": "stove",
       "room": "r_mess",
       "rotate": 270,
       "relation": "against r_mess.left offset 3100"
     },
     {
-      "id": "range_hood_48",
+      "id": "range_hood_47",
       "category": "range_hood",
       "room": "r_mess",
       "rotate": 270,
       "relation": "against r_mess.left offset 3100"
     },
     {
-      "id": "counter_49",
+      "id": "counter_48",
       "category": "counter",
       "room": "r_mess",
       "rotate": 270,
       "relation": "against r_mess.left offset 4050"
     },
     {
-      "id": "kitchen_sink_50",
+      "id": "kitchen_sink_49",
       "category": "kitchen_sink",
       "room": "r_mess",
       "rotate": 270,
       "relation": "against r_mess.left offset 5000"
     },
     {
-      "id": "dishwasher_51",
+      "id": "dishwasher_50",
       "category": "dishwasher",
       "room": "r_mess",
       "rotate": 270,
       "relation": "against r_mess.left offset 5750"
     },
     {
-      "id": "dining_table_52",
+      "id": "dining_table_51",
       "category": "dining_table",
       "room": "r_mess"
     },
@@ -1419,68 +1413,72 @@
       "relation": "against r_mess.top offset 5600"
     },
     {
-      "id": "sofa_54",
+      "id": "sofa_53",
       "category": "sofa",
       "room": "r_mess",
       "rotate": 180,
       "facing": "f_tv"
     },
     {
-      "id": "coffee_table_55",
+      "id": "coffee_table_54",
       "category": "coffee_table",
       "room": "r_mess"
     },
     {
-      "id": "bed_56",
+      "id": "bed_55",
       "category": "bed"
     },
     {
-      "id": "nightstand_57",
+      "id": "nightstand_56",
       "category": "nightstand"
     },
     {
-      "id": "wardrobe_58",
+      "id": "wardrobe_57",
       "category": "wardrobe",
       "rotate": 90
     },
     {
-      "id": "bed_59",
+      "id": "bed_58",
       "category": "bed"
     },
     {
-      "id": "nightstand_60",
+      "id": "nightstand_59",
       "category": "nightstand"
     },
     {
-      "id": "wardrobe_61",
+      "id": "wardrobe_60",
       "category": "wardrobe",
       "rotate": 90
     },
     {
-      "id": "bed_62",
+      "id": "bed_61",
       "category": "bed"
     },
     {
-      "id": "nightstand_63",
+      "id": "nightstand_62",
       "category": "nightstand"
     },
     {
-      "id": "wardrobe_64",
+      "id": "wardrobe_63",
       "category": "wardrobe",
       "rotate": 90
     },
     {
-      "id": "bed_65",
+      "id": "bed_64",
       "category": "bed"
     },
     {
-      "id": "nightstand_66",
+      "id": "nightstand_65",
       "category": "nightstand"
     },
     {
-      "id": "wardrobe_67",
+      "id": "wardrobe_66",
       "category": "wardrobe",
       "rotate": 90
+    },
+    {
+      "id": "car_67",
+      "category": "car"
     },
     {
       "id": "car_68",
@@ -1503,28 +1501,12 @@
       "category": "car"
     },
     {
-      "id": "car_73",
-      "category": "car"
+      "id": "tree_73",
+      "category": "tree"
     },
     {
       "id": "tree_74",
       "category": "tree"
-    },
-    {
-      "id": "tree_75",
-      "category": "tree"
-    },
-    {
-      "id": "tree_76",
-      "category": "tree"
-    },
-    {
-      "id": "picnic_table_77",
-      "category": "picnic_table"
-    },
-    {
-      "id": "bbq_78",
-      "category": "bbq"
     }
   ],
   "outdoor": [
@@ -1532,11 +1514,11 @@
       "id": "g_walk",
       "kind": "paving",
       "label": "Footpath",
-      "area_m2": 38.7,
+      "area_m2": 45.45,
       "bbox": {
-        "x": -150,
+        "x": -4650,
         "y": -10500,
-        "w": 25800,
+        "w": 30300,
         "h": 1500
       }
     },
@@ -1544,22 +1526,11 @@
       "id": "g_apron",
       "kind": "driveway",
       "label": "Apron",
-      "area_m2": 99.12,
+      "area_m2": 178.33,
       "bbox": {
-        "x": -150,
+        "x": -4650,
         "y": -9000,
-        "w": 11200,
-        "h": 8850
-      }
-    },
-    {
-      "id": "g_lawn_w",
-      "kind": "lawn",
-      "area_m2": 39.38,
-      "bbox": {
-        "x": 11050,
-        "y": -9000,
-        "w": 4450,
+        "w": 20150,
         "h": 8850
       }
     },
@@ -1598,15 +1569,39 @@
       }
     },
     {
+      "id": "g_lane",
+      "kind": "driveway",
+      "label": "Return lane",
+      "area_m2": 77.85,
+      "bbox": {
+        "x": -4650,
+        "y": -150,
+        "w": 4500,
+        "h": 17300
+      }
+    },
+    {
       "id": "g_yard",
       "kind": "paving",
       "label": "Drill yard",
-      "area_m2": 149.85,
+      "area_m2": 308.79,
       "bbox": {
-        "x": -150,
+        "x": -4650,
         "y": 17150,
-        "w": 16650,
-        "h": 9000
+        "w": 21150,
+        "h": 15000
+      }
+    },
+    {
+      "id": "g_crew",
+      "kind": "paving",
+      "label": "Crew path",
+      "area_m2": 8.46,
+      "bbox": {
+        "x": 9450,
+        "y": 17150,
+        "w": 7050,
+        "h": 1200
       }
     },
     {
@@ -1625,38 +1620,15 @@
   "derived_walls": [
     {
       "from": "rooms",
-      "name": "exterior"
-    },
-    {
-      "from": "rooms",
-      "name": "r_bay|r_watch",
-      "between": [
-        "r_bay",
-        "r_watch"
-      ]
-    },
-    {
-      "from": "rooms",
-      "name": "r_bay|r_gear",
-      "between": [
-        "r_bay",
-        "r_gear"
-      ]
-    },
-    {
-      "from": "rooms",
-      "name": "r_bay|r_decon",
-      "between": [
-        "r_bay",
-        "r_decon"
-      ]
-    },
-    {
-      "from": "rooms",
-      "name": "r_bay|r_shop",
-      "between": [
-        "r_bay",
-        "r_shop"
+      "name": "exterior",
+      "dropped": [
+        {
+          "x1": 11000,
+          "y1": 17000,
+          "x2": 11000,
+          "y2": 0,
+          "by": "exterior_1"
+        }
       ]
     },
     {
@@ -1677,10 +1649,10 @@
     },
     {
       "from": "rooms",
-      "name": "r_gear|r_decon",
+      "name": "r_gear|r_turn",
       "between": [
         "r_gear",
-        "r_decon"
+        "r_turn"
       ]
     },
     {
@@ -1693,17 +1665,17 @@
     },
     {
       "from": "rooms",
-      "name": "r_decon|r_shop",
+      "name": "r_turn|r_decon",
       "between": [
-        "r_decon",
-        "r_shop"
+        "r_turn",
+        "r_decon"
       ]
     },
     {
       "from": "rooms",
-      "name": "r_decon|r_corr",
+      "name": "r_turn|r_corr",
       "between": [
-        "r_decon",
+        "r_turn",
         "r_corr"
       ]
     },
@@ -1712,14 +1684,6 @@
       "name": "r_decon|r_d1",
       "between": [
         "r_decon",
-        "r_d1"
-      ]
-    },
-    {
-      "from": "rooms",
-      "name": "r_shop|r_d1",
-      "between": [
-        "r_shop",
         "r_d1"
       ]
     },
@@ -1874,6 +1838,13 @@
         "r_d3",
         "r_d4"
       ]
+    },
+    {
+      "from": "around",
+      "name": "exterior_1",
+      "around": [
+        "r_bay"
+      ]
     }
   ],
   "heights": {
@@ -1881,23 +1852,11 @@
     "elevation": 0,
     "walls": [
       {
+        "id": "exterior_1",
+        "height": 5200
+      },
+      {
         "id": "exterior",
-        "height": 3000
-      },
-      {
-        "id": "r_bay|r_watch",
-        "height": 3000
-      },
-      {
-        "id": "r_bay|r_gear",
-        "height": 3000
-      },
-      {
-        "id": "r_bay|r_decon",
-        "height": 3000
-      },
-      {
-        "id": "r_bay|r_shop",
         "height": 3000
       },
       {
@@ -1909,7 +1868,7 @@
         "height": 3000
       },
       {
-        "id": "r_gear|r_decon",
+        "id": "r_gear|r_turn",
         "height": 3000
       },
       {
@@ -1917,19 +1876,15 @@
         "height": 3000
       },
       {
-        "id": "r_decon|r_shop",
+        "id": "r_turn|r_decon",
         "height": 3000
       },
       {
-        "id": "r_decon|r_corr",
+        "id": "r_turn|r_corr",
         "height": 3000
       },
       {
         "id": "r_decon|r_d1",
-        "height": 3000
-      },
-      {
-        "id": "r_shop|r_d1",
         "height": 3000
       },
       {
@@ -2016,7 +1971,7 @@
       "door_2",
       "door_3",
       "door_4",
-      "d_bayside",
+      "d_crew",
       "d_entry"
     ],
     "hasEntrance": true,
@@ -2031,7 +1986,7 @@
         "nominalWidth": 4200,
         "estimatedClearWidth": 4140,
         "hostCategory": "exterior",
-        "hostWallId": "exterior",
+        "hostWallId": "exterior_1",
         "exterior": true,
         "ambiguous": false
       },
@@ -2045,7 +2000,7 @@
         "nominalWidth": 4200,
         "estimatedClearWidth": 4140,
         "hostCategory": "exterior",
-        "hostWallId": "exterior",
+        "hostWallId": "exterior_1",
         "exterior": true,
         "ambiguous": false
       },
@@ -2059,7 +2014,7 @@
         "nominalWidth": 4200,
         "estimatedClearWidth": 4140,
         "hostCategory": "exterior",
-        "hostWallId": "exterior",
+        "hostWallId": "exterior_1",
         "exterior": true,
         "ambiguous": false
       },
@@ -2073,21 +2028,21 @@
         "nominalWidth": 4200,
         "estimatedClearWidth": 4140,
         "hostCategory": "exterior",
-        "hostWallId": "exterior",
+        "hostWallId": "exterior_1",
         "exterior": true,
         "ambiguous": false
       },
       {
-        "doorId": "d_bayside",
+        "doorId": "d_crew",
         "kind": "door",
         "between": [
           "exterior",
           "r_bay"
         ],
-        "nominalWidth": 1000,
-        "estimatedClearWidth": 940,
+        "nominalWidth": 900,
+        "estimatedClearWidth": 840,
         "hostCategory": "exterior",
-        "hostWallId": "exterior",
+        "hostWallId": "exterior_1",
         "exterior": true,
         "ambiguous": false
       },
@@ -2100,8 +2055,8 @@
         ],
         "nominalWidth": 900,
         "estimatedClearWidth": 840,
-        "hostCategory": "partition",
-        "hostWallId": "r_bay|r_watch",
+        "hostCategory": "exterior",
+        "hostWallId": "exterior_1",
         "exterior": false,
         "ambiguous": false
       },
@@ -2114,8 +2069,22 @@
         ],
         "nominalWidth": 1600,
         "estimatedClearWidth": 740,
-        "hostCategory": "partition",
-        "hostWallId": "r_bay|r_gear",
+        "hostCategory": "exterior",
+        "hostWallId": "exterior_1",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_turn_bay",
+        "kind": "door",
+        "between": [
+          "r_bay",
+          "r_turn"
+        ],
+        "nominalWidth": 1000,
+        "estimatedClearWidth": 940,
+        "hostCategory": "exterior",
+        "hostWallId": "exterior_1",
         "exterior": false,
         "ambiguous": false
       },
@@ -2128,22 +2097,8 @@
         ],
         "nominalWidth": 1000,
         "estimatedClearWidth": 940,
-        "hostCategory": "partition",
-        "hostWallId": "r_bay|r_decon",
-        "exterior": false,
-        "ambiguous": false
-      },
-      {
-        "doorId": "d_shop_bay",
-        "kind": "door",
-        "between": [
-          "r_bay",
-          "r_shop"
-        ],
-        "nominalWidth": 1000,
-        "estimatedClearWidth": 940,
-        "hostCategory": "partition",
-        "hostWallId": "r_bay|r_shop",
+        "hostCategory": "exterior",
+        "hostWallId": "exterior_1",
         "exterior": false,
         "ambiguous": false
       },
@@ -2190,16 +2145,16 @@
         "ambiguous": false
       },
       {
-        "doorId": "d_gear",
+        "doorId": "d_lobby",
         "kind": "door",
         "between": [
-          "r_gear",
+          "r_lobby",
           "r_corr"
         ],
         "nominalWidth": 900,
         "estimatedClearWidth": 840,
         "hostCategory": "partition",
-        "hostWallId": "r_gear|r_corr",
+        "hostWallId": "r_lobby|r_corr",
         "exterior": false,
         "ambiguous": false
       },
@@ -2246,16 +2201,30 @@
         "ambiguous": false
       },
       {
-        "doorId": "d_decon",
+        "doorId": "d_turn",
         "kind": "door",
         "between": [
-          "r_decon",
+          "r_turn",
           "r_corr"
         ],
         "nominalWidth": 900,
         "estimatedClearWidth": 840,
         "hostCategory": "partition",
-        "hostWallId": "r_decon|r_corr",
+        "hostWallId": "r_turn|r_corr",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_decon",
+        "kind": "door",
+        "between": [
+          "r_turn",
+          "r_decon"
+        ],
+        "nominalWidth": 900,
+        "estimatedClearWidth": 840,
+        "hostCategory": "partition",
+        "hostWallId": "r_turn|r_decon",
         "exterior": false,
         "ambiguous": false
       },
@@ -2314,20 +2283,6 @@
         "hostWallId": "r_corr|r_d4",
         "exterior": false,
         "ambiguous": false
-      },
-      {
-        "doorId": "r_lobby|r_corr:open",
-        "kind": "opening",
-        "between": [
-          "r_lobby",
-          "r_corr"
-        ],
-        "nominalWidth": 1200,
-        "estimatedClearWidth": 1200,
-        "hostCategory": "partition",
-        "hostWallId": "r_lobby|r_corr",
-        "exterior": false,
-        "ambiguous": false
       }
     ],
     "rooms": [
@@ -2349,18 +2304,18 @@
         "id": "r_gear",
         "depthFromEntrance": 2,
         "reachable": true,
-        "bottleneckClearWidth": 840,
-        "depthFromMainEntrance": 3
+        "bottleneckClearWidth": 740,
+        "depthFromMainEntrance": 4
       },
       {
-        "id": "r_decon",
+        "id": "r_turn",
         "depthFromEntrance": 2,
         "reachable": true,
         "bottleneckClearWidth": 940,
         "depthFromMainEntrance": 3
       },
       {
-        "id": "r_shop",
+        "id": "r_decon",
         "depthFromEntrance": 2,
         "reachable": true,
         "bottleneckClearWidth": 940,
@@ -2384,7 +2339,7 @@
         "id": "r_corr",
         "depthFromEntrance": 2,
         "reachable": true,
-        "bottleneckClearWidth": 940,
+        "bottleneckClearWidth": 840,
         "depthFromMainEntrance": 2
       },
       {
@@ -2452,10 +2407,10 @@
     "rooms": [
       {
         "roomId": "r_bay",
-        "walkDistanceMm": 5200,
+        "walkDistanceMm": 9900,
         "bottleneckClearWidthMm": 4140,
-        "detourRatio": 1,
-        "entranceId": "d_bayside"
+        "detourRatio": 1.18,
+        "entranceId": "door_3"
       },
       {
         "roomId": "r_watch",
@@ -2466,24 +2421,24 @@
       },
       {
         "roomId": "r_gear",
-        "walkDistanceMm": 10500,
-        "bottleneckClearWidthMm": 840,
-        "detourRatio": 1.3,
-        "entranceId": "d_entry"
+        "walkDistanceMm": 12300,
+        "bottleneckClearWidthMm": 740,
+        "detourRatio": 1.38,
+        "entranceId": "door_3"
+      },
+      {
+        "roomId": "r_turn",
+        "walkDistanceMm": 7600,
+        "bottleneckClearWidthMm": 940,
+        "detourRatio": 1.35,
+        "entranceId": "d_crew"
       },
       {
         "roomId": "r_decon",
-        "walkDistanceMm": 8700,
+        "walkDistanceMm": 4600,
         "bottleneckClearWidthMm": 940,
-        "detourRatio": 1.41,
-        "entranceId": "door_4"
-      },
-      {
-        "roomId": "r_shop",
-        "walkDistanceMm": 5700,
-        "bottleneckClearWidthMm": 940,
-        "detourRatio": 1.22,
-        "entranceId": "door_4"
+        "detourRatio": 1.4,
+        "entranceId": "d_crew"
       },
       {
         "roomId": "r_lobby",
@@ -2501,59 +2456,59 @@
       },
       {
         "roomId": "r_corr",
-        "walkDistanceMm": 12300,
-        "bottleneckClearWidthMm": 940,
-        "detourRatio": 1.4,
-        "entranceId": "door_4"
+        "walkDistanceMm": 10400,
+        "bottleneckClearWidthMm": 840,
+        "detourRatio": 1.41,
+        "entranceId": "d_crew"
       },
       {
         "roomId": "r_shower",
-        "walkDistanceMm": 9900,
+        "walkDistanceMm": 10100,
         "bottleneckClearWidthMm": 740,
-        "detourRatio": 1.64,
+        "detourRatio": 1.67,
         "entranceId": "d_entry"
       },
       {
         "roomId": "r_gym",
-        "walkDistanceMm": 12400,
+        "walkDistanceMm": 12800,
         "bottleneckClearWidthMm": 740,
-        "detourRatio": 1.3,
+        "detourRatio": 1.37,
         "entranceId": "d_entry"
       },
       {
         "roomId": "r_mess",
-        "walkDistanceMm": 21300,
+        "walkDistanceMm": 20800,
         "bottleneckClearWidthMm": 740,
-        "detourRatio": 2.29,
-        "entranceId": "d_entry"
+        "detourRatio": 1.4,
+        "entranceId": "d_crew"
       },
       {
         "roomId": "r_d1",
-        "walkDistanceMm": 16000,
+        "walkDistanceMm": 14100,
         "bottleneckClearWidthMm": 740,
-        "detourRatio": 2.04,
-        "entranceId": "door_4"
+        "detourRatio": 2.33,
+        "entranceId": "d_crew"
       },
       {
         "roomId": "r_d2",
-        "walkDistanceMm": 18800,
+        "walkDistanceMm": 16900,
         "bottleneckClearWidthMm": 740,
-        "detourRatio": 1.78,
-        "entranceId": "door_4"
+        "detourRatio": 1.94,
+        "entranceId": "d_crew"
       },
       {
         "roomId": "r_d3",
-        "walkDistanceMm": 21500,
+        "walkDistanceMm": 19600,
         "bottleneckClearWidthMm": 740,
-        "detourRatio": 1.62,
-        "entranceId": "door_4"
+        "detourRatio": 1.72,
+        "entranceId": "d_crew"
       },
       {
         "roomId": "r_d4",
-        "walkDistanceMm": 24300,
+        "walkDistanceMm": 22400,
         "bottleneckClearWidthMm": 740,
-        "detourRatio": 1.52,
-        "entranceId": "door_4"
+        "detourRatio": 1.58,
+        "entranceId": "d_crew"
       }
     ],
     "routes": [
@@ -2589,35 +2544,38 @@
   },
   "totals": {
     "rooms": 15,
-    "doors": 21,
+    "doors": 22,
     "windows": 14,
     "floor_area_m2": 433.52,
-    "gross_internal_area_m2": 420.84,
-    "gross_internal_area_all_levels_m2": 420.84,
-    "net_floor_area_m2": 410.16,
-    "outdoor_area_m2": 480.93
+    "gross_internal_area_omitted": "exterior-ring-subdivided",
+    "gross_internal_area_all_levels_omitted": {
+      "reason": "exterior-ring-subdivided"
+    },
+    "net_floor_area_m2": 406.85,
+    "outdoor_area_m2": 772.76
   },
   "input_graph": {
     "r_bay": [
       "r_watch",
       "r_gear",
-      "r_decon",
-      "r_shop"
+      "r_turn",
+      "r_decon"
     ],
     "r_watch": [
       "r_bay",
       "r_lobby"
     ],
     "r_gear": [
+      "r_bay"
+    ],
+    "r_turn": [
       "r_bay",
+      "r_decon",
       "r_corr"
     ],
     "r_decon": [
       "r_bay",
-      "r_corr"
-    ],
-    "r_shop": [
-      "r_bay"
+      "r_turn"
     ],
     "r_lobby": [
       "r_watch",
@@ -2628,8 +2586,7 @@
       "r_lobby"
     ],
     "r_corr": [
-      "r_gear",
-      "r_decon",
+      "r_turn",
       "r_lobby",
       "r_shower",
       "r_gym",
@@ -2671,15 +2628,15 @@
     "openings": {
       "total": 36,
       "attached": 0,
-      "absolute": 1,
-      "relational": 35
+      "absolute": 0,
+      "relational": 36
     },
     "furniture": {
-      "total": 78,
-      "anchored": 2,
+      "total": 74,
+      "anchored": 3,
       "againstWall": 0,
-      "absolute": 31,
-      "relational": 45
+      "absolute": 29,
+      "relational": 42
     },
     "elements": [
       {
@@ -2698,12 +2655,12 @@
         "placement": "absolute"
       },
       {
-        "id": "r_decon",
+        "id": "r_turn",
         "kind": "room",
         "placement": "absolute"
       },
       {
-        "id": "r_shop",
+        "id": "r_decon",
         "kind": "room",
         "placement": "absolute"
       },
@@ -2778,7 +2735,7 @@
         "placement": "relational"
       },
       {
-        "id": "d_bayside",
+        "id": "d_crew",
         "kind": "door",
         "placement": "relational"
       },
@@ -2793,12 +2750,12 @@
         "placement": "relational"
       },
       {
-        "id": "d_decon_bay",
+        "id": "d_turn_bay",
         "kind": "door",
         "placement": "relational"
       },
       {
-        "id": "d_shop_bay",
+        "id": "d_decon_bay",
         "kind": "door",
         "placement": "relational"
       },
@@ -2818,7 +2775,7 @@
         "placement": "relational"
       },
       {
-        "id": "d_gear",
+        "id": "d_lobby",
         "kind": "door",
         "placement": "relational"
       },
@@ -2834,6 +2791,11 @@
       },
       {
         "id": "d_mess",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "d_turn",
         "kind": "door",
         "placement": "relational"
       },
@@ -2933,11 +2895,6 @@
         "placement": "relational"
       },
       {
-        "id": "r_lobby|r_corr:open",
-        "kind": "opening",
-        "placement": "absolute"
-      },
-      {
         "id": "f_console",
         "kind": "furniture",
         "placement": "relational"
@@ -3008,9 +2965,9 @@
         "placement": "relational"
       },
       {
-        "id": "treadmill_15",
+        "id": "rug_15",
         "kind": "furniture",
-        "placement": "relational"
+        "placement": "absolute"
       },
       {
         "id": "bench_16",
@@ -3103,9 +3060,9 @@
         "placement": "absolute"
       },
       {
-        "id": "washer_34",
+        "id": "shower_34",
         "kind": "furniture",
-        "placement": "relational"
+        "placement": "anchored"
       },
       {
         "id": "washer_35",
@@ -3113,24 +3070,24 @@
         "placement": "relational"
       },
       {
-        "id": "dryer_36",
+        "id": "washer_36",
         "kind": "furniture",
         "placement": "relational"
       },
       {
-        "id": "laundry_sink_37",
+        "id": "dryer_37",
         "kind": "furniture",
         "placement": "relational"
       },
       {
-        "id": "counter_38",
+        "id": "laundry_sink_38",
         "kind": "furniture",
         "placement": "relational"
       },
       {
-        "id": "tall_cabinet_39",
+        "id": "shower_39",
         "kind": "furniture",
-        "placement": "relational"
+        "placement": "anchored"
       },
       {
         "id": "shower_40",
@@ -3138,17 +3095,17 @@
         "placement": "anchored"
       },
       {
-        "id": "shower_41",
-        "kind": "furniture",
-        "placement": "anchored"
-      },
-      {
-        "id": "wc_42",
+        "id": "wc_41",
         "kind": "furniture",
         "placement": "relational"
       },
       {
-        "id": "basin_43",
+        "id": "basin_42",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "fridge_43",
         "kind": "furniture",
         "placement": "relational"
       },
@@ -3158,42 +3115,37 @@
         "placement": "relational"
       },
       {
-        "id": "fridge_45",
+        "id": "counter_45",
         "kind": "furniture",
         "placement": "relational"
       },
       {
-        "id": "counter_46",
+        "id": "stove_46",
         "kind": "furniture",
         "placement": "relational"
       },
       {
-        "id": "stove_47",
+        "id": "range_hood_47",
         "kind": "furniture",
         "placement": "relational"
       },
       {
-        "id": "range_hood_48",
+        "id": "counter_48",
         "kind": "furniture",
         "placement": "relational"
       },
       {
-        "id": "counter_49",
+        "id": "kitchen_sink_49",
         "kind": "furniture",
         "placement": "relational"
       },
       {
-        "id": "kitchen_sink_50",
+        "id": "dishwasher_50",
         "kind": "furniture",
         "placement": "relational"
       },
       {
-        "id": "dishwasher_51",
-        "kind": "furniture",
-        "placement": "relational"
-      },
-      {
-        "id": "dining_table_52",
+        "id": "dining_table_51",
         "kind": "furniture",
         "placement": "absolute"
       },
@@ -3203,72 +3155,77 @@
         "placement": "relational"
       },
       {
-        "id": "sofa_54",
+        "id": "sofa_53",
         "kind": "furniture",
         "placement": "absolute"
       },
       {
-        "id": "coffee_table_55",
+        "id": "coffee_table_54",
         "kind": "furniture",
         "placement": "absolute"
       },
       {
-        "id": "bed_56",
+        "id": "bed_55",
         "kind": "furniture",
         "placement": "absolute"
       },
       {
-        "id": "nightstand_57",
+        "id": "nightstand_56",
         "kind": "furniture",
         "placement": "absolute"
       },
       {
-        "id": "wardrobe_58",
+        "id": "wardrobe_57",
         "kind": "furniture",
         "placement": "absolute"
       },
       {
-        "id": "bed_59",
+        "id": "bed_58",
         "kind": "furniture",
         "placement": "absolute"
       },
       {
-        "id": "nightstand_60",
+        "id": "nightstand_59",
         "kind": "furniture",
         "placement": "absolute"
       },
       {
-        "id": "wardrobe_61",
+        "id": "wardrobe_60",
         "kind": "furniture",
         "placement": "absolute"
       },
       {
-        "id": "bed_62",
+        "id": "bed_61",
         "kind": "furniture",
         "placement": "absolute"
       },
       {
-        "id": "nightstand_63",
+        "id": "nightstand_62",
         "kind": "furniture",
         "placement": "absolute"
       },
       {
-        "id": "wardrobe_64",
+        "id": "wardrobe_63",
         "kind": "furniture",
         "placement": "absolute"
       },
       {
-        "id": "bed_65",
+        "id": "bed_64",
         "kind": "furniture",
         "placement": "absolute"
       },
       {
-        "id": "nightstand_66",
+        "id": "nightstand_65",
         "kind": "furniture",
         "placement": "absolute"
       },
       {
-        "id": "wardrobe_67",
+        "id": "wardrobe_66",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "car_67",
         "kind": "furniture",
         "placement": "absolute"
       },
@@ -3298,7 +3255,7 @@
         "placement": "absolute"
       },
       {
-        "id": "car_73",
+        "id": "tree_73",
         "kind": "furniture",
         "placement": "absolute"
       },
@@ -3306,32 +3263,13 @@
         "id": "tree_74",
         "kind": "furniture",
         "placement": "absolute"
-      },
-      {
-        "id": "tree_75",
-        "kind": "furniture",
-        "placement": "absolute"
-      },
-      {
-        "id": "tree_76",
-        "kind": "furniture",
-        "placement": "absolute"
-      },
-      {
-        "id": "picnic_table_77",
-        "kind": "furniture",
-        "placement": "absolute"
-      },
-      {
-        "id": "bbq_78",
-        "kind": "furniture",
-        "placement": "absolute"
       }
     ],
     "walls": {
-      "total": 32,
-      "derived": 32,
-      "absolute": 0
+      "total": 28,
+      "derived": 27,
+      "absolute": 0,
+      "relational": 1
     }
   },
   "schedule": [
@@ -3340,7 +3278,7 @@
       "id": "r_bay",
       "name": "Appliance bay",
       "area_m2": 187,
-      "net_area_m2": 180.36,
+      "net_area_m2": 178.69,
       "zone": "ops"
     },
     {
@@ -3348,7 +3286,7 @@
       "id": "r_watch",
       "name": "Watch room",
       "area_m2": 15.75,
-      "net_area_m2": 14.62,
+      "net_area_m2": 14.19,
       "zone": "ops"
     },
     {
@@ -3356,23 +3294,23 @@
       "id": "r_gear",
       "name": "Gear room",
       "area_m2": 22.75,
-      "net_area_m2": 21.76,
+      "net_area_m2": 21.12,
       "zone": "ops"
     },
     {
       "no": "04",
-      "id": "r_decon",
-      "name": "Decon",
-      "area_m2": 10.5,
-      "net_area_m2": 9.86,
+      "id": "r_turn",
+      "name": "Turnout",
+      "area_m2": 5.25,
+      "net_area_m2": 4.62,
       "zone": "ops"
     },
     {
       "no": "05",
-      "id": "r_shop",
-      "name": "Workshop",
-      "area_m2": 10.5,
-      "net_area_m2": 9.52,
+      "id": "r_decon",
+      "name": "Decon",
+      "area_m2": 15.75,
+      "net_area_m2": 14.19,
       "zone": "ops"
     },
     {
@@ -3465,8 +3403,8 @@
         "r_bay",
         "r_watch",
         "r_gear",
-        "r_decon",
-        "r_shop"
+        "r_turn",
+        "r_decon"
       ],
       "room_count": 5,
       "floor_area_m2": 246.5

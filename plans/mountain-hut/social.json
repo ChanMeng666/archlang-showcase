@@ -1,15 +1,15 @@
 {
   "title": "Mountain Hut",
-  "hook": "A mountain hut for thirty-two walkers. The stair is written on both storeys with one id, so it is one shaft.",
+  "hook": "A mountain hut for thirty-two walkers. The main stair is written on both storeys with one id, so it is one shaft; an escape stair gives the bunks a second way down.",
   "headline": [
     "Two storeys,",
-    "one stair."
+    "one shaft."
   ],
   "features": "{rooms} · {area} · 2 storeys · {lint}",
   "url": "archlang.uk/showcase",
   "codeLines": [
-    73,
-    77
+    76,
+    80
   ],
   "planCrop": {
     "x": 0.2381,
