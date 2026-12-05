@@ -59,9 +59,9 @@ Done (SR5c):
 - Three original designs, not drawn after any real building, `validate --strict` and `lint` clean
   on 1.71.0, each with a 3D preview: `mountain-hut` (two storeys, one stair shaft, `plan.L1`/`plan.L2`
   per storey), `fire-station` (a drive-through two-bay station, rooms grouped in zones) and
-  `tea-pavilion` (a garden pavilion on a 20 x 14 m lot, at 1:50). Each README gives the brief and
-  quotes its lint coverage line. `social.mjs` counts rooms, doors, windows and area over every
-  storey of a multi-level plan.
+  `tea-pavilion` (a garden pavilion on a 20 x 14 m lot, at 1:50). Each README gives the brief, the
+  `describe` numbers and the lint result. `social.mjs` counts rooms, doors, windows and area over
+  every storey of a multi-level plan.
 
 Still to come:
 

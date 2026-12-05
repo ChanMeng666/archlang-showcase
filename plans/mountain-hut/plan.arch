@@ -210,7 +210,6 @@ plan "Mountain Hut" {
     window casement on r_b2.bottom width 1200
     window casement on r_b3.bottom width 1200
     window casement on r_b4.bottom width 1200
-    window casement on r_b1.left width 900
 
     # ---- four bunk beds a room, written once and repeated along the south side ----
     for i in 0..4 {

@@ -4029,7 +4029,7 @@
       "level": 2,
       "name": "Upper floor",
       "plan": "Mountain Hut",
-      "caption": "\"Mountain Hut\" — a 2-level floor plan, 19 rooms, 300 m² total; level 2 \"Upper floor\" (10 rooms, 150 m², 10 doors, 9 windows; entrance via d_escape): Linen (8.4 m²), Washroom (14.7 m²), Landing (33.12 m²), WC (3.78 m²), WC (3.78 m²), Store (17.22 m²), Bunk room 1 (17.25 m²), Bunk room 2 (17.25 m²), and 2 more.",
+      "caption": "\"Mountain Hut\" — a 2-level floor plan, 19 rooms, 300 m² total; level 2 \"Upper floor\" (10 rooms, 150 m², 10 doors, 8 windows; entrance via d_escape): Linen (8.4 m²), Washroom (14.7 m²), Landing (33.12 m²), WC (3.78 m²), WC (3.78 m²), Store (17.22 m²), Bunk room 1 (17.25 m²), Bunk room 2 (17.25 m²), and 2 more.",
       "units": "mm",
       "scale": "1:100",
       "sheet": {
@@ -4682,16 +4682,6 @@
           "relation": "on r_b4.bottom",
           "kind": "casement",
           "facing": "S",
-          "sill": 900,
-          "head": 2100
-        },
-        {
-          "id": "window_9",
-          "room": "r_b1",
-          "width": 900,
-          "relation": "on r_b1.left",
-          "kind": "casement",
-          "facing": "W",
           "sill": 900,
           "head": 2100
         }
@@ -5499,7 +5489,7 @@
       "totals": {
         "rooms": 10,
         "doors": 10,
-        "windows": 9,
+        "windows": 8,
         "floor_area_m2": 150,
         "gross_internal_area_m2": 142.59,
         "net_floor_area_m2": 136.91,
@@ -5553,10 +5543,10 @@
           "strip": 0
         },
         "openings": {
-          "total": 19,
+          "total": 18,
           "attached": 0,
           "absolute": 0,
-          "relational": 19
+          "relational": 18
         },
         "furniture": {
           "total": 28,
@@ -5703,11 +5693,6 @@
           },
           {
             "id": "window_8",
-            "kind": "window",
-            "placement": "relational"
-          },
-          {
-            "id": "window_9",
             "kind": "window",
             "placement": "relational"
           },

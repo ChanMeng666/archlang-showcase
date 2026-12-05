@@ -10,9 +10,9 @@
 # have a 4.3 m head, for an engine of about 3.3 m and its lights.
 #
 # Everything a crew does on a call runs along the bay's east wall. The watch room at the front
-# looks over the apron; the gear room holds the turnout lockers and opens to the bay alone, so
-# dirty kit never reaches the living side. Coming back, the crew strip in the decontamination
-# room, which has its own shower, and step through the turnout passage into the living corridor.
+# looks over the apron; the gear room holds the turnout lockers and opens to the bay alone, not to
+# the living side. Coming back, the crew strip and shower in the decontamination room and step
+# through the turnout passage, a small lobby with a door at each end, into the living corridor.
 # The living side (kitchen and mess, showers, a small fitness room, four dorms) lies east of the
 # bay, away from its noise. The public come in at the lobby, which has a door to the corridor;
 # the crew come and go by a door in the bay's south wall, on a path from the staff parking.
@@ -195,10 +195,10 @@ plan "Fire Station" {
   # ---- the ground: apron and street to the north, the return lane down the west edge of the
   # lot, the drill yard to the south ----
   outdoor id=g_walk   paving   at (-4650, -10500) size 30300x1500 label "Footpath"
-  outdoor id=g_apron  driveway at (-4650, -9000)  size 20150x8850 label "Apron"
-  outdoor id=g_path   paving   at (15500, -9000) size 1000x8850
-  outdoor id=g_park   driveway at (16500, -9000) size 9150x4500 label "Visitor parking"
-  outdoor id=g_lawn_e lawn     at (16500, -4500) size 9150x4350
+  outdoor id=g_apron  driveway at (-4650, -9000)  size 20550x8850 label "Apron"
+  outdoor id=g_path   paving   at (15900, -9000) size 1000x8850
+  outdoor id=g_park   driveway at (16900, -9000) size 8750x4500 label "Visitor parking"
+  outdoor id=g_lawn_e lawn     at (16900, -4500) size 8750x4350
   outdoor id=g_lane   driveway at (-4650, -150)  size 4500x17300 label "Return lane"
   outdoor id=g_yard   paving polygon (-4650, 17150) (9450, 17150) (9450, 18350) (16500, 18350) (16500, 32150) (-4650, 32150)
     label "Drill yard"

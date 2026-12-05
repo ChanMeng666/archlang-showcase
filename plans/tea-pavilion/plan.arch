@@ -73,7 +73,7 @@ plan "Tea Pavilion" {
   # the south chain adds up to the overall width. ----
   let WX = [X0 - 150, TX, TX + TEA + 150]
   for i in 0..2 {
-    dim (WX[i], Y0 + TEA + 150)->(WX[i + 1], Y0 + TEA + 150) offset 1800
+    dim (WX[i], Y0 + TEA + 150)->(WX[i + 1], Y0 + TEA + 150) offset 2300
   }
   let WY = [Y0 - 150, Y0 + 2000, Y0 + TEA + 150]
   for i in 0..2 {
@@ -103,7 +103,7 @@ plan "Tea Pavilion" {
   furniture conifer at (3600, 300) size 1600x1600
 
   # Stones from the veranda down to the pond, and the planting round the water.
-  furniture stepping_stones at (12000, 9800) size 900x900
+  furniture stepping_stones at (13300, 9900) size 900x700
   furniture tree at (14300, 8600) size 2400x2400
   furniture boulder at (16200, 3000) size 1200x900
   furniture boulder at (17600, 4100) size 800x600
