@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="-1287.18 -3744.6 99831.78 69186.16" font-family="Helvetica, Arial, sans-serif"><rect x="-1287.18" y="-3744.6" width="99831.78" height="69186.16" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="-1287.18 -3744.6 99831.78 70186.16" font-family="Helvetica, Arial, sans-serif"><rect x="-1287.18" y="-3744.6" width="99831.78" height="70186.16" fill="#ffffff"/>
 <defs><pattern id="poche" patternUnits="userSpaceOnUse" width="240" height="240" patternTransform="rotate(45)"><rect width="240" height="240" fill="#eceae9"/><line x1="0" y1="0" x2="0" y2="240" stroke="#c2b6ae" stroke-width="25.2"/></pattern></defs>
 <rect x="-10350" y="-5665.15" width="118800" height="84000" fill="#ffffff"/>
 <g id="A-FLOR" inkscape:groupmode="layer" inkscape:label="A-FLOR">
@@ -273,30 +273,30 @@
 <text x="32200" y="23500" font-size="1612.11" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">3</text>
 <circle cx="57700" cy="31800" r="1781.81" fill="#8052ff" stroke="#ffffff" stroke-width="296.97"/>
 <text x="57700" y="31800" font-size="1612.11" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">4</text>
-<circle cx="3000" cy="38500" r="1781.81" fill="#8052ff" stroke="#ffffff" stroke-width="296.97"/>
-<text x="3000" y="38500" font-size="1612.11" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">1</text>
-<text x="5672.71" y="38500" font-size="1696.96" font-weight="600" fill="#1b1b1f" text-anchor="start" dominant-baseline="central" stroke="#ffffff" stroke-width="475.15" stroke-linejoin="round" paint-order="stroke fill">Tuscan atrium</text>
-<circle cx="21500" cy="38500" r="1781.81" fill="#8052ff" stroke="#ffffff" stroke-width="296.97"/>
-<text x="21500" y="38500" font-size="1612.11" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">2</text>
-<text x="24172.71" y="38500" font-size="1696.96" font-weight="600" fill="#1b1b1f" text-anchor="start" dominant-baseline="central" stroke="#ffffff" stroke-width="475.15" stroke-linejoin="round" paint-order="stroke fill">tetrastyle atrium</text>
-<circle cx="44000" cy="38500" r="1781.81" fill="#8052ff" stroke="#ffffff" stroke-width="296.97"/>
-<text x="44000" y="38500" font-size="1612.11" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">3</text>
-<text x="46672.71" y="38500" font-size="1696.96" font-weight="600" fill="#1b1b1f" text-anchor="start" dominant-baseline="central" stroke="#ffffff" stroke-width="475.15" stroke-linejoin="round" paint-order="stroke fill">peristyle G, 28 columns</text>
-<circle cx="72000" cy="38500" r="1781.81" fill="#8052ff" stroke="#ffffff" stroke-width="296.97"/>
-<text x="72000" y="38500" font-size="1612.11" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">4</text>
-<text x="74672.71" y="38500" font-size="1696.96" font-weight="600" fill="#1b1b1f" text-anchor="start" dominant-baseline="central" stroke="#ffffff" stroke-width="475.15" stroke-linejoin="round" paint-order="stroke fill">peristyle K</text>
+<circle cx="3000" cy="39500" r="1781.81" fill="#8052ff" stroke="#ffffff" stroke-width="296.97"/>
+<text x="3000" y="39500" font-size="1612.11" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">1</text>
+<text x="5672.71" y="39500" font-size="1696.96" font-weight="600" fill="#1b1b1f" text-anchor="start" dominant-baseline="central" stroke="#ffffff" stroke-width="475.15" stroke-linejoin="round" paint-order="stroke fill">Tuscan atrium</text>
+<circle cx="21500" cy="39500" r="1781.81" fill="#8052ff" stroke="#ffffff" stroke-width="296.97"/>
+<text x="21500" y="39500" font-size="1612.11" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">2</text>
+<text x="24172.71" y="39500" font-size="1696.96" font-weight="600" fill="#1b1b1f" text-anchor="start" dominant-baseline="central" stroke="#ffffff" stroke-width="475.15" stroke-linejoin="round" paint-order="stroke fill">tetrastyle atrium</text>
+<circle cx="44000" cy="39500" r="1781.81" fill="#8052ff" stroke="#ffffff" stroke-width="296.97"/>
+<text x="44000" y="39500" font-size="1612.11" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">3</text>
+<text x="46672.71" y="39500" font-size="1696.96" font-weight="600" fill="#1b1b1f" text-anchor="start" dominant-baseline="central" stroke="#ffffff" stroke-width="475.15" stroke-linejoin="round" paint-order="stroke fill">peristyle G, 28 columns</text>
+<circle cx="72000" cy="39500" r="1781.81" fill="#8052ff" stroke="#ffffff" stroke-width="296.97"/>
+<text x="72000" y="39500" font-size="1612.11" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">4</text>
+<text x="74672.71" y="39500" font-size="1696.96" font-weight="600" fill="#1b1b1f" text-anchor="start" dominant-baseline="central" stroke="#ffffff" stroke-width="475.15" stroke-linejoin="round" paint-order="stroke fill">peristyle K</text>
 <rect x="9600" y="6400" width="14800" height="9000" rx="540" fill="#8052ff" fill-opacity="0.07" stroke="#8052ff" stroke-width="329.96" stroke-dasharray="1319.86 989.89" stroke-linejoin="round"/>
 <rect x="13300" y="20000" width="11100" height="10400" rx="624" fill="#8052ff" fill-opacity="0.07" stroke="#8052ff" stroke-width="329.96" stroke-dasharray="1319.86 989.89" stroke-linejoin="round"/>
 <rect x="30000" y="1900" width="19600" height="23400" rx="1176" fill="#8052ff" fill-opacity="0.07" stroke="#8052ff" stroke-width="329.96" stroke-dasharray="1319.86 989.89" stroke-linejoin="round"/>
 <rect x="55300" y="1900" width="34600" height="32700" rx="1962" fill="#8052ff" fill-opacity="0.07" stroke="#8052ff" stroke-width="329.96" stroke-dasharray="1319.86 989.89" stroke-linejoin="round"/>
-<rect x="-1287.18" y="42787.18" width="99831.78" height="22654.38" fill="#ffffff"/>
-<rect x="-89.2" y="44314.44" width="97435.82" height="19599.86" rx="593.94" fill="#ffffff" stroke="#8052ff" stroke-width="230.97"/>
-<text x="1098.67" y="46732.61" font-size="1357.57" fill="#1b1b1f" dominant-baseline="central">Drawn after Fig. 137 in August Mau, Pompeii: Its Life and Art, tr. F. W. Kelsey, revised edition</text>
-<text x="1098.67" y="49193.19" font-size="1357.57" fill="#1b1b1f" dominant-baseline="central">(1902). Every size is scaled off the figure by its printed scale of metres. 1: Mau gives the</text>
-<text x="1098.67" y="51653.78" font-size="1357.57" fill="#1b1b1f" dominant-baseline="central">Tuscan atrium as about 53 by 33 ft; the figure gives 14.8 by 9.0 m. 2: the small atrium's four</text>
-<text x="1098.67" y="54114.37" font-size="1357.57" fill="#1b1b1f" dominant-baseline="central">columns are one component placed by a for loop. 3: peristyle G, seven columns across each end</text>
-<text x="1098.67" y="56574.96" font-size="1357.57" fill="#1b1b1f" dominant-baseline="central">and nine down each side, as the figure draws them. 4: peristyle K, which Mau says occupies more</text>
-<text x="1098.67" y="59035.55" font-size="1357.57" fill="#1b1b1f" dominant-baseline="central">than a third of the block. The rooms tile the block, and one walls-from-rooms statement walls</text>
-<text x="1098.67" y="61496.14" font-size="1357.57" fill="#1b1b1f" dominant-baseline="central">all fifty. North is to the right.</text>
+<rect x="-1287.18" y="43787.18" width="99831.78" height="22654.38" fill="#ffffff"/>
+<rect x="-89.2" y="45314.44" width="97435.82" height="19599.86" rx="593.94" fill="#ffffff" stroke="#8052ff" stroke-width="230.97"/>
+<text x="1098.67" y="47732.61" font-size="1357.57" fill="#1b1b1f" dominant-baseline="central">Drawn after Fig. 137 in August Mau, Pompeii: Its Life and Art, tr. F. W. Kelsey, revised edition</text>
+<text x="1098.67" y="50193.19" font-size="1357.57" fill="#1b1b1f" dominant-baseline="central">(1902). Every size is scaled off the figure by its printed scale of metres. 1: Mau gives the</text>
+<text x="1098.67" y="52653.78" font-size="1357.57" fill="#1b1b1f" dominant-baseline="central">Tuscan atrium as about 53 by 33 ft; the figure gives 14.8 by 9.0 m. 2: the small atrium's four</text>
+<text x="1098.67" y="55114.37" font-size="1357.57" fill="#1b1b1f" dominant-baseline="central">columns are one component placed by a for loop. 3: peristyle G, seven columns across each end</text>
+<text x="1098.67" y="57574.96" font-size="1357.57" fill="#1b1b1f" dominant-baseline="central">and nine down each side, as the figure draws them. 4: peristyle K, which Mau says occupies more</text>
+<text x="1098.67" y="60035.55" font-size="1357.57" fill="#1b1b1f" dominant-baseline="central">than a third of the block. The rooms tile the block, and one walls-from-rooms statement walls</text>
+<text x="1098.67" y="62496.14" font-size="1357.57" fill="#1b1b1f" dominant-baseline="central">all fifty. North is to the right.</text>
 </g>
 </svg>
