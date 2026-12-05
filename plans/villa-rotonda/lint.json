@@ -1,0 +1,109 @@
+{
+  "summary": "no warnings",
+  "ok": true,
+  "strict": false,
+  "diagnostics": [],
+  "coverage": {
+    "families": [
+      {
+        "family": "rooms",
+        "status": "ran"
+      },
+      {
+        "family": "furniture",
+        "status": "ran"
+      },
+      {
+        "family": "reachability",
+        "status": "ran"
+      },
+      {
+        "family": "doors",
+        "status": "ran"
+      },
+      {
+        "family": "circulation",
+        "status": "partial",
+        "skipped": [
+          {
+            "reason": "no-main-entrance",
+            "why": "no main entrance could be named"
+          }
+        ]
+      },
+      {
+        "family": "classification",
+        "status": "ran"
+      },
+      {
+        "family": "annotation",
+        "status": "ran"
+      },
+      {
+        "family": "vertical",
+        "status": "skipped",
+        "skipped": [
+          {
+            "reason": "single-storey",
+            "why": "the plan has one storey"
+          }
+        ]
+      },
+      {
+        "family": "orientation",
+        "status": "skipped",
+        "skipped": [
+          {
+            "reason": "no-site",
+            "why": "the plan declares no site"
+          }
+        ]
+      },
+      {
+        "family": "outdoor",
+        "status": "ran"
+      },
+      {
+        "family": "privacy",
+        "status": "partial",
+        "skipped": [
+          {
+            "reason": "no-main-entrance",
+            "why": "no main entrance could be named"
+          }
+        ]
+      },
+      {
+        "family": "openings",
+        "status": "ran"
+      },
+      {
+        "family": "daylight",
+        "status": "ran"
+      },
+      {
+        "family": "contents",
+        "status": "ran"
+      },
+      {
+        "family": "enclosure",
+        "status": "ran"
+      },
+      {
+        "family": "stairs",
+        "status": "partial",
+        "skipped": [
+          {
+            "reason": "curved-landing-wall",
+            "why": "a curved wall stands near a stair's landing, which the rule does not measure"
+          },
+          {
+            "reason": "no-storey-height",
+            "why": "the plan states no storey height"
+          }
+        ]
+      }
+    ],
+    "unclassifiedRooms": []
+  }
+}

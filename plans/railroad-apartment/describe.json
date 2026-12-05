@@ -1,71 +1,1252 @@
 {
   "ok": true,
-  "plan": "Railroad Walk-Up — Unit 3R",
+  "plan": "Railroad Flat, Unit 3R",
+  "caption": "\"Railroad Flat, Unit 3R\" — a 7-room floor plan, 57.84 m² total: Living (16.32 m²), Kitchen (9.52 m²), Study (4.8 m²), Hall (8.04 m²), Bath (4.84 m²), Laundry (2.42 m²), Bedroom (11.9 m²); 4 doors, 6 windows, entrance via d_entry.",
+  "accTitle": "Railroad flat, unit 3R",
+  "accDescr": "A 3.7 by 18.3 metre walk-up apartment between two party walls. The rooms run one behind the other from the street to the back: living room, kitchen, study, a hall with the bath and a laundry, and the bedroom at the rear. An airshaft cut into the east side gives the kitchen, the study and the hall their windows. The door from the stair hall opens into the kitchen.",
   "units": "mm",
+  "scale": "1:50",
+  "sheet": {
+    "paper": "A2",
+    "orientation": "portrait",
+    "scale_denominator": 50,
+    "scale_auto": false,
+    "fits": true
+  },
+  "bbox": {
+    "w": 3400,
+    "h": 18000
+  },
+  "bbox_outer": {
+    "w": 3700,
+    "h": 18300
+  },
+  "rooms": [
+    {
+      "id": "r_living",
+      "label": "Living",
+      "uses": [
+        "living"
+      ],
+      "room_type": "LivingRoom",
+      "area_m2": 16.32,
+      "net_area_m2": 14.26,
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "w": 3400,
+        "h": 4800
+      },
+      "floor_polygon": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 3400,
+          "y": 0
+        },
+        {
+          "x": 3400,
+          "y": 4800
+        },
+        {
+          "x": 0,
+          "y": 4800
+        }
+      ],
+      "adjacent": [
+        "r_kitchen"
+      ]
+    },
+    {
+      "id": "r_kitchen",
+      "label": "Kitchen",
+      "uses": [
+        "kitchen"
+      ],
+      "room_type": "Kitchen",
+      "area_m2": 9.52,
+      "net_area_m2": 8.23,
+      "bbox": {
+        "x": 0,
+        "y": 4800,
+        "w": 3400,
+        "h": 2800
+      },
+      "floor_polygon": [
+        {
+          "x": 0,
+          "y": 4800
+        },
+        {
+          "x": 3400,
+          "y": 4800
+        },
+        {
+          "x": 3400,
+          "y": 7600
+        },
+        {
+          "x": 0,
+          "y": 7600
+        }
+      ],
+      "adjacent": [
+        "r_living",
+        "r_study"
+      ]
+    },
+    {
+      "id": "r_study",
+      "label": "Study",
+      "uses": [
+        "office"
+      ],
+      "room_type": "StudyRoom",
+      "area_m2": 4.8,
+      "net_area_m2": 3.91,
+      "bbox": {
+        "x": 0,
+        "y": 7600,
+        "w": 2000,
+        "h": 2400
+      },
+      "floor_polygon": [
+        {
+          "x": 0,
+          "y": 7600
+        },
+        {
+          "x": 2000,
+          "y": 7600
+        },
+        {
+          "x": 2000,
+          "y": 10000
+        },
+        {
+          "x": 0,
+          "y": 10000
+        }
+      ],
+      "adjacent": [
+        "r_kitchen",
+        "r_hall"
+      ]
+    },
+    {
+      "id": "r_hall",
+      "label": "Hall",
+      "uses": [
+        "hall",
+        "circulation"
+      ],
+      "room_type": "Entrance",
+      "area_m2": 8.04,
+      "net_area_m2": 6.57,
+      "bbox": {
+        "x": 0,
+        "y": 10000,
+        "w": 3400,
+        "h": 4500
+      },
+      "floor_polygon": [
+        {
+          "x": 0,
+          "y": 10000
+        },
+        {
+          "x": 3400,
+          "y": 10000
+        },
+        {
+          "x": 3400,
+          "y": 14500
+        },
+        {
+          "x": 2200,
+          "y": 14500
+        },
+        {
+          "x": 2200,
+          "y": 11200
+        },
+        {
+          "x": 0,
+          "y": 11200
+        }
+      ],
+      "adjacent": [
+        "r_study",
+        "r_bath",
+        "r_laundry",
+        "r_bed"
+      ]
+    },
+    {
+      "id": "r_bath",
+      "label": "Bath",
+      "uses": [
+        "bath"
+      ],
+      "room_type": "Bathroom",
+      "area_m2": 4.84,
+      "net_area_m2": 4.2,
+      "bbox": {
+        "x": 0,
+        "y": 11200,
+        "w": 2200,
+        "h": 2200
+      },
+      "floor_polygon": [
+        {
+          "x": 0,
+          "y": 11200
+        },
+        {
+          "x": 2200,
+          "y": 11200
+        },
+        {
+          "x": 2200,
+          "y": 13400
+        },
+        {
+          "x": 0,
+          "y": 13400
+        }
+      ],
+      "adjacent": [
+        "r_hall",
+        "r_laundry"
+      ]
+    },
+    {
+      "id": "r_laundry",
+      "label": "Laundry",
+      "uses": [
+        "utility"
+      ],
+      "room_type": "Storage",
+      "area_m2": 2.42,
+      "net_area_m2": 2,
+      "bbox": {
+        "x": 0,
+        "y": 13400,
+        "w": 2200,
+        "h": 1100
+      },
+      "floor_polygon": [
+        {
+          "x": 0,
+          "y": 13400
+        },
+        {
+          "x": 2200,
+          "y": 13400
+        },
+        {
+          "x": 2200,
+          "y": 14500
+        },
+        {
+          "x": 0,
+          "y": 14500
+        }
+      ],
+      "adjacent": [
+        "r_hall",
+        "r_bath",
+        "r_bed"
+      ]
+    },
+    {
+      "id": "r_bed",
+      "label": "Bedroom",
+      "uses": [
+        "bedroom"
+      ],
+      "room_type": "MasterRoom",
+      "area_m2": 11.9,
+      "net_area_m2": 10.23,
+      "bbox": {
+        "x": 0,
+        "y": 14500,
+        "w": 3400,
+        "h": 3500
+      },
+      "floor_polygon": [
+        {
+          "x": 0,
+          "y": 14500
+        },
+        {
+          "x": 3400,
+          "y": 14500
+        },
+        {
+          "x": 3400,
+          "y": 18000
+        },
+        {
+          "x": 0,
+          "y": 18000
+        }
+      ],
+      "adjacent": [
+        "r_hall",
+        "r_laundry"
+      ]
+    }
+  ],
+  "doors": [
+    {
+      "id": "d_entry",
+      "between": [
+        "exterior",
+        "r_kitchen"
+      ],
+      "width": 900,
+      "relation": "on r_kitchen.right at 1300 from start",
+      "head": 2100
+    },
+    {
+      "id": "d_bath",
+      "between": [
+        "r_hall",
+        "r_bath"
+      ],
+      "width": 800,
+      "relation": "between r_hall and r_bath at 1300 from r_bath.left",
+      "head": 2100,
+      "centreline_at": {
+        "x": 1300,
+        "y": 11200
+      }
+    },
+    {
+      "id": "d_laundry",
+      "between": [
+        "r_hall",
+        "r_laundry"
+      ],
+      "width": 800,
+      "relation": "between r_hall and r_laundry at 550 from r_laundry.top",
+      "kind": "sliding",
+      "head": 2100,
+      "centreline_at": {
+        "x": 2200,
+        "y": 13950
+      }
+    },
+    {
+      "id": "d_bed",
+      "between": [
+        "r_hall",
+        "r_bed"
+      ],
+      "width": 800,
+      "relation": "between r_hall and r_bed at 550 from start",
+      "head": 2100,
+      "centreline_at": {
+        "x": 2750,
+        "y": 14500
+      }
+    }
+  ],
+  "windows": [
+    {
+      "id": "win_living_1",
+      "room": "r_living",
+      "width": 1100,
+      "relation": "on r_living.top at 850 from start",
+      "kind": "casement",
+      "facing": "N",
+      "sill": 900,
+      "head": 2100
+    },
+    {
+      "id": "win_living_2",
+      "room": "r_living",
+      "width": 1100,
+      "relation": "on r_living.top at 2550 from start",
+      "kind": "casement",
+      "facing": "N",
+      "sill": 900,
+      "head": 2100
+    },
+    {
+      "id": "win_kitchen",
+      "room": "r_kitchen",
+      "width": 750,
+      "relation": "on r_kitchen.bottom at 2700 from start",
+      "facing": "S",
+      "sill": 900,
+      "head": 2100
+    },
+    {
+      "id": "win_study",
+      "room": "r_study",
+      "width": 1200,
+      "relation": "on r_study.right",
+      "facing": "E",
+      "sill": 900,
+      "head": 2100
+    },
+    {
+      "id": "win_hall",
+      "room": "r_hall",
+      "width": 800,
+      "relation": "on r_hall.top at 2700 from start",
+      "facing": "N",
+      "sill": 900,
+      "head": 2100
+    },
+    {
+      "id": "win_bed",
+      "room": "r_bed",
+      "width": 1600,
+      "relation": "on r_bed.bottom at 1700 from start",
+      "kind": "casement",
+      "facing": "S",
+      "sill": 900,
+      "head": 2100
+    }
+  ],
+  "openings": [
+    {
+      "id": "r_living|r_kitchen:open",
+      "between": [
+        "r_living",
+        "r_kitchen"
+      ],
+      "width": 3100,
+      "head": 2900
+    },
+    {
+      "id": "o_study",
+      "between": [
+        "r_kitchen",
+        "r_study"
+      ],
+      "width": 900,
+      "relation": "between r_kitchen and r_study at 1200 from start",
+      "head": 2900,
+      "centreline_at": {
+        "x": 1200,
+        "y": 7600
+      }
+    },
+    {
+      "id": "o_hall",
+      "between": [
+        "r_study",
+        "r_hall"
+      ],
+      "width": 900,
+      "relation": "between r_study and r_hall at 1200 from start",
+      "head": 2900,
+      "centreline_at": {
+        "x": 1200,
+        "y": 10000
+      }
+    }
+  ],
+  "furniture": [
+    {
+      "id": "f_sofa",
+      "category": "sofa",
+      "room": "r_living",
+      "rotate": 270,
+      "relation": "against r_living.left offset 1500"
+    },
+    {
+      "id": "coffee_table_2",
+      "category": "coffee_table",
+      "room": "r_living"
+    },
+    {
+      "id": "tv_unit_3",
+      "category": "tv_unit",
+      "room": "r_living",
+      "rotate": 90,
+      "relation": "against r_living.right offset 1500"
+    },
+    {
+      "id": "dining_table_4",
+      "category": "dining_table",
+      "room": "r_living"
+    },
+    {
+      "id": "counter_5",
+      "category": "counter",
+      "room": "r_kitchen",
+      "rotate": 270,
+      "relation": "against r_kitchen.left offset 450"
+    },
+    {
+      "id": "kitchen_sink_6",
+      "category": "kitchen_sink",
+      "room": "r_kitchen",
+      "rotate": 270,
+      "relation": "against r_kitchen.left offset 1200"
+    },
+    {
+      "id": "stove_7",
+      "category": "stove",
+      "room": "r_kitchen",
+      "rotate": 270,
+      "relation": "against r_kitchen.left offset 1900"
+    },
+    {
+      "id": "fridge_8",
+      "category": "fridge",
+      "room": "r_kitchen",
+      "rotate": 90,
+      "relation": "against r_kitchen.right offset 400"
+    },
+    {
+      "id": "f_desk",
+      "category": "desk",
+      "room": "r_study",
+      "rotate": 270,
+      "relation": "against r_study.left offset 1200"
+    },
+    {
+      "id": "chair_10",
+      "category": "chair",
+      "room": "r_study",
+      "rotate": 90,
+      "facing": "f_desk"
+    },
+    {
+      "id": "bookshelf_11",
+      "category": "bookshelf",
+      "room": "r_study",
+      "rotate": 270,
+      "relation": "against r_study.left offset 2100"
+    },
+    {
+      "id": "bathtub_12",
+      "category": "bathtub",
+      "room": "r_bath",
+      "rotate": 270,
+      "relation": "against r_bath.left offset 1100"
+    },
+    {
+      "id": "basin_13",
+      "category": "basin",
+      "room": "r_bath",
+      "rotate": 90,
+      "relation": "against r_bath.right offset 1100"
+    },
+    {
+      "id": "wc_14",
+      "category": "wc",
+      "room": "r_bath",
+      "rotate": 180,
+      "relation": "against r_bath.bottom offset 1300"
+    },
+    {
+      "id": "washer_15",
+      "category": "washer",
+      "room": "r_laundry",
+      "rotate": 270,
+      "relation": "against r_laundry.left"
+    },
+    {
+      "id": "double_bed_16",
+      "category": "double_bed",
+      "room": "r_bed",
+      "rotate": 270,
+      "relation": "against r_bed.left offset 2100"
+    },
+    {
+      "id": "nightstand_17",
+      "category": "nightstand",
+      "room": "r_bed",
+      "rotate": 270,
+      "relation": "against r_bed.left offset 1050"
+    },
+    {
+      "id": "nightstand_18",
+      "category": "nightstand",
+      "room": "r_bed",
+      "rotate": 270,
+      "relation": "against r_bed.left offset 3150"
+    },
+    {
+      "id": "wardrobe_19",
+      "category": "wardrobe",
+      "room": "r_bed",
+      "relation": "against r_bed.top offset 1100"
+    }
+  ],
+  "outdoor": [
+    {
+      "id": "airshaft",
+      "kind": "gravel",
+      "label": "Airshaft",
+      "area_m2": 2.94,
+      "bbox": {
+        "x": 2150,
+        "y": 7750,
+        "w": 1400,
+        "h": 2100
+      }
+    }
+  ],
+  "derived_walls": [
+    {
+      "from": "rooms",
+      "name": "exterior"
+    },
+    {
+      "from": "rooms",
+      "name": "r_living|r_kitchen",
+      "between": [
+        "r_living",
+        "r_kitchen"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_kitchen|r_study",
+      "between": [
+        "r_kitchen",
+        "r_study"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_study|r_hall",
+      "between": [
+        "r_study",
+        "r_hall"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_hall|r_bath",
+      "between": [
+        "r_hall",
+        "r_bath"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_hall|r_bath#2",
+      "between": [
+        "r_hall",
+        "r_bath"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_hall|r_laundry",
+      "between": [
+        "r_hall",
+        "r_laundry"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_hall|r_bed",
+      "between": [
+        "r_hall",
+        "r_bed"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_bath|r_laundry",
+      "between": [
+        "r_bath",
+        "r_laundry"
+      ]
+    },
+    {
+      "from": "rooms",
+      "name": "r_laundry|r_bed",
+      "between": [
+        "r_laundry",
+        "r_bed"
+      ]
+    }
+  ],
+  "heights": {
+    "storey_height": 2900,
+    "elevation": 0,
+    "walls": [
+      {
+        "id": "exterior",
+        "height": 2900
+      },
+      {
+        "id": "r_living|r_kitchen",
+        "height": 2900
+      },
+      {
+        "id": "r_kitchen|r_study",
+        "height": 2900
+      },
+      {
+        "id": "r_study|r_hall",
+        "height": 2900
+      },
+      {
+        "id": "r_hall|r_bath",
+        "height": 2900
+      },
+      {
+        "id": "r_hall|r_bath#2",
+        "height": 2900
+      },
+      {
+        "id": "r_hall|r_laundry",
+        "height": 2900
+      },
+      {
+        "id": "r_hall|r_bed",
+        "height": 2900
+      },
+      {
+        "id": "r_bath|r_laundry",
+        "height": 2900
+      },
+      {
+        "id": "r_laundry|r_bed",
+        "height": 2900
+      }
+    ]
+  },
+  "access": {
+    "entrances": [
+      "d_entry"
+    ],
+    "hasEntrance": true,
+    "edges": [
+      {
+        "doorId": "d_entry",
+        "kind": "door",
+        "between": [
+          "exterior",
+          "r_kitchen"
+        ],
+        "nominalWidth": 900,
+        "estimatedClearWidth": 840,
+        "hostCategory": "exterior",
+        "hostWallId": "exterior",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_bath",
+        "kind": "door",
+        "between": [
+          "r_hall",
+          "r_bath"
+        ],
+        "nominalWidth": 800,
+        "estimatedClearWidth": 740,
+        "hostCategory": "partition",
+        "hostWallId": "r_hall|r_bath",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_laundry",
+        "kind": "door",
+        "between": [
+          "r_hall",
+          "r_laundry"
+        ],
+        "nominalWidth": 800,
+        "estimatedClearWidth": 740,
+        "hostCategory": "partition",
+        "hostWallId": "r_hall|r_laundry",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_bed",
+        "kind": "door",
+        "between": [
+          "r_hall",
+          "r_bed"
+        ],
+        "nominalWidth": 800,
+        "estimatedClearWidth": 740,
+        "hostCategory": "partition",
+        "hostWallId": "r_hall|r_bed",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "r_living|r_kitchen:open",
+        "kind": "opening",
+        "between": [
+          "r_living",
+          "r_kitchen"
+        ],
+        "nominalWidth": 3100,
+        "estimatedClearWidth": 3100,
+        "hostCategory": "partition",
+        "hostWallId": "r_living|r_kitchen",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "o_study",
+        "kind": "opening",
+        "between": [
+          "r_kitchen",
+          "r_study"
+        ],
+        "nominalWidth": 900,
+        "estimatedClearWidth": 900,
+        "hostCategory": "partition",
+        "hostWallId": "r_kitchen|r_study",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "o_hall",
+        "kind": "opening",
+        "between": [
+          "r_study",
+          "r_hall"
+        ],
+        "nominalWidth": 900,
+        "estimatedClearWidth": 900,
+        "hostCategory": "partition",
+        "hostWallId": "r_study|r_hall",
+        "exterior": false,
+        "ambiguous": false
+      }
+    ],
+    "rooms": [
+      {
+        "id": "r_living",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 840
+      },
+      {
+        "id": "r_kitchen",
+        "depthFromEntrance": 1,
+        "reachable": true,
+        "bottleneckClearWidth": 840
+      },
+      {
+        "id": "r_study",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 840
+      },
+      {
+        "id": "r_hall",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 840
+      },
+      {
+        "id": "r_bath",
+        "depthFromEntrance": 4,
+        "reachable": true,
+        "bottleneckClearWidth": 740
+      },
+      {
+        "id": "r_laundry",
+        "depthFromEntrance": 4,
+        "reachable": true,
+        "bottleneckClearWidth": 740
+      },
+      {
+        "id": "r_bed",
+        "depthFromEntrance": 4,
+        "reachable": true,
+        "bottleneckClearWidth": 740
+      }
+    ]
+  },
   "circulation": {
-    "entranceId": "d_front",
+    "entranceId": "d_entry",
     "cellSizeMm": 100,
     "bodyRadiusMm": 300,
     "rooms": [
       {
-        "roomId": "r_hall",
-        "walkDistanceMm": 8700,
+        "roomId": "r_living",
+        "walkDistanceMm": 6200,
+        "bottleneckClearWidthMm": 840,
+        "detourRatio": 1.61
+      },
+      {
+        "roomId": "r_kitchen",
+        "walkDistanceMm": 1400,
         "bottleneckClearWidthMm": 840,
         "detourRatio": 1
       },
       {
-        "roomId": "r_living",
-        "walkDistanceMm": 6000,
-        "bottleneckClearWidthMm": 740,
-        "detourRatio": 2.32
+        "roomId": "r_study",
+        "walkDistanceMm": 4100,
+        "bottleneckClearWidthMm": 840,
+        "detourRatio": 1.41
       },
       {
-        "roomId": "r_bed1",
-        "walkDistanceMm": 6600,
-        "bottleneckClearWidthMm": 640,
-        "detourRatio": 1.14
+        "roomId": "r_hall",
+        "walkDistanceMm": 7800,
+        "bottleneckClearWidthMm": 840,
+        "detourRatio": 1.38
       },
       {
-        "roomId": "r_kitchen",
-        "walkDistanceMm": 9600,
+        "roomId": "r_bath",
+        "walkDistanceMm": 8000,
         "bottleneckClearWidthMm": 740,
-        "detourRatio": 1.19
+        "detourRatio": 1.25
       },
       {
-        "roomId": "r_office",
-        "walkDistanceMm": 17300,
+        "roomId": "r_laundry",
+        "walkDistanceMm": 11600,
         "bottleneckClearWidthMm": 740,
-        "detourRatio": 1.08
+        "detourRatio": 1.44
+      },
+      {
+        "roomId": "r_bed",
+        "walkDistanceMm": 12500,
+        "bottleneckClearWidthMm": 740,
+        "detourRatio": 1.33
       }
     ],
     "routes": [
       {
         "fromRoomId": "r_kitchen",
         "toRoomId": "r_living",
-        "walkDistanceMm": 8600,
-        "bottleneckClearWidthMm": 740,
-        "detourRatio": 1.48
-      }
-    ],
-    "blocked": [
-      {
-        "roomId": "r_bed2",
-        "widestWayInMm": 300
+        "walkDistanceMm": 5700,
+        "bottleneckClearWidthMm": 900,
+        "detourRatio": 1.54
       },
       {
-        "roomId": "r_bath",
-        "widestWayInMm": 300
+        "fromRoomId": "r_bed",
+        "toRoomId": "r_bath",
+        "walkDistanceMm": 7700,
+        "bottleneckClearWidthMm": 740,
+        "detourRatio": 2.38
       }
     ]
   },
   "totals": {
     "rooms": 7,
-    "doors": 7,
-    "windows": 2,
-    "floor_area_m2": 61.2,
-    "gross_internal_area_m2": 54.87,
-    "gross_internal_area_all_levels_m2": 54.87,
-    "net_floor_area_m2": 52.05
+    "doors": 4,
+    "windows": 6,
+    "floor_area_m2": 57.84,
+    "gross_internal_area_m2": 51.09,
+    "gross_internal_area_all_levels_m2": 51.09,
+    "net_floor_area_m2": 49.4,
+    "outdoor_area_m2": 2.94
   },
+  "input_graph": {
+    "r_living": [
+      "r_kitchen"
+    ],
+    "r_kitchen": [
+      "r_living",
+      "r_study"
+    ],
+    "r_study": [
+      "r_kitchen",
+      "r_hall"
+    ],
+    "r_hall": [
+      "r_study",
+      "r_bath",
+      "r_laundry",
+      "r_bed"
+    ],
+    "r_bath": [
+      "r_hall"
+    ],
+    "r_laundry": [
+      "r_hall"
+    ],
+    "r_bed": [
+      "r_hall"
+    ]
+  },
+  "freedom": {
+    "rooms": {
+      "total": 7,
+      "absolute": 7,
+      "relational": 0,
+      "strip": 0
+    },
+    "openings": {
+      "total": 13,
+      "attached": 0,
+      "absolute": 1,
+      "relational": 12
+    },
+    "furniture": {
+      "total": 19,
+      "anchored": 0,
+      "againstWall": 0,
+      "absolute": 3,
+      "relational": 16
+    },
+    "elements": [
+      {
+        "id": "r_living",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "r_kitchen",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "r_study",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "r_hall",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "r_bath",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "r_laundry",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "r_bed",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "d_entry",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "d_bath",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "d_laundry",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "d_bed",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "win_living_1",
+        "kind": "window",
+        "placement": "relational"
+      },
+      {
+        "id": "win_living_2",
+        "kind": "window",
+        "placement": "relational"
+      },
+      {
+        "id": "win_kitchen",
+        "kind": "window",
+        "placement": "relational"
+      },
+      {
+        "id": "win_study",
+        "kind": "window",
+        "placement": "relational"
+      },
+      {
+        "id": "win_hall",
+        "kind": "window",
+        "placement": "relational"
+      },
+      {
+        "id": "win_bed",
+        "kind": "window",
+        "placement": "relational"
+      },
+      {
+        "id": "r_living|r_kitchen:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "o_study",
+        "kind": "opening",
+        "placement": "relational"
+      },
+      {
+        "id": "o_hall",
+        "kind": "opening",
+        "placement": "relational"
+      },
+      {
+        "id": "f_sofa",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "coffee_table_2",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "tv_unit_3",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "dining_table_4",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "counter_5",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "kitchen_sink_6",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "stove_7",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "fridge_8",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "f_desk",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "chair_10",
+        "kind": "furniture",
+        "placement": "absolute"
+      },
+      {
+        "id": "bookshelf_11",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "bathtub_12",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "basin_13",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "wc_14",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "washer_15",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "double_bed_16",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "nightstand_17",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "nightstand_18",
+        "kind": "furniture",
+        "placement": "relational"
+      },
+      {
+        "id": "wardrobe_19",
+        "kind": "furniture",
+        "placement": "relational"
+      }
+    ],
+    "walls": {
+      "total": 10,
+      "derived": 10,
+      "absolute": 0
+    }
+  },
+  "schedule": [
+    {
+      "no": "01",
+      "id": "r_living",
+      "name": "Living",
+      "area_m2": 16.32,
+      "net_area_m2": 14.26
+    },
+    {
+      "no": "02",
+      "id": "r_kitchen",
+      "name": "Kitchen",
+      "area_m2": 9.52,
+      "net_area_m2": 8.23
+    },
+    {
+      "no": "03",
+      "id": "r_study",
+      "name": "Study",
+      "area_m2": 4.8,
+      "net_area_m2": 3.91
+    },
+    {
+      "no": "04",
+      "id": "r_hall",
+      "name": "Hall",
+      "area_m2": 8.04,
+      "net_area_m2": 6.57
+    },
+    {
+      "no": "05",
+      "id": "r_bath",
+      "name": "Bath",
+      "area_m2": 4.84,
+      "net_area_m2": 4.2
+    },
+    {
+      "no": "06",
+      "id": "r_laundry",
+      "name": "Laundry",
+      "area_m2": 2.42,
+      "net_area_m2": 2
+    },
+    {
+      "no": "07",
+      "id": "r_bed",
+      "name": "Bedroom",
+      "area_m2": 11.9,
+      "net_area_m2": 10.23
+    }
+  ],
   "diagnostics": []
 }

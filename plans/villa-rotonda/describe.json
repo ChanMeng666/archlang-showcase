@@ -1,0 +1,3435 @@
+{
+  "ok": true,
+  "plan": "Villa La Rotonda: Piano Nobile",
+  "caption": "\"Villa La Rotonda: Piano Nobile\" — a 17-room floor plan, 530.25 m² total: Stanza (57.13 m²), Camerino (25.57 m²), Scala (7.19 m²), Stanza (57.13 m²), Camerino (25.57 m²), Scala (7.19 m²), Stanza (57.13 m²), Camerino (25.57 m²), and 9 more; 20 doors, 16 windows, entrances via d_n, d_e, and 2 more.",
+  "accTitle": "Villa La Rotonda, piano nobile, after Palladio's plate",
+  "accDescr": "A square block 66 Vicentine feet (23.6 m) a side with a round hall 30 feet across at its centre and an identical columned loggia with steps on each of its four faces. Four halls lead in from the loggias to the round hall. Each corner holds a large room, a small room and a service stair.",
+  "units": "mm",
+  "scale": "1:100",
+  "sheet": {
+    "paper": "A1",
+    "orientation": "portrait",
+    "scale_denominator": 100,
+    "scale_auto": false,
+    "fits": true
+  },
+  "bbox": {
+    "w": 32844,
+    "h": 32844
+  },
+  "bbox_outer": {
+    "w": 33558,
+    "h": 33558
+  },
+  "axes": {
+    "x": [
+      {
+        "pos": 267.75,
+        "label": "1"
+      },
+      {
+        "pos": 10040.625,
+        "label": "2"
+      },
+      {
+        "pos": 13521.375,
+        "label": "3"
+      },
+      {
+        "pos": 23294.25,
+        "label": "4"
+      }
+    ],
+    "y": [
+      {
+        "pos": 23294.25,
+        "label": "A"
+      },
+      {
+        "pos": 13075.125,
+        "label": "B"
+      },
+      {
+        "pos": 10486.875,
+        "label": "C"
+      },
+      {
+        "pos": 267.75,
+        "label": "D"
+      }
+    ]
+  },
+  "instances": [
+    {
+      "name": "nw",
+      "component": "corner",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 0
+    },
+    {
+      "name": "ne",
+      "component": "corner",
+      "at": {
+        "x": 23562,
+        "y": 0
+      },
+      "rotate": 0,
+      "mirror": "x"
+    },
+    {
+      "name": "sw",
+      "component": "corner",
+      "at": {
+        "x": 0,
+        "y": 23562
+      },
+      "rotate": 0,
+      "mirror": "y"
+    },
+    {
+      "name": "se",
+      "component": "corner",
+      "at": {
+        "x": 23562,
+        "y": 23562
+      },
+      "rotate": 180
+    },
+    {
+      "name": "south",
+      "component": "portico",
+      "at": {
+        "x": 0,
+        "y": 0
+      },
+      "rotate": 0
+    },
+    {
+      "name": "west",
+      "component": "portico",
+      "at": {
+        "x": 23562,
+        "y": 0
+      },
+      "rotate": 90
+    },
+    {
+      "name": "north",
+      "component": "portico",
+      "at": {
+        "x": 23562,
+        "y": 23562
+      },
+      "rotate": 180
+    },
+    {
+      "name": "east",
+      "component": "portico",
+      "at": {
+        "x": 0,
+        "y": 23562
+      },
+      "rotate": 270
+    }
+  ],
+  "rooms": [
+    {
+      "id": "nw.stanza",
+      "label": "Stanza",
+      "uses": [
+        "bedroom"
+      ],
+      "room_type": "MasterRoom",
+      "area_m2": 57.13,
+      "net_area_m2": 49.71,
+      "bbox": {
+        "x": 267.75,
+        "y": 267.75,
+        "w": 9772.875,
+        "h": 5845.875
+      },
+      "floor_polygon": [
+        {
+          "x": 267.75,
+          "y": 267.75
+        },
+        {
+          "x": 10040.625,
+          "y": 267.75
+        },
+        {
+          "x": 10040.625,
+          "y": 6113.625
+        },
+        {
+          "x": 267.75,
+          "y": 6113.625
+        }
+      ],
+      "adjacent": [
+        "nw.camerino",
+        "nw.scala",
+        "andito_n"
+      ],
+      "instance": "nw",
+      "component": "corner"
+    },
+    {
+      "id": "nw.camerino",
+      "label": "Camerino",
+      "uses": [
+        "office"
+      ],
+      "room_type": "StudyRoom",
+      "area_m2": 25.57,
+      "net_area_m2": 21.03,
+      "bbox": {
+        "x": 267.75,
+        "y": 6113.625,
+        "w": 5845.875,
+        "h": 4373.25
+      },
+      "floor_polygon": [
+        {
+          "x": 267.75,
+          "y": 6113.625
+        },
+        {
+          "x": 6113.625,
+          "y": 6113.625
+        },
+        {
+          "x": 6113.625,
+          "y": 10486.875
+        },
+        {
+          "x": 267.75,
+          "y": 10486.875
+        }
+      ],
+      "adjacent": [
+        "nw.stanza",
+        "nw.scala",
+        "andito_w"
+      ],
+      "instance": "nw",
+      "component": "corner"
+    },
+    {
+      "id": "nw.scala",
+      "label": "Scala",
+      "uses": [
+        "circulation"
+      ],
+      "room_type": "Entrance",
+      "area_m2": 7.19,
+      "net_area_m2": 4.17,
+      "bbox": {
+        "x": 6113.625,
+        "y": 6113.625,
+        "w": 3927,
+        "h": 4373.25
+      },
+      "floor_polygon": [
+        {
+          "x": 6113.625,
+          "y": 6113.625
+        },
+        {
+          "x": 10040.625,
+          "y": 6113.625
+        },
+        {
+          "x": 10040.625,
+          "y": 6481.323276368643
+        },
+        {
+          "x": 6355.0697571752735,
+          "y": 10486.875
+        },
+        {
+          "x": 6113.625,
+          "y": 10486.875
+        }
+      ],
+      "floor_arcs": [
+        {
+          "from": {
+            "x": 10040.625,
+            "y": 6481.323276368643
+          },
+          "to": {
+            "x": 6355.0697571752735,
+            "y": 10486.875
+          },
+          "center": {
+            "x": 11781.000000000002,
+            "y": 11781
+          },
+          "r": 5578.125,
+          "sweep": -1.0193656592294678
+        }
+      ],
+      "adjacent": [
+        "nw.stanza",
+        "nw.camerino",
+        "andito_n",
+        "andito_w",
+        "sala"
+      ],
+      "instance": "nw",
+      "component": "corner"
+    },
+    {
+      "id": "ne.stanza",
+      "label": "Stanza",
+      "uses": [
+        "bedroom"
+      ],
+      "room_type": "MasterRoom",
+      "area_m2": 57.13,
+      "net_area_m2": 49.71,
+      "bbox": {
+        "x": 13521.375,
+        "y": 267.75,
+        "w": 9772.875,
+        "h": 5845.875
+      },
+      "floor_polygon": [
+        {
+          "x": 13521.375,
+          "y": 267.75
+        },
+        {
+          "x": 23294.25,
+          "y": 267.75
+        },
+        {
+          "x": 23294.25,
+          "y": 6113.625
+        },
+        {
+          "x": 13521.375,
+          "y": 6113.625
+        }
+      ],
+      "adjacent": [
+        "ne.camerino",
+        "ne.scala",
+        "andito_n"
+      ],
+      "instance": "ne",
+      "component": "corner"
+    },
+    {
+      "id": "ne.camerino",
+      "label": "Camerino",
+      "uses": [
+        "office"
+      ],
+      "room_type": "StudyRoom",
+      "area_m2": 25.57,
+      "net_area_m2": 21.03,
+      "bbox": {
+        "x": 17448.375,
+        "y": 6113.625,
+        "w": 5845.875,
+        "h": 4373.25
+      },
+      "floor_polygon": [
+        {
+          "x": 17448.375,
+          "y": 6113.625
+        },
+        {
+          "x": 23294.25,
+          "y": 6113.625
+        },
+        {
+          "x": 23294.25,
+          "y": 10486.875
+        },
+        {
+          "x": 17448.375,
+          "y": 10486.875
+        }
+      ],
+      "adjacent": [
+        "ne.stanza",
+        "ne.scala",
+        "andito_e"
+      ],
+      "instance": "ne",
+      "component": "corner"
+    },
+    {
+      "id": "ne.scala",
+      "label": "Scala",
+      "uses": [
+        "circulation"
+      ],
+      "room_type": "Entrance",
+      "area_m2": 7.19,
+      "net_area_m2": 4.17,
+      "bbox": {
+        "x": 13521.375,
+        "y": 6113.625,
+        "w": 3927,
+        "h": 4373.25
+      },
+      "floor_polygon": [
+        {
+          "x": 17448.375,
+          "y": 6113.625
+        },
+        {
+          "x": 13521.375,
+          "y": 6113.625
+        },
+        {
+          "x": 13521.375,
+          "y": 6481.323276368643
+        },
+        {
+          "x": 17206.930242824725,
+          "y": 10486.875
+        },
+        {
+          "x": 17448.375,
+          "y": 10486.875
+        }
+      ],
+      "floor_arcs": [
+        {
+          "from": {
+            "x": 13521.375,
+            "y": 6481.323276368643
+          },
+          "to": {
+            "x": 17206.930242824725,
+            "y": 10486.875
+          },
+          "center": {
+            "x": 11780.999999999998,
+            "y": 11781
+          },
+          "r": 5578.125,
+          "sweep": 1.0193656592294678
+        }
+      ],
+      "adjacent": [
+        "ne.stanza",
+        "ne.camerino",
+        "andito_n",
+        "andito_e",
+        "sala"
+      ],
+      "instance": "ne",
+      "component": "corner"
+    },
+    {
+      "id": "sw.stanza",
+      "label": "Stanza",
+      "uses": [
+        "bedroom"
+      ],
+      "room_type": "MasterRoom",
+      "area_m2": 57.13,
+      "net_area_m2": 49.71,
+      "bbox": {
+        "x": 267.75,
+        "y": 17448.375,
+        "w": 9772.875,
+        "h": 5845.875
+      },
+      "floor_polygon": [
+        {
+          "x": 267.75,
+          "y": 17448.375
+        },
+        {
+          "x": 10040.625,
+          "y": 17448.375
+        },
+        {
+          "x": 10040.625,
+          "y": 23294.25
+        },
+        {
+          "x": 267.75,
+          "y": 23294.25
+        }
+      ],
+      "adjacent": [
+        "sw.camerino",
+        "sw.scala",
+        "andito_s"
+      ],
+      "instance": "sw",
+      "component": "corner"
+    },
+    {
+      "id": "sw.camerino",
+      "label": "Camerino",
+      "uses": [
+        "office"
+      ],
+      "room_type": "StudyRoom",
+      "area_m2": 25.57,
+      "net_area_m2": 21.03,
+      "bbox": {
+        "x": 267.75,
+        "y": 13075.125,
+        "w": 5845.875,
+        "h": 4373.25
+      },
+      "floor_polygon": [
+        {
+          "x": 267.75,
+          "y": 13075.125
+        },
+        {
+          "x": 6113.625,
+          "y": 13075.125
+        },
+        {
+          "x": 6113.625,
+          "y": 17448.375
+        },
+        {
+          "x": 267.75,
+          "y": 17448.375
+        }
+      ],
+      "adjacent": [
+        "sw.stanza",
+        "sw.scala",
+        "andito_w"
+      ],
+      "instance": "sw",
+      "component": "corner"
+    },
+    {
+      "id": "sw.scala",
+      "label": "Scala",
+      "uses": [
+        "circulation"
+      ],
+      "room_type": "Entrance",
+      "area_m2": 7.19,
+      "net_area_m2": 4.17,
+      "bbox": {
+        "x": 6113.625,
+        "y": 13075.125,
+        "w": 3927,
+        "h": 4373.25
+      },
+      "floor_polygon": [
+        {
+          "x": 6113.625,
+          "y": 17448.375
+        },
+        {
+          "x": 10040.625,
+          "y": 17448.375
+        },
+        {
+          "x": 10040.625,
+          "y": 17080.676723631357
+        },
+        {
+          "x": 6355.0697571752735,
+          "y": 13075.125
+        },
+        {
+          "x": 6113.625,
+          "y": 13075.125
+        }
+      ],
+      "floor_arcs": [
+        {
+          "from": {
+            "x": 10040.625,
+            "y": 17080.676723631357
+          },
+          "to": {
+            "x": 6355.0697571752735,
+            "y": 13075.125
+          },
+          "center": {
+            "x": 11781.000000000002,
+            "y": 11781
+          },
+          "r": 5578.125,
+          "sweep": 1.0193656592294678
+        }
+      ],
+      "adjacent": [
+        "sw.stanza",
+        "sw.camerino",
+        "andito_s",
+        "andito_w",
+        "sala"
+      ],
+      "instance": "sw",
+      "component": "corner"
+    },
+    {
+      "id": "se.stanza",
+      "label": "Stanza",
+      "uses": [
+        "bedroom"
+      ],
+      "room_type": "MasterRoom",
+      "area_m2": 57.13,
+      "net_area_m2": 49.71,
+      "bbox": {
+        "x": 13521.375,
+        "y": 17448.375,
+        "w": 9772.875,
+        "h": 5845.875
+      },
+      "floor_polygon": [
+        {
+          "x": 13521.375,
+          "y": 17448.375
+        },
+        {
+          "x": 23294.25,
+          "y": 17448.375
+        },
+        {
+          "x": 23294.25,
+          "y": 23294.25
+        },
+        {
+          "x": 13521.375,
+          "y": 23294.25
+        }
+      ],
+      "adjacent": [
+        "se.camerino",
+        "se.scala",
+        "andito_s"
+      ],
+      "instance": "se",
+      "component": "corner"
+    },
+    {
+      "id": "se.camerino",
+      "label": "Camerino",
+      "uses": [
+        "office"
+      ],
+      "room_type": "StudyRoom",
+      "area_m2": 25.57,
+      "net_area_m2": 21.03,
+      "bbox": {
+        "x": 17448.375,
+        "y": 13075.125,
+        "w": 5845.875,
+        "h": 4373.25
+      },
+      "floor_polygon": [
+        {
+          "x": 17448.375,
+          "y": 13075.125
+        },
+        {
+          "x": 23294.25,
+          "y": 13075.125
+        },
+        {
+          "x": 23294.25,
+          "y": 17448.375
+        },
+        {
+          "x": 17448.375,
+          "y": 17448.375
+        }
+      ],
+      "adjacent": [
+        "se.stanza",
+        "se.scala",
+        "andito_e"
+      ],
+      "instance": "se",
+      "component": "corner"
+    },
+    {
+      "id": "se.scala",
+      "label": "Scala",
+      "uses": [
+        "circulation"
+      ],
+      "room_type": "Entrance",
+      "area_m2": 7.19,
+      "net_area_m2": 4.17,
+      "bbox": {
+        "x": 13521.375,
+        "y": 13075.125,
+        "w": 3927,
+        "h": 4373.25
+      },
+      "floor_polygon": [
+        {
+          "x": 17448.375,
+          "y": 17448.375
+        },
+        {
+          "x": 13521.375,
+          "y": 17448.375
+        },
+        {
+          "x": 13521.375,
+          "y": 17080.676723631357
+        },
+        {
+          "x": 17206.930242824725,
+          "y": 13075.125
+        },
+        {
+          "x": 17448.375,
+          "y": 13075.125
+        }
+      ],
+      "floor_arcs": [
+        {
+          "from": {
+            "x": 13521.375,
+            "y": 17080.676723631357
+          },
+          "to": {
+            "x": 17206.930242824725,
+            "y": 13075.125
+          },
+          "center": {
+            "x": 11780.999999999998,
+            "y": 11781
+          },
+          "r": 5578.125,
+          "sweep": -1.0193656592294678
+        }
+      ],
+      "adjacent": [
+        "se.stanza",
+        "se.camerino",
+        "andito_s",
+        "andito_e",
+        "sala"
+      ],
+      "instance": "se",
+      "component": "corner"
+    },
+    {
+      "id": "andito_n",
+      "label": "Andito",
+      "uses": [
+        "hall",
+        "circulation"
+      ],
+      "room_type": "Entrance",
+      "area_m2": 20.98,
+      "net_area_m2": 16.72,
+      "bbox": {
+        "x": 10040.625,
+        "y": 267.75,
+        "w": 3480.75,
+        "h": 6213.573276368643
+      },
+      "floor_polygon": [
+        {
+          "x": 10040.625,
+          "y": 267.75
+        },
+        {
+          "x": 13521.375,
+          "y": 267.75
+        },
+        {
+          "x": 13521.375,
+          "y": 6481.323276368643
+        },
+        {
+          "x": 10040.625,
+          "y": 6481.323276368643
+        }
+      ],
+      "floor_arcs": [
+        {
+          "from": {
+            "x": 13521.375,
+            "y": 6481.323276368643
+          },
+          "to": {
+            "x": 10040.625,
+            "y": 6481.323276368643
+          },
+          "center": {
+            "x": 11781,
+            "y": 11781
+          },
+          "r": 5578.125,
+          "sweep": -0.6345947762242785
+        }
+      ],
+      "adjacent": [
+        "nw.stanza",
+        "nw.scala",
+        "ne.stanza",
+        "ne.scala",
+        "sala"
+      ]
+    },
+    {
+      "id": "andito_s",
+      "label": "Andito",
+      "uses": [
+        "hall",
+        "circulation"
+      ],
+      "room_type": "Entrance",
+      "area_m2": 20.98,
+      "net_area_m2": 16.72,
+      "bbox": {
+        "x": 10040.625,
+        "y": 17080.676723631357,
+        "w": 3480.75,
+        "h": 6213.573276368643
+      },
+      "floor_polygon": [
+        {
+          "x": 13521.375,
+          "y": 23294.25
+        },
+        {
+          "x": 10040.625,
+          "y": 23294.25
+        },
+        {
+          "x": 10040.625,
+          "y": 17080.676723631357
+        },
+        {
+          "x": 13521.375,
+          "y": 17080.676723631357
+        }
+      ],
+      "floor_arcs": [
+        {
+          "from": {
+            "x": 10040.625,
+            "y": 17080.676723631357
+          },
+          "to": {
+            "x": 13521.375,
+            "y": 17080.676723631357
+          },
+          "center": {
+            "x": 11781,
+            "y": 11781
+          },
+          "r": 5578.125,
+          "sweep": -0.6345947762242785
+        }
+      ],
+      "adjacent": [
+        "sw.stanza",
+        "sw.scala",
+        "se.stanza",
+        "se.scala",
+        "sala"
+      ]
+    },
+    {
+      "id": "andito_w",
+      "label": "Andito",
+      "uses": [
+        "hall",
+        "circulation"
+      ],
+      "room_type": "Entrance",
+      "area_m2": 15.49,
+      "net_area_m2": 11.73,
+      "bbox": {
+        "x": 267.75,
+        "y": 10486.875,
+        "w": 6087.3197571752735,
+        "h": 2588.25
+      },
+      "floor_polygon": [
+        {
+          "x": 267.75,
+          "y": 13075.125
+        },
+        {
+          "x": 267.75,
+          "y": 10486.875
+        },
+        {
+          "x": 6355.0697571752735,
+          "y": 10486.875
+        },
+        {
+          "x": 6355.0697571752735,
+          "y": 13075.125
+        }
+      ],
+      "floor_arcs": [
+        {
+          "from": {
+            "x": 6355.0697571752735,
+            "y": 10486.875
+          },
+          "to": {
+            "x": 6355.0697571752735,
+            "y": 13075.125
+          },
+          "center": {
+            "x": 11781,
+            "y": 11781
+          },
+          "r": 5578.125,
+          "sweep": -0.46826655890657876
+        }
+      ],
+      "adjacent": [
+        "nw.camerino",
+        "nw.scala",
+        "sw.camerino",
+        "sw.scala",
+        "sala"
+      ]
+    },
+    {
+      "id": "andito_e",
+      "label": "Andito",
+      "uses": [
+        "hall",
+        "circulation"
+      ],
+      "room_type": "Entrance",
+      "area_m2": 15.49,
+      "net_area_m2": 11.73,
+      "bbox": {
+        "x": 17206.930242824725,
+        "y": 10486.875,
+        "w": 6087.319757175275,
+        "h": 2588.25
+      },
+      "floor_polygon": [
+        {
+          "x": 23294.25,
+          "y": 10486.875
+        },
+        {
+          "x": 23294.25,
+          "y": 13075.125
+        },
+        {
+          "x": 17206.930242824725,
+          "y": 13075.125
+        },
+        {
+          "x": 17206.930242824725,
+          "y": 10486.875
+        }
+      ],
+      "floor_arcs": [
+        {
+          "from": {
+            "x": 17206.930242824725,
+            "y": 13075.125
+          },
+          "to": {
+            "x": 17206.930242824725,
+            "y": 10486.875
+          },
+          "center": {
+            "x": 11780.999999999998,
+            "y": 11781
+          },
+          "r": 5578.125,
+          "sweep": -0.46826655890657876
+        }
+      ],
+      "adjacent": [
+        "ne.camerino",
+        "ne.scala",
+        "se.camerino",
+        "se.scala",
+        "sala"
+      ]
+    },
+    {
+      "id": "sala",
+      "label": "Sala",
+      "uses": [
+        "hall"
+      ],
+      "room_type": "Entrance",
+      "area_m2": 97.75,
+      "net_area_m2": 90.05,
+      "bbox": {
+        "x": 6202.875,
+        "y": 6202.875,
+        "w": 11156.25,
+        "h": 11156.25
+      },
+      "floor_circle": {
+        "cx": 11781,
+        "cy": 11781,
+        "r": 5578.125
+      },
+      "floor_polygon": [],
+      "adjacent": [
+        "nw.scala",
+        "ne.scala",
+        "sw.scala",
+        "se.scala",
+        "andito_n",
+        "andito_s",
+        "andito_w",
+        "andito_e"
+      ]
+    }
+  ],
+  "doors": [
+    {
+      "id": "nw.d_stanza",
+      "instance": "nw",
+      "between": [
+        "nw.stanza",
+        "andito_n"
+      ],
+      "width": 1071
+    },
+    {
+      "id": "nw.d_inner",
+      "instance": "nw",
+      "between": [
+        "nw.stanza",
+        "nw.camerino"
+      ],
+      "width": 1071
+    },
+    {
+      "id": "nw.d_camerino",
+      "instance": "nw",
+      "between": [
+        "nw.camerino",
+        "andito_w"
+      ],
+      "width": 1071
+    },
+    {
+      "id": "nw.d_scala",
+      "instance": "nw",
+      "between": [
+        "nw.camerino",
+        "nw.scala"
+      ],
+      "width": 892.5
+    },
+    {
+      "id": "ne.d_stanza",
+      "instance": "ne",
+      "between": [
+        "ne.stanza",
+        "andito_n"
+      ],
+      "width": 1071
+    },
+    {
+      "id": "ne.d_inner",
+      "instance": "ne",
+      "between": [
+        "ne.stanza",
+        "ne.camerino"
+      ],
+      "width": 1071
+    },
+    {
+      "id": "ne.d_camerino",
+      "instance": "ne",
+      "between": [
+        "ne.camerino",
+        "andito_e"
+      ],
+      "width": 1071
+    },
+    {
+      "id": "ne.d_scala",
+      "instance": "ne",
+      "between": [
+        "ne.camerino",
+        "ne.scala"
+      ],
+      "width": 892.5
+    },
+    {
+      "id": "sw.d_stanza",
+      "instance": "sw",
+      "between": [
+        "sw.stanza",
+        "andito_s"
+      ],
+      "width": 1071
+    },
+    {
+      "id": "sw.d_inner",
+      "instance": "sw",
+      "between": [
+        "sw.stanza",
+        "sw.camerino"
+      ],
+      "width": 1071
+    },
+    {
+      "id": "sw.d_camerino",
+      "instance": "sw",
+      "between": [
+        "sw.camerino",
+        "andito_w"
+      ],
+      "width": 1071
+    },
+    {
+      "id": "sw.d_scala",
+      "instance": "sw",
+      "between": [
+        "sw.camerino",
+        "sw.scala"
+      ],
+      "width": 892.5
+    },
+    {
+      "id": "se.d_stanza",
+      "instance": "se",
+      "between": [
+        "se.stanza",
+        "andito_s"
+      ],
+      "width": 1071
+    },
+    {
+      "id": "se.d_inner",
+      "instance": "se",
+      "between": [
+        "se.stanza",
+        "se.camerino"
+      ],
+      "width": 1071
+    },
+    {
+      "id": "se.d_camerino",
+      "instance": "se",
+      "between": [
+        "se.camerino",
+        "andito_e"
+      ],
+      "width": 1071
+    },
+    {
+      "id": "se.d_scala",
+      "instance": "se",
+      "between": [
+        "se.camerino",
+        "se.scala"
+      ],
+      "width": 892.5
+    },
+    {
+      "id": "d_n",
+      "between": [
+        "exterior",
+        "andito_n"
+      ],
+      "width": 1606.5,
+      "kind": "double"
+    },
+    {
+      "id": "d_e",
+      "between": [
+        "exterior",
+        "andito_e"
+      ],
+      "width": 1606.5,
+      "kind": "double"
+    },
+    {
+      "id": "d_s",
+      "between": [
+        "exterior",
+        "andito_s"
+      ],
+      "width": 1606.5,
+      "kind": "double"
+    },
+    {
+      "id": "d_w",
+      "between": [
+        "exterior",
+        "andito_w"
+      ],
+      "width": 1606.5,
+      "kind": "double"
+    }
+  ],
+  "windows": [
+    {
+      "id": "window_1",
+      "room": "nw.stanza",
+      "width": 1428,
+      "facing": "N"
+    },
+    {
+      "id": "window_2",
+      "room": "nw.stanza",
+      "width": 1428,
+      "facing": "N"
+    },
+    {
+      "id": "window_3",
+      "room": "ne.stanza",
+      "width": 1428,
+      "facing": "N"
+    },
+    {
+      "id": "window_4",
+      "room": "ne.stanza",
+      "width": 1428,
+      "facing": "N"
+    },
+    {
+      "id": "window_5",
+      "room": "ne.stanza",
+      "width": 1428,
+      "facing": "E"
+    },
+    {
+      "id": "window_6",
+      "room": "ne.camerino",
+      "width": 1428,
+      "facing": "E"
+    },
+    {
+      "id": "window_7",
+      "room": "se.stanza",
+      "width": 1428,
+      "facing": "E"
+    },
+    {
+      "id": "window_8",
+      "room": "se.camerino",
+      "width": 1428,
+      "facing": "E"
+    },
+    {
+      "id": "window_9",
+      "room": "se.stanza",
+      "width": 1428,
+      "facing": "S"
+    },
+    {
+      "id": "window_10",
+      "room": "se.stanza",
+      "width": 1428,
+      "facing": "S"
+    },
+    {
+      "id": "window_11",
+      "room": "sw.stanza",
+      "width": 1428,
+      "facing": "S"
+    },
+    {
+      "id": "window_12",
+      "room": "sw.stanza",
+      "width": 1428,
+      "facing": "S"
+    },
+    {
+      "id": "window_13",
+      "room": "sw.stanza",
+      "width": 1428,
+      "facing": "W"
+    },
+    {
+      "id": "window_14",
+      "room": "sw.camerino",
+      "width": 1428,
+      "facing": "W"
+    },
+    {
+      "id": "window_15",
+      "room": "nw.stanza",
+      "width": 1428,
+      "facing": "W"
+    },
+    {
+      "id": "window_16",
+      "room": "nw.camerino",
+      "width": 1428,
+      "facing": "W"
+    }
+  ],
+  "openings": [
+    {
+      "id": "o_n",
+      "between": [
+        "andito_n",
+        "sala"
+      ],
+      "width": 2499
+    },
+    {
+      "id": "o_s",
+      "between": [
+        "andito_s",
+        "sala"
+      ],
+      "width": 2499
+    },
+    {
+      "id": "o_w",
+      "between": [
+        "andito_w",
+        "sala"
+      ],
+      "width": 1606.5
+    },
+    {
+      "id": "o_e",
+      "between": [
+        "andito_e",
+        "sala"
+      ],
+      "width": 1606.5
+    },
+    {
+      "id": "south.o_arch_w",
+      "between": [
+        "exterior"
+      ],
+      "width": 1785
+    },
+    {
+      "id": "south.o_arch_e",
+      "between": [
+        "exterior"
+      ],
+      "width": 1785
+    },
+    {
+      "id": "west.o_arch_w",
+      "between": [
+        "exterior"
+      ],
+      "width": 1785
+    },
+    {
+      "id": "west.o_arch_e",
+      "between": [
+        "exterior"
+      ],
+      "width": 1785
+    },
+    {
+      "id": "north.o_arch_w",
+      "between": [
+        "exterior"
+      ],
+      "width": 1785
+    },
+    {
+      "id": "north.o_arch_e",
+      "between": [
+        "exterior"
+      ],
+      "width": 1785
+    },
+    {
+      "id": "east.o_arch_w",
+      "between": [
+        "exterior"
+      ],
+      "width": 1785
+    },
+    {
+      "id": "east.o_arch_e",
+      "between": [
+        "exterior"
+      ],
+      "width": 1785
+    }
+  ],
+  "furniture": [
+    {
+      "id": "nw.fireplace_1",
+      "category": "fireplace",
+      "room": "nw.stanza",
+      "instance": "nw",
+      "component": "corner"
+    },
+    {
+      "id": "nw.double_bed_2",
+      "category": "double_bed",
+      "room": "nw.stanza",
+      "rotate": 180,
+      "instance": "nw",
+      "component": "corner",
+      "relation": "against stanza.bottom offset 7407.75"
+    },
+    {
+      "id": "nw.desk_3",
+      "category": "desk",
+      "room": "nw.camerino",
+      "rotate": 270,
+      "instance": "nw",
+      "component": "corner",
+      "relation": "against camerino.left offset 2097.375"
+    },
+    {
+      "id": "nw.chair_4",
+      "category": "chair",
+      "room": "nw.camerino",
+      "rotate": 90,
+      "instance": "nw",
+      "component": "corner"
+    },
+    {
+      "id": "nw.bookshelf_5",
+      "category": "bookshelf",
+      "room": "nw.camerino",
+      "rotate": 180,
+      "instance": "nw",
+      "component": "corner",
+      "relation": "against camerino.bottom offset 1338.75"
+    },
+    {
+      "id": "ne.fireplace_1",
+      "category": "fireplace",
+      "room": "ne.stanza",
+      "instance": "ne",
+      "component": "corner"
+    },
+    {
+      "id": "ne.double_bed_2",
+      "category": "double_bed",
+      "room": "ne.stanza",
+      "rotate": 180,
+      "instance": "ne",
+      "component": "corner",
+      "relation": "against stanza.bottom offset 7407.75"
+    },
+    {
+      "id": "ne.desk_3",
+      "category": "desk",
+      "room": "ne.camerino",
+      "rotate": 90,
+      "instance": "ne",
+      "component": "corner",
+      "relation": "against camerino.left offset 2097.375"
+    },
+    {
+      "id": "ne.chair_4",
+      "category": "chair",
+      "room": "ne.camerino",
+      "rotate": 270,
+      "instance": "ne",
+      "component": "corner"
+    },
+    {
+      "id": "ne.bookshelf_5",
+      "category": "bookshelf",
+      "room": "ne.camerino",
+      "rotate": 180,
+      "instance": "ne",
+      "component": "corner",
+      "relation": "against camerino.bottom offset 1338.75"
+    },
+    {
+      "id": "sw.fireplace_1",
+      "category": "fireplace",
+      "room": "sw.stanza",
+      "rotate": 180,
+      "instance": "sw",
+      "component": "corner"
+    },
+    {
+      "id": "sw.double_bed_2",
+      "category": "double_bed",
+      "room": "sw.stanza",
+      "instance": "sw",
+      "component": "corner",
+      "relation": "against stanza.bottom offset 7407.75"
+    },
+    {
+      "id": "sw.desk_3",
+      "category": "desk",
+      "room": "sw.camerino",
+      "rotate": 270,
+      "instance": "sw",
+      "component": "corner",
+      "relation": "against camerino.left offset 2097.375"
+    },
+    {
+      "id": "sw.chair_4",
+      "category": "chair",
+      "room": "sw.camerino",
+      "rotate": 90,
+      "instance": "sw",
+      "component": "corner"
+    },
+    {
+      "id": "sw.bookshelf_5",
+      "category": "bookshelf",
+      "room": "sw.camerino",
+      "instance": "sw",
+      "component": "corner",
+      "relation": "against camerino.bottom offset 1338.75"
+    },
+    {
+      "id": "se.fireplace_1",
+      "category": "fireplace",
+      "room": "se.stanza",
+      "rotate": 180,
+      "instance": "se",
+      "component": "corner"
+    },
+    {
+      "id": "se.double_bed_2",
+      "category": "double_bed",
+      "room": "se.stanza",
+      "instance": "se",
+      "component": "corner",
+      "relation": "against stanza.bottom offset 7407.75"
+    },
+    {
+      "id": "se.desk_3",
+      "category": "desk",
+      "room": "se.camerino",
+      "rotate": 90,
+      "instance": "se",
+      "component": "corner",
+      "relation": "against camerino.left offset 2097.375"
+    },
+    {
+      "id": "se.chair_4",
+      "category": "chair",
+      "room": "se.camerino",
+      "rotate": 270,
+      "instance": "se",
+      "component": "corner"
+    },
+    {
+      "id": "se.bookshelf_5",
+      "category": "bookshelf",
+      "room": "se.camerino",
+      "instance": "se",
+      "component": "corner",
+      "relation": "against camerino.bottom offset 1338.75"
+    }
+  ],
+  "verticals": [
+    {
+      "id": "nw.st",
+      "kind": "stair",
+      "dir": "up",
+      "room": "nw.scala",
+      "bbox": {
+        "x": 6336.75,
+        "y": 6336.75,
+        "w": 1338.75,
+        "h": 2052.75
+      },
+      "flight_width": 714,
+      "flights": [
+        {
+          "bbox": {
+            "x": 6336.75,
+            "y": 7050.75,
+            "w": 714,
+            "h": 1338.75
+          },
+          "run_mm": 1338.75,
+          "entry": "bottom"
+        },
+        {
+          "bbox": {
+            "x": 7050.75,
+            "y": 6336.75,
+            "w": 624.75,
+            "h": 714
+          },
+          "run_mm": 624.75,
+          "entry": "left"
+        }
+      ],
+      "landings": [
+        {
+          "bbox": {
+            "x": 6336.75,
+            "y": 6336.75,
+            "w": 714,
+            "h": 714
+          },
+          "turn": "right",
+          "winders": 4
+        }
+      ],
+      "turn": "right"
+    },
+    {
+      "id": "ne.st",
+      "kind": "stair",
+      "dir": "up",
+      "room": "ne.scala",
+      "bbox": {
+        "x": 15886.5,
+        "y": 6336.75,
+        "w": 1338.75,
+        "h": 2052.75
+      },
+      "flight_width": 714,
+      "flights": [
+        {
+          "bbox": {
+            "x": 16511.25,
+            "y": 7050.75,
+            "w": 714,
+            "h": 1338.75
+          },
+          "run_mm": 1338.75,
+          "entry": "bottom"
+        },
+        {
+          "bbox": {
+            "x": 15886.5,
+            "y": 6336.75,
+            "w": 624.75,
+            "h": 714
+          },
+          "run_mm": 624.75,
+          "entry": "right"
+        }
+      ],
+      "landings": [
+        {
+          "bbox": {
+            "x": 16511.25,
+            "y": 6336.75,
+            "w": 714,
+            "h": 714
+          },
+          "turn": "left",
+          "winders": 4
+        }
+      ],
+      "turn": "left"
+    },
+    {
+      "id": "sw.st",
+      "kind": "stair",
+      "dir": "up",
+      "room": "sw.scala",
+      "bbox": {
+        "x": 6336.75,
+        "y": 15172.5,
+        "w": 1338.75,
+        "h": 2052.75
+      },
+      "flight_width": 714,
+      "flights": [
+        {
+          "bbox": {
+            "x": 6336.75,
+            "y": 15172.5,
+            "w": 714,
+            "h": 1338.75
+          },
+          "run_mm": 1338.75,
+          "entry": "top"
+        },
+        {
+          "bbox": {
+            "x": 7050.75,
+            "y": 16511.25,
+            "w": 624.75,
+            "h": 714
+          },
+          "run_mm": 624.75,
+          "entry": "left"
+        }
+      ],
+      "landings": [
+        {
+          "bbox": {
+            "x": 6336.75,
+            "y": 16511.25,
+            "w": 714,
+            "h": 714
+          },
+          "turn": "left",
+          "winders": 4
+        }
+      ],
+      "turn": "left"
+    },
+    {
+      "id": "se.st",
+      "kind": "stair",
+      "dir": "up",
+      "room": "se.scala",
+      "bbox": {
+        "x": 15886.5,
+        "y": 15172.5,
+        "w": 1338.75,
+        "h": 2052.75
+      },
+      "flight_width": 714,
+      "flights": [
+        {
+          "bbox": {
+            "x": 16511.25,
+            "y": 15172.5,
+            "w": 714,
+            "h": 1338.75
+          },
+          "run_mm": 1338.75,
+          "entry": "top"
+        },
+        {
+          "bbox": {
+            "x": 15886.5,
+            "y": 16511.25,
+            "w": 624.75,
+            "h": 714
+          },
+          "run_mm": 624.75,
+          "entry": "right"
+        }
+      ],
+      "landings": [
+        {
+          "bbox": {
+            "x": 16511.25,
+            "y": 16511.25,
+            "w": 714,
+            "h": 714
+          },
+          "turn": "right",
+          "winders": 4
+        }
+      ],
+      "turn": "right"
+    },
+    {
+      "id": "south.steps_w",
+      "kind": "stair",
+      "dir": "down",
+      "room": null,
+      "bbox": {
+        "x": 6426,
+        "y": 28560,
+        "w": 3570,
+        "h": 4998
+      },
+      "flight_width": 3570
+    },
+    {
+      "id": "south.steps_c",
+      "kind": "stair",
+      "dir": "down",
+      "room": null,
+      "bbox": {
+        "x": 9996,
+        "y": 28560,
+        "w": 3570,
+        "h": 4998
+      },
+      "flight_width": 3570
+    },
+    {
+      "id": "south.steps_e",
+      "kind": "stair",
+      "dir": "down",
+      "room": null,
+      "bbox": {
+        "x": 13566,
+        "y": 28560,
+        "w": 3570,
+        "h": 4998
+      },
+      "flight_width": 3570
+    },
+    {
+      "id": "west.steps_w",
+      "kind": "stair",
+      "dir": "down",
+      "room": null,
+      "bbox": {
+        "x": -9996,
+        "y": 6426,
+        "w": 4998,
+        "h": 3570
+      },
+      "flight_width": 3570
+    },
+    {
+      "id": "west.steps_c",
+      "kind": "stair",
+      "dir": "down",
+      "room": null,
+      "bbox": {
+        "x": -9996,
+        "y": 9996,
+        "w": 4998,
+        "h": 3570
+      },
+      "flight_width": 3570
+    },
+    {
+      "id": "west.steps_e",
+      "kind": "stair",
+      "dir": "down",
+      "room": null,
+      "bbox": {
+        "x": -9996,
+        "y": 13566,
+        "w": 4998,
+        "h": 3570
+      },
+      "flight_width": 3570
+    },
+    {
+      "id": "north.steps_w",
+      "kind": "stair",
+      "dir": "down",
+      "room": null,
+      "bbox": {
+        "x": 13566,
+        "y": -9996,
+        "w": 3570,
+        "h": 4998
+      },
+      "flight_width": 3570
+    },
+    {
+      "id": "north.steps_c",
+      "kind": "stair",
+      "dir": "down",
+      "room": null,
+      "bbox": {
+        "x": 9996,
+        "y": -9996,
+        "w": 3570,
+        "h": 4998
+      },
+      "flight_width": 3570
+    },
+    {
+      "id": "north.steps_e",
+      "kind": "stair",
+      "dir": "down",
+      "room": null,
+      "bbox": {
+        "x": 6426,
+        "y": -9996,
+        "w": 3570,
+        "h": 4998
+      },
+      "flight_width": 3570
+    },
+    {
+      "id": "east.steps_w",
+      "kind": "stair",
+      "dir": "down",
+      "room": null,
+      "bbox": {
+        "x": 28560,
+        "y": 13566,
+        "w": 4998,
+        "h": 3570
+      },
+      "flight_width": 3570
+    },
+    {
+      "id": "east.steps_c",
+      "kind": "stair",
+      "dir": "down",
+      "room": null,
+      "bbox": {
+        "x": 28560,
+        "y": 9996,
+        "w": 4998,
+        "h": 3570
+      },
+      "flight_width": 3570
+    },
+    {
+      "id": "east.steps_e",
+      "kind": "stair",
+      "dir": "down",
+      "room": null,
+      "bbox": {
+        "x": 28560,
+        "y": 6426,
+        "w": 4998,
+        "h": 3570
+      },
+      "flight_width": 3570
+    }
+  ],
+  "outdoor": [
+    {
+      "id": "south.loggia",
+      "kind": "patio",
+      "label": "Loggia",
+      "area_m2": 53.53,
+      "bbox": {
+        "x": 6426,
+        "y": 23562,
+        "w": 10710,
+        "h": 4998
+      }
+    },
+    {
+      "id": "west.loggia",
+      "kind": "patio",
+      "label": "Loggia",
+      "area_m2": 53.53,
+      "bbox": {
+        "x": -4998,
+        "y": 6426,
+        "w": 4998,
+        "h": 10710
+      }
+    },
+    {
+      "id": "north.loggia",
+      "kind": "patio",
+      "label": "Loggia",
+      "area_m2": 53.53,
+      "bbox": {
+        "x": 6426,
+        "y": -4998,
+        "w": 10710,
+        "h": 4998
+      }
+    },
+    {
+      "id": "east.loggia",
+      "kind": "patio",
+      "label": "Loggia",
+      "area_m2": 53.53,
+      "bbox": {
+        "x": 23562,
+        "y": 6426,
+        "w": 4998,
+        "h": 10710
+      }
+    }
+  ],
+  "access": {
+    "entrances": [
+      "d_n",
+      "d_e",
+      "d_s",
+      "d_w"
+    ],
+    "hasEntrance": true,
+    "edges": [
+      {
+        "doorId": "nw.d_stanza",
+        "kind": "door",
+        "between": [
+          "nw.stanza",
+          "andito_n"
+        ],
+        "nominalWidth": 1071,
+        "estimatedClearWidth": 1011,
+        "hostCategory": "partition",
+        "hostWallId": "nw.w_andito_n",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "nw.d_inner",
+        "kind": "door",
+        "between": [
+          "nw.stanza",
+          "nw.camerino"
+        ],
+        "nominalWidth": 1071,
+        "estimatedClearWidth": 1011,
+        "hostCategory": "partition",
+        "hostWallId": "nw.w_stanza",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "nw.d_camerino",
+        "kind": "door",
+        "between": [
+          "nw.camerino",
+          "andito_w"
+        ],
+        "nominalWidth": 1071,
+        "estimatedClearWidth": 1011,
+        "hostCategory": "partition",
+        "hostWallId": "nw.w_andito_w",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "nw.d_scala",
+        "kind": "door",
+        "between": [
+          "nw.camerino",
+          "nw.scala"
+        ],
+        "nominalWidth": 892.5,
+        "estimatedClearWidth": 832.5,
+        "hostCategory": "partition",
+        "hostWallId": "nw.w_camerino",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "ne.d_stanza",
+        "kind": "door",
+        "between": [
+          "ne.stanza",
+          "andito_n"
+        ],
+        "nominalWidth": 1071,
+        "estimatedClearWidth": 1011,
+        "hostCategory": "partition",
+        "hostWallId": "ne.w_andito_n",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "ne.d_inner",
+        "kind": "door",
+        "between": [
+          "ne.stanza",
+          "ne.camerino"
+        ],
+        "nominalWidth": 1071,
+        "estimatedClearWidth": 1011,
+        "hostCategory": "partition",
+        "hostWallId": "ne.w_stanza",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "ne.d_camerino",
+        "kind": "door",
+        "between": [
+          "ne.camerino",
+          "andito_e"
+        ],
+        "nominalWidth": 1071,
+        "estimatedClearWidth": 1011,
+        "hostCategory": "partition",
+        "hostWallId": "ne.w_andito_w",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "ne.d_scala",
+        "kind": "door",
+        "between": [
+          "ne.camerino",
+          "ne.scala"
+        ],
+        "nominalWidth": 892.5,
+        "estimatedClearWidth": 832.5,
+        "hostCategory": "partition",
+        "hostWallId": "ne.w_camerino",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "sw.d_stanza",
+        "kind": "door",
+        "between": [
+          "sw.stanza",
+          "andito_s"
+        ],
+        "nominalWidth": 1071,
+        "estimatedClearWidth": 1011,
+        "hostCategory": "partition",
+        "hostWallId": "sw.w_andito_n",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "sw.d_inner",
+        "kind": "door",
+        "between": [
+          "sw.stanza",
+          "sw.camerino"
+        ],
+        "nominalWidth": 1071,
+        "estimatedClearWidth": 1011,
+        "hostCategory": "partition",
+        "hostWallId": "sw.w_stanza",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "sw.d_camerino",
+        "kind": "door",
+        "between": [
+          "sw.camerino",
+          "andito_w"
+        ],
+        "nominalWidth": 1071,
+        "estimatedClearWidth": 1011,
+        "hostCategory": "partition",
+        "hostWallId": "sw.w_andito_w",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "sw.d_scala",
+        "kind": "door",
+        "between": [
+          "sw.camerino",
+          "sw.scala"
+        ],
+        "nominalWidth": 892.5,
+        "estimatedClearWidth": 832.5,
+        "hostCategory": "partition",
+        "hostWallId": "sw.w_camerino",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "se.d_stanza",
+        "kind": "door",
+        "between": [
+          "se.stanza",
+          "andito_s"
+        ],
+        "nominalWidth": 1071,
+        "estimatedClearWidth": 1011,
+        "hostCategory": "partition",
+        "hostWallId": "se.w_andito_n",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "se.d_inner",
+        "kind": "door",
+        "between": [
+          "se.stanza",
+          "se.camerino"
+        ],
+        "nominalWidth": 1071,
+        "estimatedClearWidth": 1011,
+        "hostCategory": "partition",
+        "hostWallId": "se.w_stanza",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "se.d_camerino",
+        "kind": "door",
+        "between": [
+          "se.camerino",
+          "andito_e"
+        ],
+        "nominalWidth": 1071,
+        "estimatedClearWidth": 1011,
+        "hostCategory": "partition",
+        "hostWallId": "se.w_andito_w",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "se.d_scala",
+        "kind": "door",
+        "between": [
+          "se.camerino",
+          "se.scala"
+        ],
+        "nominalWidth": 892.5,
+        "estimatedClearWidth": 832.5,
+        "hostCategory": "partition",
+        "hostWallId": "se.w_camerino",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_n",
+        "kind": "door",
+        "between": [
+          "exterior",
+          "andito_n"
+        ],
+        "nominalWidth": 1606.5,
+        "estimatedClearWidth": 743.25,
+        "hostCategory": "exterior",
+        "hostWallId": "shell",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_e",
+        "kind": "door",
+        "between": [
+          "exterior",
+          "andito_e"
+        ],
+        "nominalWidth": 1606.5,
+        "estimatedClearWidth": 743.25,
+        "hostCategory": "exterior",
+        "hostWallId": "shell",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_s",
+        "kind": "door",
+        "between": [
+          "exterior",
+          "andito_s"
+        ],
+        "nominalWidth": 1606.5,
+        "estimatedClearWidth": 743.25,
+        "hostCategory": "exterior",
+        "hostWallId": "shell",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "d_w",
+        "kind": "door",
+        "between": [
+          "exterior",
+          "andito_w"
+        ],
+        "nominalWidth": 1606.5,
+        "estimatedClearWidth": 743.25,
+        "hostCategory": "exterior",
+        "hostWallId": "shell",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "o_n",
+        "kind": "opening",
+        "between": [
+          "andito_n",
+          "sala"
+        ],
+        "nominalWidth": 2499,
+        "estimatedClearWidth": 2499,
+        "hostCategory": "partition",
+        "hostWallId": "mouth_n",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "o_s",
+        "kind": "opening",
+        "between": [
+          "andito_s",
+          "sala"
+        ],
+        "nominalWidth": 2499,
+        "estimatedClearWidth": 2499,
+        "hostCategory": "partition",
+        "hostWallId": "mouth_s",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "o_w",
+        "kind": "opening",
+        "between": [
+          "andito_w",
+          "sala"
+        ],
+        "nominalWidth": 1606.5,
+        "estimatedClearWidth": 1606.5,
+        "hostCategory": "partition",
+        "hostWallId": "mouth_w",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "o_e",
+        "kind": "opening",
+        "between": [
+          "andito_e",
+          "sala"
+        ],
+        "nominalWidth": 1606.5,
+        "estimatedClearWidth": 1606.5,
+        "hostCategory": "partition",
+        "hostWallId": "mouth_e",
+        "exterior": false,
+        "ambiguous": false
+      },
+      {
+        "doorId": "south.o_arch_w",
+        "kind": "opening",
+        "between": [
+          "exterior",
+          ""
+        ],
+        "nominalWidth": 1785,
+        "estimatedClearWidth": 1785,
+        "hostCategory": "exterior",
+        "hostWallId": "south.w_side_w",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "south.o_arch_e",
+        "kind": "opening",
+        "between": [
+          "exterior",
+          ""
+        ],
+        "nominalWidth": 1785,
+        "estimatedClearWidth": 1785,
+        "hostCategory": "exterior",
+        "hostWallId": "south.w_side_e",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "west.o_arch_w",
+        "kind": "opening",
+        "between": [
+          "exterior",
+          ""
+        ],
+        "nominalWidth": 1785,
+        "estimatedClearWidth": 1785,
+        "hostCategory": "exterior",
+        "hostWallId": "west.w_side_w",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "west.o_arch_e",
+        "kind": "opening",
+        "between": [
+          "exterior",
+          ""
+        ],
+        "nominalWidth": 1785,
+        "estimatedClearWidth": 1785,
+        "hostCategory": "exterior",
+        "hostWallId": "west.w_side_e",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "north.o_arch_w",
+        "kind": "opening",
+        "between": [
+          "exterior",
+          ""
+        ],
+        "nominalWidth": 1785,
+        "estimatedClearWidth": 1785,
+        "hostCategory": "exterior",
+        "hostWallId": "north.w_side_w",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "north.o_arch_e",
+        "kind": "opening",
+        "between": [
+          "exterior",
+          ""
+        ],
+        "nominalWidth": 1785,
+        "estimatedClearWidth": 1785,
+        "hostCategory": "exterior",
+        "hostWallId": "north.w_side_e",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "east.o_arch_w",
+        "kind": "opening",
+        "between": [
+          "exterior",
+          ""
+        ],
+        "nominalWidth": 1785,
+        "estimatedClearWidth": 1785,
+        "hostCategory": "exterior",
+        "hostWallId": "east.w_side_w",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "east.o_arch_e",
+        "kind": "opening",
+        "between": [
+          "exterior",
+          ""
+        ],
+        "nominalWidth": 1785,
+        "estimatedClearWidth": 1785,
+        "hostCategory": "exterior",
+        "hostWallId": "east.w_side_e",
+        "exterior": true,
+        "ambiguous": false
+      }
+    ],
+    "rooms": [
+      {
+        "id": "nw.stanza",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 743.25
+      },
+      {
+        "id": "nw.camerino",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 743.25
+      },
+      {
+        "id": "nw.scala",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 743.25
+      },
+      {
+        "id": "ne.stanza",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 743.25
+      },
+      {
+        "id": "ne.camerino",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 743.25
+      },
+      {
+        "id": "ne.scala",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 743.25
+      },
+      {
+        "id": "sw.stanza",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 743.25
+      },
+      {
+        "id": "sw.camerino",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 743.25
+      },
+      {
+        "id": "sw.scala",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 743.25
+      },
+      {
+        "id": "se.stanza",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 743.25
+      },
+      {
+        "id": "se.camerino",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 743.25
+      },
+      {
+        "id": "se.scala",
+        "depthFromEntrance": 3,
+        "reachable": true,
+        "bottleneckClearWidth": 743.25
+      },
+      {
+        "id": "andito_n",
+        "depthFromEntrance": 1,
+        "reachable": true,
+        "bottleneckClearWidth": 743.25
+      },
+      {
+        "id": "andito_s",
+        "depthFromEntrance": 1,
+        "reachable": true,
+        "bottleneckClearWidth": 743.25
+      },
+      {
+        "id": "andito_w",
+        "depthFromEntrance": 1,
+        "reachable": true,
+        "bottleneckClearWidth": 743.25
+      },
+      {
+        "id": "andito_e",
+        "depthFromEntrance": 1,
+        "reachable": true,
+        "bottleneckClearWidth": 743.25
+      },
+      {
+        "id": "sala",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 743.25
+      }
+    ],
+    "mainEntrance": {
+      "door": null,
+      "basis": "tie",
+      "candidates": [
+        "d_n",
+        "d_e",
+        "d_s",
+        "d_w"
+      ]
+    }
+  },
+  "circulation": {
+    "entranceId": "d_n",
+    "cellSizeMm": 100,
+    "bodyRadiusMm": 300,
+    "rooms": [
+      {
+        "roomId": "nw.stanza",
+        "walkDistanceMm": 9300,
+        "bottleneckClearWidthMm": 743,
+        "detourRatio": 1.29,
+        "entranceId": "d_n"
+      },
+      {
+        "roomId": "nw.camerino",
+        "walkDistanceMm": 6100,
+        "bottleneckClearWidthMm": 743,
+        "detourRatio": 1.4,
+        "entranceId": "d_w"
+      },
+      {
+        "roomId": "nw.scala",
+        "walkDistanceMm": 9800,
+        "bottleneckClearWidthMm": 743,
+        "detourRatio": 1.35,
+        "entranceId": "d_w"
+      },
+      {
+        "roomId": "ne.stanza",
+        "walkDistanceMm": 9200,
+        "bottleneckClearWidthMm": 743,
+        "detourRatio": 1.3,
+        "entranceId": "d_n"
+      },
+      {
+        "roomId": "ne.camerino",
+        "walkDistanceMm": 6100,
+        "bottleneckClearWidthMm": 743,
+        "detourRatio": 1.4,
+        "entranceId": "d_e"
+      },
+      {
+        "roomId": "ne.scala",
+        "walkDistanceMm": 9900,
+        "bottleneckClearWidthMm": 743,
+        "detourRatio": 1.35,
+        "entranceId": "d_e"
+      },
+      {
+        "roomId": "sw.stanza",
+        "walkDistanceMm": 9300,
+        "bottleneckClearWidthMm": 743,
+        "detourRatio": 1.29,
+        "entranceId": "d_s"
+      },
+      {
+        "roomId": "sw.camerino",
+        "walkDistanceMm": 6000,
+        "bottleneckClearWidthMm": 743,
+        "detourRatio": 1.4,
+        "entranceId": "d_w"
+      },
+      {
+        "roomId": "sw.scala",
+        "walkDistanceMm": 9700,
+        "bottleneckClearWidthMm": 743,
+        "detourRatio": 1.35,
+        "entranceId": "d_w"
+      },
+      {
+        "roomId": "se.stanza",
+        "walkDistanceMm": 9200,
+        "bottleneckClearWidthMm": 743,
+        "detourRatio": 1.3,
+        "entranceId": "d_s"
+      },
+      {
+        "roomId": "se.camerino",
+        "walkDistanceMm": 6000,
+        "bottleneckClearWidthMm": 743,
+        "detourRatio": 1.4,
+        "entranceId": "d_e"
+      },
+      {
+        "roomId": "se.scala",
+        "walkDistanceMm": 9700,
+        "bottleneckClearWidthMm": 743,
+        "detourRatio": 1.35,
+        "entranceId": "d_e"
+      },
+      {
+        "roomId": "andito_n",
+        "walkDistanceMm": 2700,
+        "bottleneckClearWidthMm": 743,
+        "detourRatio": 1,
+        "entranceId": "d_n"
+      },
+      {
+        "roomId": "andito_s",
+        "walkDistanceMm": 2700,
+        "bottleneckClearWidthMm": 743,
+        "detourRatio": 1,
+        "entranceId": "d_s"
+      },
+      {
+        "roomId": "andito_w",
+        "walkDistanceMm": 2600,
+        "bottleneckClearWidthMm": 743,
+        "detourRatio": 1,
+        "entranceId": "d_w"
+      },
+      {
+        "roomId": "andito_e",
+        "walkDistanceMm": 2700,
+        "bottleneckClearWidthMm": 743,
+        "detourRatio": 1,
+        "entranceId": "d_e"
+      },
+      {
+        "roomId": "sala",
+        "walkDistanceMm": 11200,
+        "bottleneckClearWidthMm": 743,
+        "detourRatio": 1,
+        "entranceId": "d_n"
+      }
+    ],
+    "routes": []
+  },
+  "totals": {
+    "rooms": 17,
+    "doors": 20,
+    "windows": 16,
+    "floor_area_m2": 530.25,
+    "gross_internal_area_m2": 505.85,
+    "gross_internal_area_all_levels_m2": 505.85,
+    "net_floor_area_m2": 446.59,
+    "outdoor_area_m2": 214.12
+  },
+  "input_graph": {
+    "nw.stanza": [
+      "nw.camerino",
+      "andito_n"
+    ],
+    "nw.camerino": [
+      "nw.stanza",
+      "nw.scala",
+      "andito_w"
+    ],
+    "nw.scala": [
+      "nw.camerino"
+    ],
+    "ne.stanza": [
+      "ne.camerino",
+      "andito_n"
+    ],
+    "ne.camerino": [
+      "ne.stanza",
+      "ne.scala",
+      "andito_e"
+    ],
+    "ne.scala": [
+      "ne.camerino"
+    ],
+    "sw.stanza": [
+      "sw.camerino",
+      "andito_s"
+    ],
+    "sw.camerino": [
+      "sw.stanza",
+      "sw.scala",
+      "andito_w"
+    ],
+    "sw.scala": [
+      "sw.camerino"
+    ],
+    "se.stanza": [
+      "se.camerino",
+      "andito_s"
+    ],
+    "se.camerino": [
+      "se.stanza",
+      "se.scala",
+      "andito_e"
+    ],
+    "se.scala": [
+      "se.camerino"
+    ],
+    "andito_n": [
+      "nw.stanza",
+      "ne.stanza",
+      "sala"
+    ],
+    "andito_s": [
+      "sw.stanza",
+      "se.stanza",
+      "sala"
+    ],
+    "andito_w": [
+      "nw.camerino",
+      "sw.camerino",
+      "sala"
+    ],
+    "andito_e": [
+      "ne.camerino",
+      "se.camerino",
+      "sala"
+    ],
+    "sala": [
+      "andito_n",
+      "andito_s",
+      "andito_w",
+      "andito_e"
+    ]
+  },
+  "freedom": {
+    "rooms": {
+      "total": 17,
+      "absolute": 17,
+      "relational": 0,
+      "strip": 0
+    },
+    "openings": {
+      "total": 48,
+      "attached": 48,
+      "absolute": 0
+    },
+    "furniture": {
+      "total": 20,
+      "anchored": 0,
+      "againstWall": 0,
+      "absolute": 8,
+      "relational": 12
+    },
+    "elements": [
+      {
+        "id": "nw.stanza",
+        "kind": "room",
+        "placement": "absolute",
+        "instance": "nw"
+      },
+      {
+        "id": "nw.camerino",
+        "kind": "room",
+        "placement": "absolute",
+        "instance": "nw"
+      },
+      {
+        "id": "nw.scala",
+        "kind": "room",
+        "placement": "absolute",
+        "instance": "nw"
+      },
+      {
+        "id": "ne.stanza",
+        "kind": "room",
+        "placement": "absolute",
+        "instance": "ne"
+      },
+      {
+        "id": "ne.camerino",
+        "kind": "room",
+        "placement": "absolute",
+        "instance": "ne"
+      },
+      {
+        "id": "ne.scala",
+        "kind": "room",
+        "placement": "absolute",
+        "instance": "ne"
+      },
+      {
+        "id": "sw.stanza",
+        "kind": "room",
+        "placement": "absolute",
+        "instance": "sw"
+      },
+      {
+        "id": "sw.camerino",
+        "kind": "room",
+        "placement": "absolute",
+        "instance": "sw"
+      },
+      {
+        "id": "sw.scala",
+        "kind": "room",
+        "placement": "absolute",
+        "instance": "sw"
+      },
+      {
+        "id": "se.stanza",
+        "kind": "room",
+        "placement": "absolute",
+        "instance": "se"
+      },
+      {
+        "id": "se.camerino",
+        "kind": "room",
+        "placement": "absolute",
+        "instance": "se"
+      },
+      {
+        "id": "se.scala",
+        "kind": "room",
+        "placement": "absolute",
+        "instance": "se"
+      },
+      {
+        "id": "andito_n",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "andito_s",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "andito_w",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "andito_e",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "sala",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "nw.d_stanza",
+        "kind": "door",
+        "placement": "attached",
+        "instance": "nw"
+      },
+      {
+        "id": "nw.d_inner",
+        "kind": "door",
+        "placement": "attached",
+        "instance": "nw"
+      },
+      {
+        "id": "nw.d_camerino",
+        "kind": "door",
+        "placement": "attached",
+        "instance": "nw"
+      },
+      {
+        "id": "nw.d_scala",
+        "kind": "door",
+        "placement": "attached",
+        "instance": "nw"
+      },
+      {
+        "id": "ne.d_stanza",
+        "kind": "door",
+        "placement": "attached",
+        "instance": "ne"
+      },
+      {
+        "id": "ne.d_inner",
+        "kind": "door",
+        "placement": "attached",
+        "instance": "ne"
+      },
+      {
+        "id": "ne.d_camerino",
+        "kind": "door",
+        "placement": "attached",
+        "instance": "ne"
+      },
+      {
+        "id": "ne.d_scala",
+        "kind": "door",
+        "placement": "attached",
+        "instance": "ne"
+      },
+      {
+        "id": "sw.d_stanza",
+        "kind": "door",
+        "placement": "attached",
+        "instance": "sw"
+      },
+      {
+        "id": "sw.d_inner",
+        "kind": "door",
+        "placement": "attached",
+        "instance": "sw"
+      },
+      {
+        "id": "sw.d_camerino",
+        "kind": "door",
+        "placement": "attached",
+        "instance": "sw"
+      },
+      {
+        "id": "sw.d_scala",
+        "kind": "door",
+        "placement": "attached",
+        "instance": "sw"
+      },
+      {
+        "id": "se.d_stanza",
+        "kind": "door",
+        "placement": "attached",
+        "instance": "se"
+      },
+      {
+        "id": "se.d_inner",
+        "kind": "door",
+        "placement": "attached",
+        "instance": "se"
+      },
+      {
+        "id": "se.d_camerino",
+        "kind": "door",
+        "placement": "attached",
+        "instance": "se"
+      },
+      {
+        "id": "se.d_scala",
+        "kind": "door",
+        "placement": "attached",
+        "instance": "se"
+      },
+      {
+        "id": "d_n",
+        "kind": "door",
+        "placement": "attached"
+      },
+      {
+        "id": "d_e",
+        "kind": "door",
+        "placement": "attached"
+      },
+      {
+        "id": "d_s",
+        "kind": "door",
+        "placement": "attached"
+      },
+      {
+        "id": "d_w",
+        "kind": "door",
+        "placement": "attached"
+      },
+      {
+        "id": "window_1",
+        "kind": "window",
+        "placement": "attached"
+      },
+      {
+        "id": "window_2",
+        "kind": "window",
+        "placement": "attached"
+      },
+      {
+        "id": "window_3",
+        "kind": "window",
+        "placement": "attached"
+      },
+      {
+        "id": "window_4",
+        "kind": "window",
+        "placement": "attached"
+      },
+      {
+        "id": "window_5",
+        "kind": "window",
+        "placement": "attached"
+      },
+      {
+        "id": "window_6",
+        "kind": "window",
+        "placement": "attached"
+      },
+      {
+        "id": "window_7",
+        "kind": "window",
+        "placement": "attached"
+      },
+      {
+        "id": "window_8",
+        "kind": "window",
+        "placement": "attached"
+      },
+      {
+        "id": "window_9",
+        "kind": "window",
+        "placement": "attached"
+      },
+      {
+        "id": "window_10",
+        "kind": "window",
+        "placement": "attached"
+      },
+      {
+        "id": "window_11",
+        "kind": "window",
+        "placement": "attached"
+      },
+      {
+        "id": "window_12",
+        "kind": "window",
+        "placement": "attached"
+      },
+      {
+        "id": "window_13",
+        "kind": "window",
+        "placement": "attached"
+      },
+      {
+        "id": "window_14",
+        "kind": "window",
+        "placement": "attached"
+      },
+      {
+        "id": "window_15",
+        "kind": "window",
+        "placement": "attached"
+      },
+      {
+        "id": "window_16",
+        "kind": "window",
+        "placement": "attached"
+      },
+      {
+        "id": "o_n",
+        "kind": "opening",
+        "placement": "attached"
+      },
+      {
+        "id": "o_s",
+        "kind": "opening",
+        "placement": "attached"
+      },
+      {
+        "id": "o_w",
+        "kind": "opening",
+        "placement": "attached"
+      },
+      {
+        "id": "o_e",
+        "kind": "opening",
+        "placement": "attached"
+      },
+      {
+        "id": "south.o_arch_w",
+        "kind": "opening",
+        "placement": "attached",
+        "instance": "south"
+      },
+      {
+        "id": "south.o_arch_e",
+        "kind": "opening",
+        "placement": "attached",
+        "instance": "south"
+      },
+      {
+        "id": "west.o_arch_w",
+        "kind": "opening",
+        "placement": "attached",
+        "instance": "west"
+      },
+      {
+        "id": "west.o_arch_e",
+        "kind": "opening",
+        "placement": "attached",
+        "instance": "west"
+      },
+      {
+        "id": "north.o_arch_w",
+        "kind": "opening",
+        "placement": "attached",
+        "instance": "north"
+      },
+      {
+        "id": "north.o_arch_e",
+        "kind": "opening",
+        "placement": "attached",
+        "instance": "north"
+      },
+      {
+        "id": "east.o_arch_w",
+        "kind": "opening",
+        "placement": "attached",
+        "instance": "east"
+      },
+      {
+        "id": "east.o_arch_e",
+        "kind": "opening",
+        "placement": "attached",
+        "instance": "east"
+      },
+      {
+        "id": "nw.fireplace_1",
+        "kind": "furniture",
+        "placement": "absolute",
+        "instance": "nw"
+      },
+      {
+        "id": "nw.double_bed_2",
+        "kind": "furniture",
+        "placement": "relational",
+        "instance": "nw"
+      },
+      {
+        "id": "nw.desk_3",
+        "kind": "furniture",
+        "placement": "relational",
+        "instance": "nw"
+      },
+      {
+        "id": "nw.chair_4",
+        "kind": "furniture",
+        "placement": "absolute",
+        "instance": "nw"
+      },
+      {
+        "id": "nw.bookshelf_5",
+        "kind": "furniture",
+        "placement": "relational",
+        "instance": "nw"
+      },
+      {
+        "id": "ne.fireplace_1",
+        "kind": "furniture",
+        "placement": "absolute",
+        "instance": "ne"
+      },
+      {
+        "id": "ne.double_bed_2",
+        "kind": "furniture",
+        "placement": "relational",
+        "instance": "ne"
+      },
+      {
+        "id": "ne.desk_3",
+        "kind": "furniture",
+        "placement": "relational",
+        "instance": "ne"
+      },
+      {
+        "id": "ne.chair_4",
+        "kind": "furniture",
+        "placement": "absolute",
+        "instance": "ne"
+      },
+      {
+        "id": "ne.bookshelf_5",
+        "kind": "furniture",
+        "placement": "relational",
+        "instance": "ne"
+      },
+      {
+        "id": "sw.fireplace_1",
+        "kind": "furniture",
+        "placement": "absolute",
+        "instance": "sw"
+      },
+      {
+        "id": "sw.double_bed_2",
+        "kind": "furniture",
+        "placement": "relational",
+        "instance": "sw"
+      },
+      {
+        "id": "sw.desk_3",
+        "kind": "furniture",
+        "placement": "relational",
+        "instance": "sw"
+      },
+      {
+        "id": "sw.chair_4",
+        "kind": "furniture",
+        "placement": "absolute",
+        "instance": "sw"
+      },
+      {
+        "id": "sw.bookshelf_5",
+        "kind": "furniture",
+        "placement": "relational",
+        "instance": "sw"
+      },
+      {
+        "id": "se.fireplace_1",
+        "kind": "furniture",
+        "placement": "absolute",
+        "instance": "se"
+      },
+      {
+        "id": "se.double_bed_2",
+        "kind": "furniture",
+        "placement": "relational",
+        "instance": "se"
+      },
+      {
+        "id": "se.desk_3",
+        "kind": "furniture",
+        "placement": "relational",
+        "instance": "se"
+      },
+      {
+        "id": "se.chair_4",
+        "kind": "furniture",
+        "placement": "absolute",
+        "instance": "se"
+      },
+      {
+        "id": "se.bookshelf_5",
+        "kind": "furniture",
+        "placement": "relational",
+        "instance": "se"
+      }
+    ]
+  },
+  "schedule": [
+    {
+      "no": "01",
+      "id": "nw.stanza",
+      "name": "Stanza",
+      "area_m2": 57.13,
+      "net_area_m2": 49.71,
+      "zone": "nw"
+    },
+    {
+      "no": "02",
+      "id": "nw.camerino",
+      "name": "Camerino",
+      "area_m2": 25.57,
+      "net_area_m2": 21.03,
+      "zone": "nw"
+    },
+    {
+      "no": "03",
+      "id": "nw.scala",
+      "name": "Scala",
+      "area_m2": 7.19,
+      "net_area_m2": 4.17,
+      "zone": "nw"
+    },
+    {
+      "no": "04",
+      "id": "ne.stanza",
+      "name": "Stanza",
+      "area_m2": 57.13,
+      "net_area_m2": 49.71,
+      "zone": "ne"
+    },
+    {
+      "no": "05",
+      "id": "ne.camerino",
+      "name": "Camerino",
+      "area_m2": 25.57,
+      "net_area_m2": 21.03,
+      "zone": "ne"
+    },
+    {
+      "no": "06",
+      "id": "ne.scala",
+      "name": "Scala",
+      "area_m2": 7.19,
+      "net_area_m2": 4.17,
+      "zone": "ne"
+    },
+    {
+      "no": "07",
+      "id": "sw.stanza",
+      "name": "Stanza",
+      "area_m2": 57.13,
+      "net_area_m2": 49.71,
+      "zone": "sw"
+    },
+    {
+      "no": "08",
+      "id": "sw.camerino",
+      "name": "Camerino",
+      "area_m2": 25.57,
+      "net_area_m2": 21.03,
+      "zone": "sw"
+    },
+    {
+      "no": "09",
+      "id": "sw.scala",
+      "name": "Scala",
+      "area_m2": 7.19,
+      "net_area_m2": 4.17,
+      "zone": "sw"
+    },
+    {
+      "no": "10",
+      "id": "se.stanza",
+      "name": "Stanza",
+      "area_m2": 57.13,
+      "net_area_m2": 49.71,
+      "zone": "se"
+    },
+    {
+      "no": "11",
+      "id": "se.camerino",
+      "name": "Camerino",
+      "area_m2": 25.57,
+      "net_area_m2": 21.03,
+      "zone": "se"
+    },
+    {
+      "no": "12",
+      "id": "se.scala",
+      "name": "Scala",
+      "area_m2": 7.19,
+      "net_area_m2": 4.17,
+      "zone": "se"
+    },
+    {
+      "no": "13",
+      "id": "andito_n",
+      "name": "Andito",
+      "area_m2": 20.98,
+      "net_area_m2": 16.72
+    },
+    {
+      "no": "14",
+      "id": "andito_s",
+      "name": "Andito",
+      "area_m2": 20.98,
+      "net_area_m2": 16.72
+    },
+    {
+      "no": "15",
+      "id": "andito_w",
+      "name": "Andito",
+      "area_m2": 15.49,
+      "net_area_m2": 11.73
+    },
+    {
+      "no": "16",
+      "id": "andito_e",
+      "name": "Andito",
+      "area_m2": 15.49,
+      "net_area_m2": 11.73
+    },
+    {
+      "no": "17",
+      "id": "sala",
+      "name": "Sala",
+      "area_m2": 97.75,
+      "net_area_m2": 90.05
+    }
+  ],
+  "zones": [
+    {
+      "id": "nw",
+      "path": "nw",
+      "rooms": [
+        "nw.stanza",
+        "nw.camerino",
+        "nw.scala"
+      ],
+      "room_count": 3,
+      "floor_area_m2": 89.89
+    },
+    {
+      "id": "ne",
+      "path": "ne",
+      "rooms": [
+        "ne.stanza",
+        "ne.camerino",
+        "ne.scala"
+      ],
+      "room_count": 3,
+      "floor_area_m2": 89.89
+    },
+    {
+      "id": "sw",
+      "path": "sw",
+      "rooms": [
+        "sw.stanza",
+        "sw.camerino",
+        "sw.scala"
+      ],
+      "room_count": 3,
+      "floor_area_m2": 89.89
+    },
+    {
+      "id": "se",
+      "path": "se",
+      "rooms": [
+        "se.stanza",
+        "se.camerino",
+        "se.scala"
+      ],
+      "room_count": 3,
+      "floor_area_m2": 89.89
+    },
+    {
+      "id": "south",
+      "path": "south",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "west",
+      "path": "west",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "north",
+      "path": "north",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    },
+    {
+      "id": "east",
+      "path": "east",
+      "rooms": [],
+      "room_count": 0,
+      "floor_area_m2": 0
+    }
+  ],
+  "diagnostics": []
+}

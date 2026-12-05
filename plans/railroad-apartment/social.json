@@ -1,14 +1,20 @@
 {
-  "title": "Railroad Walk-Up, Unit 3R",
-  "hook": "The listing says cozy, full of character. The linter says twenty-four warnings.",
-  "headline": ["\"Cozy.\"", "24 warnings."],
-  "features": "listed as 2BR* · {area} · corridor 19.8 m² · {lint}",
+  "title": "Railroad Flat, Unit 3R",
+  "hook": "Eighteen metres deep between two party walls. An airshaft gets the middle rooms their light.",
+  "headline": [
+    "Eighteen metres deep,",
+    "lit by an airshaft."
+  ],
+  "features": "{rooms} · {area} · two party walls · {lint}",
   "url": "archlang.uk/showcase",
-  "codeLines": [52, 52],
+  "codeLines": [
+    42,
+    44
+  ],
   "planCrop": {
-    "x": 0.35268,
-    "y": 0.42707,
-    "w": 0.30119,
-    "h": 0.22559
+    "x": 0.38542,
+    "y": 0.26679,
+    "w": 0.2619,
+    "h": 0.26936
   }
 }

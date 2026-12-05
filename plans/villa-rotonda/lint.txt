@@ -1,0 +1,2 @@
+  lint coverage: skipped circulation walk (no main entrance could be named); storey matching (the plan has one storey); orientation (the plan declares no site); privacy checks (no main entrance could be named); stair checks (a curved wall stands near a stair's landing, which the rule does not measure); stair checks (the plan states no storey height).
+✓ ok

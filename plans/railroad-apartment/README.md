@@ -1,258 +1,79 @@
-# `arch lint` reviews a $2,950/mo apartment
+# Railroad Flat, Unit 3R
 
-**Every apartment-listing floor plan is a marketing document. This one is machine-checkable.**
+**A walk-up apartment 3.7 m wide and 18.3 m deep, between two party walls. Only the street and
+the rear can hold glass, so an airshaft gets the middle rooms their light.**
 
-![Railroad walk-up, Unit 3R — 61.2 m², nineteen of them hallway](plan.png)
+![Railroad flat, unit 3R](plan.png)
 
-*A fictional composite of a familiar genre — not a real listing or address.*
+An original drawing of a familiar type, not a real listing, address or building. The railroad flat
+is the New York tenement apartment whose rooms run one behind the other, like the cars of a train,
+from the street to the back of the lot.
 
-## The unit
+## The problem the shape sets
 
-3.7 by 18.3 metres over its outer faces. Both long sides are party walls shared with the buildings
-next door, so the only two facades that can hold glass are the street at the front and the airshaft
-at the back. A 900 mm corridor runs the whole 18 metres from the front door to the rear wall, and
-every room in the apartment hangs off that one line.
+The unit is 3.7 x 18.3 m over its outer faces, 3.1 m wide inside. Both long walls are party walls
+shared with the buildings next door, so you cannot cut a window into either one. Draw the rooms in
+a row behind the street wall and the linter says what anyone who has lived in one knows: a bedroom
+with no window, a living space with no daylight, a bath you reach through a bedroom.
 
-Seven rooms, 61.2 m² (659 sq ft), two windows, one bathroom. Marketed as a 2BR.
+## The answers
 
-Everything above is drawn at real dimensions with real fixtures. Nothing is exaggerated to make the
-joke land — the drawing is a plausible listing plan, which is exactly the problem. A listing plan is
-allowed to be beautiful and unlivable at the same time, because nothing checks it.
+| What `lint` asks for | What the plan does |
+| --- | --- |
+| Daylight for the middle of the flat | An airshaft cut into the east side, 1.25 m wide to the lot line and 2.1 m long. The kitchen, the study and the hall each get a window onto it. |
+| A way in | The door from the stair hall comes through the east party wall into the kitchen, in the middle of the flat, where the stair of a narrow walk-up lands. |
+| No bath through a bedroom | The bath, the laundry and the bedroom open off a hall. The rooms still run one behind the other, but no route crosses a bedroom. |
+| A clear walk to every room | The study is the passage between the kitchen and the hall, so its desk and shelf stand against the west wall and the path keeps 700 mm and more. |
 
-So we ran the checker.
+The rooms are written first and every wall comes from them:
 
-## The roast
-
-Under core 1.55.0 `arch lint` returns **24 warnings across 17 distinct codes**. All of them are in
-[`lint.txt`](lint.txt), verbatim. Here are the six that hurt.
-
-**The second bedroom is not a bedroom.**
-
-```
-warning[W_ROOM_TOO_SMALL]: Room "Bedroom 2*" is only 3.91 m² (under 4 m²).
-```
-
-3.91 m² is 42 square feet. It is 1.7 m deep, which is shorter than the bed, so the bed goes across
-it sideways and what is left over is the corridor to the bathroom.
-
-**Neither bedroom has a window.**
-
-```
-warning[W_BEDROOM_NO_WINDOW]: Bedroom "Bedroom 1" has no window.
-warning[W_BEDROOM_NO_WINDOW]: Bedroom "Bedroom 2*" has no window.
+```arch
+walls from rooms exterior 300 partition 100 {
+  open between r_living and r_kitchen
+}
 ```
 
-Not an oversight — a consequence. Both bedrooms are in the middle of an 18-metre-deep unit whose
-only two exterior facades are 4.6 and 5.1 metres away respectively, at the two ends. There is
-nowhere for a window to go.
+No room covers the airshaft, so the shell that `walls from rooms` derives steps in round it on
+its own: three exterior walls, each 300 mm, with the windows on them.
 
-**The only toilet is behind someone's bed.**
+## What the compiler says
 
-```
-warning[W_BATH_VIA_BEDROOM]: Bathroom "Bath" is reachable only through a bedroom.
-```
+Under `@chanmeng666/archlang` 1.71.0, `validate --strict` and `lint` are both clean
+([lint.txt](lint.txt), [lint.json](lint.json)); the coverage line notes only that the plan
+declares no site, so orientation is not checked. From `describe` ([describe.json](describe.json)):
 
-The bathroom has no door onto the corridor. Its one door opens off Bedroom 2, so the second bedroom
-is also the hallway to the only WC in the apartment. It is 12.9 m from the front door, and the last
-1.7 m of the trip is across a mattress.
+| Room | Area to wall centrelines | Net |
+| --- | --- | --- |
+| Living | 16.32 m² | 14.26 m² |
+| Kitchen | 9.52 m² | 8.23 m² |
+| Study | 4.80 m² | 3.91 m² |
+| Hall | 8.04 m² | 6.57 m² |
+| Bath | 4.84 m² | 4.20 m² |
+| Laundry | 2.42 m² | 2.00 m² |
+| Bedroom | 11.90 m² | 10.23 m² |
+| **Total** | **57.84 m²** | **49.40 m²** |
 
-**That bathroom door is 600 mm wide and hits the toilet.**
-
-```
-warning[W_DOOR_CLEARANCE]: Door is 600 mm wide (under the 700 mm minimum nominal width).
-warning[W_SWING_OBSTRUCTED]: Door swing is obstructed — the swing needs 600 mm of clear
-radius but "wc" is 400 mm from the hinge (200 mm short).
-```
-
-Two warnings, one door. It is too narrow to walk through comfortably *and* what little leaf it has
-sweeps into the pan.
-
-**The refrigerator is standing in the kitchen doorway.**
-
-```
-warning[W_DOORWAY_BLOCKED]: Doorway is blocked — the approach needs 300 mm clear on each
-side but "fridge" leaves 50 mm (250 mm short).
-warning[W_SWING_OBSTRUCTED]: Door swing is obstructed — the swing needs 800 mm of clear
-radius but "fridge" is 602 mm from the hinge (198 mm short).
-```
-
-The listing photo's proudest moment is a full-depth American fridge. It is 900 mm deep in a room
-2.1 m wide, and it went to the only wall with space, which is the wall with the door in it.
-
-**And the living room faces the wrong way.**
-
-```
-warning[W_ROOM_NOT_EQUATOR_FACING]: Room "Living" has 1 window(s), none facing S (the
-equator side in the northern hemisphere) — they face N.
-```
-
-The plan declares `site { street north hemisphere north }`, which draws nothing and asserts nothing
-about sunlight — it just names the compass so the checker can read the aspect. The living room's one
-window faces the street, which is north. The south-facing wall belongs to the back room.
-
-The remaining nine warnings — a stove with a table 400 mm too close to it, a walk into Bedroom 1
-that squeezes to 640 mm, walks to Bedroom 2 and to the Bath that each squeeze to 300 mm "and stop
-there — no way in is wider, so no route reaches the room", a twin bed sitting 350 mm inside the
-swing of Bedroom 2's own door, a front door that leaves a 100 mm nib at the corner of the street
-wall where the rule wants 300 mm (`W_DOOR_NEAR_CORNER`), and the living room's TV and Bedroom 1's
-bed *and* wardrobe, all three drawn with their backs turned to the room instead of to the walls
-they stand against (`W_FIXTURE_BACK_TO_ROOM`, new in core 1.28.0 — real furniture-orientation
-mistakes that predate this piece; under 1.55.0 it names the TV and the wardrobe, and the bed is
-now reported by `W_FOOTPRINT_TRANSPOSED` as drawn a quarter-turn off) — are in `lint.txt` too,
-along with the warnings that later cores added: `W_BED_UNDERSIZED`, `W_HABITABLE_NO_WINDOW`,
-`W_OPENING_AT_JUNCTION`, `W_SEAT_FACING_AWAY`, `W_WC_SIDE_CLEARANCE` and a second
-`W_FOOTPRINT_TRANSPOSED` (the TV).
-
-## Three numbers the drawing does not tell you
-
-`arch describe --json` reports facts rather than opinions. Three of them:
-
-**You are renting a hallway for $954 a month.** The corridor is a room, and at 19.8 m² it is the
-largest room in the apartment — larger than the living room, and 32% of the floor area. At
-$2,950/mo that is $954 of rent for the space whose entire function is getting to the other spaces.
-
-**The living room is about 2.6 m from the front door and a 6.0 m walk.** Its `detourRatio` is
-**2.32**: you pass the room, keep going down the corridor, and come back into it through a door at
-the far end. `W_CIRCUITOUS_PATH` fires above 3.0, so this stays under the warning.
-
-**Two of the seven rooms cannot be walked to at all.** `circulation.rooms` lists the Hall, Living,
-Bedroom 1, the Kitchen and the back room. Bedroom 2 and the Bath are under `circulation.blocked`
-instead, each with a `widestWayInMm` of 300 — the same two rooms, and the same 300 mm, that
-`W_PATH_TOO_NARROW` reports as "no route reaches the room". That is testable, and we tested it —
-delete the twin bed and Bedroom 2 reappears at 13.5 m, with the Bath behind it at 15.0 m.
-
-## What the tools offer to do about it
-
-`arch suggest` returns ready-to-paste topology — a real `window` or `door` statement, with a
-rationale. Here is what it proposes for the two windowless bedrooms ([`suggest.txt`](suggest.txt)):
-
-```
-W_BEDROOM_NO_WINDOW: Bedroom "Bedroom 1" has no window.
-  window on w_west at 33.333% width 1200
-    → A window on exterior wall "w_west" gives "Bedroom 1" natural light and egress.
-```
-
-`w_west` is the party wall. The tool has correctly found the only exterior wall that room touches,
-correctly sized a 1200 mm window into it, and correctly noted that this would give the bedroom
-egress — into the apartment next door.
-
-It is the right answer to the question asked. The question has no other answer, which is what "the
-middle of an 18-metre-deep floor plate" means.
-
-Its third suggestion is genuinely the fix a renovation would make: `door on w_hall at 74.583% width
-900` — cut a bathroom door onto the corridor so the WC stops being a bedroom feature.
-
-## The three things a machine will fix for you
-
-`arch fix --dry-run` prints the unified diff it *would* write, applying only the machine-applicable
-fixes — the ones the compiler can prove correct. Out of twenty-four warnings, it offers exactly three
-([`fix-dry-run.txt`](fix-dry-run.txt)):
-
-```diff
--  door id=d_bath on p_bed2_bath at 1150 width 600 swing into r_bath
-+  door id=d_bath on p_bed2_bath at 1150 width 600 hinge right swing into r_bath
-
--  furniture id=f_tv   tv   at (1950,600) size 300x1100 label "TV" in r_living
-+  furniture id=f_tv   tv   at (1950,600) size 300x1100 label "TV" rotate 90 in r_living
-
--  furniture id=f_robe1 robe at (1650,6450) size 600x900 label "Wardrobe" in r_bed1
-+  furniture id=f_robe1 robe at (1650,6450) size 600x900 label "Wardrobe" rotate 90 in r_bed1
-```
-
-```
-applied [W_SWING_OBSTRUCTED] hang the leaf on the other jamb (`hinge right`) — the flipped
-swing is clear
-applied [W_FIXTURE_BACK_TO_ROOM] turn "Wardrobe" to `rotate 90` so its back is against the wall
-applied [W_FIXTURE_BACK_TO_ROOM] turn "TV" to `rotate 90` so its back is against the wall
-(dry run — nothing written)
-```
-
-Rehang the bathroom door on the other jamb so it stops swinging into the toilet; turn the wardrobe a
-quarter-turn so its doors face the room instead of its back; turn the TV the same quarter-turn so
-its back is on the wall. None of them costs a design decision — the compiler proposes all three
-because it re-computed the flipped swing, and the walled edge each piece should back onto, and
-*proved* each one clear. The bed beside it gets no such offer:
-`W_FIXTURE_BACK_TO_ROOM` fires on it too, but with more than one candidate edge in play the fix
-would be a guess, and the compiler declines to guess (ADR 0005) — see the roast above.
-
-Everything else is a design decision, and the compiler deliberately does not make those. It will
-tell you the second bedroom is 3.91 m². It will not make it bigger.
-
-## The ship gate
-
-```console
-$ npx -y @chanmeng666/archlang lint plans/railroad-apartment/plan.arch ; echo $?
-✓ ok (24 warnings)
-0
-$ npx -y @chanmeng666/archlang validate plans/railroad-apartment/plan.arch --strict --json ; echo $?
-2
-```
-
-`lint` reports and exits 0. `validate --strict` fails on warnings as well as errors, so this plan
-exits 2 and always will — which is the correct verdict, and roughly the one the internet reaches
-about these apartments every few weeks, just without a code next to it.
-
-## Honesty notes
-
-Every diagnostic quoted above is real, unedited output, captured in [`lint.txt`](lint.txt) and
-[`lint.json`](lint.json); the suggestions are in [`suggest.txt`](suggest.txt), the diff in
-[`fix-dry-run.txt`](fix-dry-run.txt), the numbers in [`describe.json`](describe.json). Nothing was
-staged by planting a fault the linter would obviously find, and nothing was quoted out of a run that
-had been tuned to produce it.
-
-The plan compiles with **zero errors**. Every warning it carries is an *architectural* complaint
-about the apartment, not a drafting mistake in the drawing — the two classes that would have been
-drafting mistakes (furniture drawn through a wall, furniture drawn through other furniture) appeared
-during authoring and were fixed, because "the drawing is wrong" is not a joke, it is just a wrong
-drawing.
-
-Captured under core 1.55.0. `W_FIXTURE_BACK_TO_ROOM` (wardrobe and TV —
-the rule is new in 1.28.0) is a third member of that same drafting-mistake class, first caught here
-under 1.29.0: it is left in, unfixed, because the point of this plan is to be roasted, and a real
-lint pass finding a real mistake is the roast, not an embarrassment to quietly clean up before
-anyone re-renders it. The warnings that later cores added (listed above) are left in for the same reason.
-
-The building is a **fictional composite**, invented for this piece: a lot width, a depth, and a room
-order borrowed from a genre rather than from any address. No real listing, unit or landlord is
-depicted, and the rent is a plausible round number, not a quotation.
-
-Deliberately simplified: this is one floor of one unit, with no stair, no shaft, no radiators and no
-riser; the neighbouring buildings exist only as the thickness of the two party walls they press on.
+The airshaft is an `outdoor` surface, 2.94 m² as drawn, and is not in the
+total. One thing the drawing shows by hand: the room chains come from `dims auto rooms`, and the
+overall 3.7 x 18.3 m from two `dim faces` lines. `dims auto all` would also want the two windows on
+the airshaft dimensioned, and a dimension inside a light well reads as inside the building, so
+the plan uses the room chains instead.
 
 ## Reproduce
 
-From the repo root:
-
 ```bash
 npm install
-
-npx -y @chanmeng666/archlang compile  plans/railroad-apartment/plan.arch --json          # exit 0, zero errors
-npx -y @chanmeng666/archlang lint     plans/railroad-apartment/plan.arch                 # the 24 warnings above
-npx -y @chanmeng666/archlang lint     plans/railroad-apartment/plan.arch --json          # …as data, with fixes
-npx -y @chanmeng666/archlang suggest  plans/railroad-apartment/plan.arch                 # the window into next door
-npx -y @chanmeng666/archlang fix      plans/railroad-apartment/plan.arch --dry-run       # the free renovations  
-npx -y @chanmeng666/archlang validate plans/railroad-apartment/plan.arch --strict --json # exit 2, on purpose
-npx -y @chanmeng666/archlang describe plans/railroad-apartment/plan.arch --json --select circulation,totals
-
-node scripts/render.mjs    railroad-apartment                        # → plan.svg + plan.png
-node scripts/permalink.mjs railroad-apartment                        # → the playground link below
+npm run render railroad-apartment      # plan.svg + plan.png
+npm run overlay railroad-apartment     # plan-annotated.svg + .png
+npx -y @chanmeng666/archlang validate plans/railroad-apartment/plan.arch --strict --json
+npx -y @chanmeng666/archlang lint     plans/railroad-apartment/plan.arch > plans/railroad-apartment/lint.txt
+npx -y @chanmeng666/archlang lint     plans/railroad-apartment/plan.arch --json > plans/railroad-apartment/lint.json
+npx -y @chanmeng666/archlang describe plans/railroad-apartment/plan.arch --json > plans/railroad-apartment/describe.json
 ```
-
-The `.txt` and `.json` files in this directory are the captured output of exactly those commands.
-
-To check the hallway arithmetic yourself:
-
-```bash
-npx -y @chanmeng666/archlang describe plans/railroad-apartment/plan.arch --json --select rooms,totals
-```
-
-`r_hall` is 19.8 m² of the 61.2 m² total.
 
 ## Open it in the playground
 
-Edit it live — give Bedroom 2 another metre and watch which warnings go away, and which one moves
-into the room next door:
+[Edit this plan live](https://playground.archlang.uk/#z=rVhLbyO5Eb7rVxTsw3qAHqElW2OPgwngRRIEyCKHyeaQk8FuVqsZU6RAVlvSBvvfgyqyXx7Jm2DHFzdbxY_1-OrBvoZ_OkNw-_URFARlbPBKQ2MVgXGg4KDsy8duv1xcL67hyYEPZmucsqCDOhi3Bd-AgkbtjDUqAJ32WIDzxGioLFgTScQCKK0DxriEn1t8e1RcXAO1CH_HA_zLhxcgdLhDR6D2KpA8HVofEYL3uwihc-AdQoWtcVq2emoxFGDNC8q6ViGKdgwdlHEFNMHv5LdIAZGAvKwqVb-wJD9bT8lWVrJj15gIt8t7OMLqYXkLO_CvGMBQBN8RBmhUjXEJP3pqwXq3ZY_ZCCogsOanvI6tCqjhYKjNpladsdq4bQSHRwLtfSggevDOnqZK3jgfqP0AKtsZUAW4ib7jl7Vy0HqrYWtVjEuOEeytcr0bFIFF9YpRtu6M1hZ7U8XzWoWXYsC2xrFNUZ0iRM-UqFCzx3vFnYeDcdofClBgzSuHNu5VjSLAP2t1smbbEgtUilrWt26R8YPvtu2I2fvZRLDq5DsC5eIBQwTekbTkiAty9Duklo9TIzeYYfYErdJL5qYyIbaqkZDVHS2uwbgcYlSRIBqN4mJ-82KobtEVstDGMbRY2vuiVdYmTbbIdE52C3sX1xKuKZ-UCWmH36OL48HDMcZdCEHOB6F1JGPt4vodelcd5awc2Ustp5c852g5ZJLWwceIcepx4cbV1z75_mIVFX0FuIL_LEA4H2G3WwBsg9GwKRcAe7XHAE9r2PvAuUQLgFgri7B6FAHhKHT7BUCLHH5Yfy5LkWpRdzYbuACwuEWnFwsAVdc_G7I40acRfbqsT5L5E8Y6wNWTZGF1ymmIFLAvTpMaUSEdEB3QwU_Tb-rjS759rzo89lxniGIMaqROn5jpEnoh6hAS5pECqzqnw2lMsT5EioZsnpO37ugMb2Fr-iyeMVc0mHOWWjQh0zVb_n-ydXnF8bmGj7__b4j7NXxlsyt_xBQD8hIbqNFRQGscZmWnacxKOU91y_46wrosy-Xy9q4sC4E8wf0nfrMqy7J85PIjvq25RkcwNGS7xmBeUUNs0VqIhHu2GoLvnAZDywWknUZ_Cc851nzkTVmUH4D_ovkFgU8-3j2UJVhVoYWrn0T0CqDjROs3Npb9TWZXYZghZ_9mZAb6MEVeT5D_lkSvEnK_sUe2OMNNLOg1Zp_0uOyx4_puxP0Hi15B1tg3janxHY2FJXtvT1vvGFs8_QFuJAbzxd1GFuv1N4vVWhbDU1blr8rabJ8cU5tQd1aR8e6yQpJbg6kZMJm6ZlPXo6k_KmrZ0nREv_GCC3Oi9rhs0hR3tZoEPYlm1Tsy1tDpEm6FGib6Jr-MIb_dTPRNpSHj9oVi5glh_Z9fMaTCNua0pNljemQO3kyqX9FXNC4TMj7k1zTJth9SklIbENPvH1jn27IsciljRCPB8Q5QdMhTDeotsvCqLDmT0sQjqqWSi0fCYHxgtAkMu5RbDkgZGmr3kICibp8zC4Bfk_nTGlGAitCowP_y-MZDDP4hVQ5uRZXvwg_CsIbbrmEBce_JO83q-o6kPm6DekXLURsqEAdtvdqUxf39pg_bSjJ1QoenLP0diybrEwdjL1XvYpiphlYxRr34tqovIEEZ_UU_c9U9cSQHDy-DNG6OI8dJDoykAsHBaGrhc1lClJnfuIMKepHiJi_0F5-L0BjFodhJGHOjIuCMPQv-Fk9qwgRvbHW5LP0G2Ghrn_ojVtovUKlZT41O75YWmx6Q6zIPnwjysvcC-Sw7O62vJNEanu_PnzopN5vNcG5-uyS_H0-em5LLyXlTUM8Apz55mEQv6Y36OxG2nzU49eWJVT0Yl_P4eQW1imli92N6i5GK4OGctlxuL8Gt34Vbn7X-LF5P0HkWVJ4ozWfr-3Pkut98i9T334Qkq5xN-fj1meMTv_tNvBpsOHvwwxmMng5vXFKhntixOgu3-lSW34UA0HTBGeoCN77hGaJvFKvZPMuT2irjIo3xkkzyTRORYMVdcJxXmBJmDO0MtvZNg_hMqrLSc25WXJ9X5dBWN5vyyMuLCPT6LDcMbspvlUpBm2p1CSVdGWd6lGVxe1vO-sTnNwhvTOnkug1zVXoiTh10t8n-uS_L46cedGyNI2h-9xyNe_kNUCmeF4Ei-VcE-F-0W31-D6gJhueDS0Azl9-9BZr7HONLopQ8jVgp476xLcVhPXWZSM6j0HI_5Qg-lGXxsLnf5ADebcoj-71RNZfNfOgFlMr7F75cNO9qJWNDYinPfnOl5niKWuqqCdrYk3oTV_3-3IKmu6NxM2_L7jm7L28_1G-DJdtzRen33872zwFU5Bv1JL1yYxP9U0KkN28C7LvKYupj49moLziRE_S4HnKdO9oUzbG5kWR6vYi2Kje_Z_vt6tJ2HpGCr3DuR9RS5KcxSKaUU5YOvVnuzBr31Ebp8VK64zgMMnldTNMuX3q5pTBeMfk6yTftcVXwN5RWpdFXm10E1ZEfruna7NInTbmtPHBZ_fjHfMGT1aD6XZpMpvIie1ZwAUDyrSfN-_vg_401XfwSJUL8hdk9Vye4egp1-5Ny2yu5BPy6-C8)
 
-[Edit this plan live →](https://playground.archlang.uk/#z=rVldchs3En6fU3RRWxU7RXFnKFE_TvlBTrwb1Tp2ylE2lScFnOnhIMQALADUkHG5ag-xJ9kj7FH2JFvdwPxRsvQQ8YHkDAcfGt3f190Aj2Ayf_Pxa_jfv_4Nf5lPLxfpX2vDV7n5Yz-FcqsUmBLySliRe7ST5Cg5giv42_W3N9cf3l-9g28__PDjh5-ub97ScwJWqC2-Al8hvMcGfjV2DVZIZY0ooBFqfbzdgK-Eh5VBlxzBnbRCgdE5goDaaF_N4L3xIMCiUKCk81KvpqD7e6IoLDo3vJccwXIrVSH1agZv79DuQTTlVoGvpF6B1CA9SAci3mALpAOFK6GmYFF7LKYgdJEcwaYy3qys2FRYQCN9BQIaWeCx0CuFoFA7cKbGpkKLhO0r6SCXfj9j99xUCK4SG6QZyBNNZRTCxpqlwnrGv2-19FCjcFuLDk5m57CD7GJ2AjWYO7QgvQOz9WiTIyhFjo6jcjLL6IEScoXCklG-Cr6jaXxj4CRNoa5hI6zfk7-VA2ERvFijJsB2jZfhOVPCzfdXN2RobqyVhbEzeGN8BcroFThZYABwlbCtN2iu1tsONO58cgSFMXYKztCvFnkM7kTu1R5ufvlAaxCExY7PhYbKqAJWSjgX2OK8RfTwQhvrq5fJEdnJP1haqZDWVaL08MKZra9exiB30V2ibxA1LI21pnHsvkLslVxVvg-KILfUqDn0hRUNmaHRebV_FahVyBq1k0a7abhRyp2nEMVLWqWbJUdE0TC3o2WuVmiFxwJKY9no380aQ6DpGz31m5Laz_zO_zZLNkpomHxsZfELyeLnDUf4Z-LFyccJfEqASeKgrhOAlZUFLNIEYCM2aOFqDhtjvRXSJwAuFwohe8UPsAdhu0mAluNAbL1hUgml6FnpET61_g4PV1hLt-HAhRufGbTCYqsQrDG1S4DEgrpIEgCR5zfSKxwsotV25-Np4PjJx0kY8B263MLkism-3Ee2o7fDuBgNouXa1i6FBmX8NPCeHnUsRJCamDmDq5bHLXnBbnXQHKeuAje-gtKaesgxCiJ407OLdPINOLkLS4VK6BWYsmQaNeg8C4F4JkBJjRwpJe84MS2xoFFTWEufV6intALMjS76n1gxwld0xcQWsBT5mqebwQet9kP76IHOLterpZG6MI37phP7gUaHoj_Uq0a5qpZma4m0nXhnE4rmERz_-Re4CplfR4P80SeggW2v2iRlytbMWjij7T6YS6nVaGQoVA6_cmOCcHSFhUCBX82WPESlIN96ztTkJZDaG0BJ2QiMxlkCPDvI4nVzyzEFwJ1HK1myMl9rdI5N-wQv0mn6kt6zizRNX7Ic-tEonhh9cpoGAP7yIEYM9VMWtEjjwcydx82Pkx5YwD6lrNTphUCJgSFC0kujp5BdQM0BnJKedCiYCKi9tBhFZUoG86O0SrpArr7MdBmCxXnAbKhskqi4WhqNLKVxXCr61hkyWFcW1jU_iY7lL-NlfWuNc_1gNyXda09CJ3_N4K3IK8rEWtSDTE06CqqXHgp5R2oaGrW5DUK_XWKRATxmXTo9PSODonnh4vMIi0BuY6J4Auv8dIAVLsZYEYYw509gZdk87d0WLu4ZNr-lFAXw1CKz-eUALFwcgAlf3ZqylDk-CbZIB2CLYUCfIym1peuA9dwJthTlVqvRYKlZ4P4oNotEj3dXH__-9qebIZ8Zbsz57HJ2AfV__0MpjTjciH2oFmcZ3yYFTEGshNTOQ5bOFt3jgV2hEiQQ5yle26AF4XvSO_kHQpal6Y6JD0osUcHke6HUBLYOqQW1-VYJ9jUNT0aAcSbGZEB6MSjNsCO6tpjv-NEJdC-GDwAjzCiKiBnp32POL3rMN6EYQjYZYsYSOQJt9RFAow560JMB6D_Co5OxoRHg0NJ5b2nUQA-and-3dP715AlLW8FE0KCFwfKzAajw1cChLajw1QixVU1EDIIYrH0Q-DdGbx18NKaOdjJiAHg-BXHH2ylo2EGFjM511g_ENYWmkiHTxuaMWjbiNo-SxeviNmRmo6ErhMLD_GKRxi0NDXRN6O29gSCGZATRsplBWq2c0MCIcXGI0dG3B2npOwI5S3sQYgX1-dRAUcvhhfVjVIIYYbbsHWFezB8xrKfryLL5Pcuyedq56PwQhUaMIFoqjSHOFmn6JUOG3LkZtqyVcPD-Qwz7YcBncE0ZlJrYMHko852KKEMyZNgcHjTHnItV_KnNnXEGxvRGKvTDXmLGaNeco896ig2I19AusxG0vy89733G_GPdGg3DukfOyTr3nt1zLyn1eVTVNvLBz42ZwbUGoSG7OOZNznGBONhIcTcSm9ridSN1y_0D_Qysp7xxb1TkA4-KHeR41GWaPssKu1DeK7xfOVDUPJPRPoRqQ9c0gH_oThFCBQ4nLLx7kvk-V6H2KnmHjnfXlrfW2oTnaLNA1Fmz-9ohM_hR2DUWYccVxngwS-ftNvchCNq0x0LclXq0vOuK5zMDYnWsXBlTgMbGhR1JPE-g46cEoNxaLenYgFxf3i7lmhawxljOF-k0Oz9dtIn9korvIK3LNU6I7n3W-7MRieuK6e_AOmdKAfzGc0ZuCZ1Xxgb9lGrrqmDrxSLdzQc16CdTisl9TH8HAPxGK84uF-n0rCtkXG4HlfHmn5Ph1M-w4C63tNvIKz4OOObpl1jELXgjbGHNMh7UtFd8MDlgXne_lN5NGa6jwxIrGY-piLkPxZ4rDM0Z1sjXX3BudkqeuRw1Ig84l4zJgE1i756Rd3s6naXpboDxSzR_0s__HB6mJfd1izy8EkrhHgRv_OnnfssfmmpqlAMR-Ug3HLN-5ehcdFvQhrw2bUMdWuwQtLDdvKrRStKkxdJKPm7jWhRDRMfUm42hs60HgpCbbdB0_ORX243z4HgkYMrSIVXrRRo7zozcScWAvdev-FBEUlM-bV0Srh-Z4fKUZngC05s72j-1n09ZnaWUyh_HLK0sVgjQfj6Eya1C64nzzhPnkVePT7D2YqkQIHwQPy9pY5eepMN0N2i2b-jByRj1GTOAbwyj9U39hISbzc6hBqqzQfwkUNa9yPkYQcaNYNP9T1C2W0KGs3Q237YpbZv0sPznIeOQUhe88eiUStu4XZaO9A4vfCP1y16t8-dr5eNm48DEJmcSxI_H-HWyaMP_MNJSOKkB4sdjSKfZ40iuMg1aiB-P8DM7pcrZ8epyBPsclbM7pmWwH6iToHN-QQcIlakx7rcCi4b779oUqPp_eGKaWhNnpOcj6e78LOyGuDulhux8dgl1ny2NXpHrqJUzlMLqmqjHpwtG43Ek-gPcK9CtAcI7OyU2gF-oPpToskEf8h269QPVJ6-EtBDeidQXJO-zXt6ni3R32uahfkPh-e8C-lMDKOH_jrmHSfyzY_z344Sf4X9nbpd7mFzZvHon9CreFx5hMk_nZ8fpxfF8QXc_J5-T_wM)
-
-The link carries the entire source in its fragment, so nothing is stored anywhere.
+The link carries the whole source in its fragment. Change a room's size and `walls from
+rooms` derives every wall again.

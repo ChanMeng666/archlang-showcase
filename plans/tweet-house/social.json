@@ -1,10 +1,10 @@
 {
   "title": "The Tweet House",
-  "hook": "This tweet is a house. 277 bytes of source.",
+  "hook": "This tweet is a house. 280 bytes of source, and it passes the strict check.",
   "headline": ["This tweet", "is a house."],
-  "features": "{rooms} · {area} · 277 bytes · {lint}",
+  "features": "{rooms} · {area} · 280 bytes · {lint}",
   "url": "archlang.uk/showcase",
-  "codeLines": [2, 7],
+  "codeLines": [2, 6],
   "planCrop": null,
   "code": { "full": true }
 }
