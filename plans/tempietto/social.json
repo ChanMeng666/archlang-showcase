@@ -4,7 +4,7 @@
   "headline": ["Sixteen columns,", "one table of sines."],
   "features": "{rooms} · {area} · after Palladio's plate · {lint}",
   "url": "archlang.uk/showcase",
-  "codeLines": [148, 151],
+  "codeLines": [151, 154],
   "planCrop": {
     "x": 0.1431,
     "y": 0.14889,

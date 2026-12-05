@@ -154,7 +154,7 @@ m-687 -344 c0 -33 -4 -60 -10 -60 -6 0 -10 27 -10 60 0 33 4 60 10 60 6 0 10
 <rect x="872" y="101" width="636" height="696" rx="26" fill="#ffffff" filter="url(#cardShadow)"/>
 <rect x="872" y="101" width="636" height="696" rx="26" fill="none" stroke="#cfc9bb" stroke-width="1" stroke-opacity="0.6"/>
 <svg x="928" y="157" width="524" height="506.1" viewBox="-500.06 -5799.75 34200.18 32299.94" preserveAspectRatio="xMidYMid meet" fill="none" overflow="hidden" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
-<defs><pattern id="hatch-brick" patternUnits="userSpaceOnUse" width="360" height="168"><rect width="360" height="168" fill="#eceae9"/><line x1="0" y1="168" x2="360" y2="168" stroke="#c2b6ae" stroke-width="10.8"/><line x1="0" y1="84" x2="360" y2="84" stroke="#c2b6ae" stroke-width="10.8"/><line x1="180" y1="0" x2="180" y2="84" stroke="#c2b6ae" stroke-width="10.8"/><line x1="0" y1="84" x2="0" y2="168" stroke="#c2b6ae" stroke-width="10.8"/><line x1="360" y1="84" x2="360" y2="168" stroke="#c2b6ae" stroke-width="10.8"/></pattern><pattern id="hatch-deck" patternUnits="userSpaceOnUse" width="1440" height="600"><path d="M0,75 L1440,75 M0,225 L1440,225 M0,375 L1440,375 M0,525 L1440,525 M216,75 L216,225 M936,225 L936,375 M576,375 L576,525 M1296,525 L1296,600 M1296,0 L1296,75" stroke="#c2b6ae" stroke-width="13" fill="none"/></pattern><pattern id="hatch-paving" patternUnits="userSpaceOnUse" width="600" height="600"><line x1="0" y1="300" x2="600" y2="300" stroke="#c2b6ae" stroke-width="13"/><line x1="300" y1="0" x2="300" y2="600" stroke="#c2b6ae" stroke-width="13"/></pattern><pattern id="poche" patternUnits="userSpaceOnUse" width="120" height="120" patternTransform="rotate(45)"><rect width="120" height="120" fill="#eceae9"/><line x1="0" y1="0" x2="0" y2="120" stroke="#c2b6ae" stroke-width="12.6"/></pattern><mask id="arch-knockout-1ky5qgb-zg-0" maskUnits="userSpaceOnUse" x="12199.62" y="-3877.06" width="9067.8" height="5614.42"><rect x="12199.62" y="-3877.06" width="9067.8" height="5614.42" fill="#ffffff"/><path d="M 15893.32,-1382.33 L 17573.72,-1382.33 L 17573.72,-1102.33 L 15893.32,-1102.33 Z M 16402.34,-1141.33 L 17064.7,-1141.33 L 17064.7,-903.33 L 16402.34,-903.33 Z" fill="#000000"/></mask><mask id="arch-knockout-1ky5qgb-zg-1" maskUnits="userSpaceOnUse" x="12225.53" y="17983.2" width="9015.98" height="5358.38"><rect x="12225.53" y="17983.2" width="9015.98" height="5358.38" fill="#ffffff"/><path d="M 15971.12,20908.49 L 17495.92,20908.49 L 17495.92,21188.49 L 15971.12,21188.49 Z M 16402.34,21149.49 L 17064.7,21149.49 L 17064.7,21387.49 L 16402.34,21387.49 Z" fill="#000000"/></mask><mask id="arch-knockout-1ky5qgb-zg-2" maskUnits="userSpaceOnUse" x="-12.19" y="1432.56" width="2691.38" height="2209.8"><rect x="-12.19" y="1432.56" width="2691.38" height="2209.8" fill="#ffffff"/><path d="M 1010.1,2357.46 L 1656.9,2357.46 L 1656.9,2637.46 L 1010.1,2637.46 Z M 1050.05,2598.46 L 1616.95,2598.46 L 1616.95,2836.46 L 1050.05,2836.46 Z" fill="#000000"/></mask><mask id="arch-knockout-1ky5qgb-zg-3" maskUnits="userSpaceOnUse" x="0" y="10872.22" width="2691.38" height="2234.18"><rect x="0" y="10872.22" width="2691.38" height="2234.18" fill="#ffffff"/><path d="M 1022.29,11809.31 L 1669.09,11809.31 L 1669.09,12089.31 L 1022.29,12089.31 Z M 1062.24,12050.31 L 1629.15,12050.31 L 1629.15,12288.31 L 1062.24,12288.31 Z" fill="#000000"/></mask><mask id="arch-knockout-1ky5qgb-zg-4" maskUnits="userSpaceOnUse" x="30787.85" y="1380.74" width="2615.18" height="2261.62"><rect x="30787.85" y="1380.74" width="2615.18" height="2261.62" fill="#ffffff"/><path d="M 31772.04,2331.55 L 32418.84,2331.55 L 32418.84,2611.55 L 31772.04,2611.55 Z M 31811.99,2572.55 L 32378.89,2572.55 L 32378.89,2810.55 L 31811.99,2810.55 Z" fill="#000000"/></mask><mask id="arch-knockout-1ky5qgb-zg-5" maskUnits="userSpaceOnUse" x="30775.66" y="10872.22" width="2615.18" height="2286"><rect x="30775.66" y="10872.22" width="2615.18" height="2286" fill="#ffffff"/><path d="M 31759.85,11835.22 L 32406.65,11835.22 L 32406.65,12115.22 L 31759.85,12115.22 Z M 31799.79,12076.22 L 32366.7,12076.22 L 32366.7,12314.22 L 31799.79,12314.22 Z" fill="#000000"/></mask></defs>
+<defs><pattern id="hatch-brick" patternUnits="userSpaceOnUse" width="360" height="168"><rect width="360" height="168" fill="#eceae9"/><line x1="0" y1="168" x2="360" y2="168" stroke="#c2b6ae" stroke-width="10.8"/><line x1="0" y1="84" x2="360" y2="84" stroke="#c2b6ae" stroke-width="10.8"/><line x1="180" y1="0" x2="180" y2="84" stroke="#c2b6ae" stroke-width="10.8"/><line x1="0" y1="84" x2="0" y2="168" stroke="#c2b6ae" stroke-width="10.8"/><line x1="360" y1="84" x2="360" y2="168" stroke="#c2b6ae" stroke-width="10.8"/></pattern><pattern id="hatch-paving" patternUnits="userSpaceOnUse" width="600" height="600"><line x1="0" y1="300" x2="600" y2="300" stroke="#c2b6ae" stroke-width="13"/><line x1="300" y1="0" x2="300" y2="600" stroke="#c2b6ae" stroke-width="13"/></pattern><pattern id="poche" patternUnits="userSpaceOnUse" width="120" height="120" patternTransform="rotate(45)"><rect width="120" height="120" fill="#eceae9"/><line x1="0" y1="0" x2="0" y2="120" stroke="#c2b6ae" stroke-width="12.6"/></pattern><mask id="arch-knockout-1ky5qgb-zg-0" maskUnits="userSpaceOnUse" x="12199.62" y="-3877.06" width="9067.8" height="5614.42"><rect x="12199.62" y="-3877.06" width="9067.8" height="5614.42" fill="#ffffff"/><path d="M 15893.32,-1382.33 L 17573.72,-1382.33 L 17573.72,-1102.33 L 15893.32,-1102.33 Z M 16402.34,-1141.33 L 17064.7,-1141.33 L 17064.7,-903.33 L 16402.34,-903.33 Z" fill="#000000"/></mask><mask id="arch-knockout-1ky5qgb-zg-1" maskUnits="userSpaceOnUse" x="12225.53" y="17983.2" width="9015.98" height="5358.38"><rect x="12225.53" y="17983.2" width="9015.98" height="5358.38" fill="#ffffff"/><path d="M 15971.12,20908.49 L 17495.92,20908.49 L 17495.92,21188.49 L 15971.12,21188.49 Z M 16402.34,21149.49 L 17064.7,21149.49 L 17064.7,21387.49 L 16402.34,21387.49 Z" fill="#000000"/></mask><mask id="arch-knockout-1ky5qgb-zg-2" maskUnits="userSpaceOnUse" x="-12.19" y="1432.56" width="2691.38" height="2209.8"><rect x="-12.19" y="1432.56" width="2691.38" height="2209.8" fill="#ffffff"/><path d="M 1010.1,2357.46 L 1656.9,2357.46 L 1656.9,2637.46 L 1010.1,2637.46 Z M 1050.05,2598.46 L 1616.95,2598.46 L 1616.95,2836.46 L 1050.05,2836.46 Z" fill="#000000"/></mask><mask id="arch-knockout-1ky5qgb-zg-3" maskUnits="userSpaceOnUse" x="0" y="10872.22" width="2691.38" height="2234.18"><rect x="0" y="10872.22" width="2691.38" height="2234.18" fill="#ffffff"/><path d="M 1022.29,11809.31 L 1669.09,11809.31 L 1669.09,12089.31 L 1022.29,12089.31 Z M 1062.24,12050.31 L 1629.15,12050.31 L 1629.15,12288.31 L 1062.24,12288.31 Z" fill="#000000"/></mask><mask id="arch-knockout-1ky5qgb-zg-4" maskUnits="userSpaceOnUse" x="30787.85" y="1380.74" width="2615.18" height="2261.62"><rect x="30787.85" y="1380.74" width="2615.18" height="2261.62" fill="#ffffff"/><path d="M 31772.04,2331.55 L 32418.84,2331.55 L 32418.84,2611.55 L 31772.04,2611.55 Z M 31811.99,2572.55 L 32378.89,2572.55 L 32378.89,2810.55 L 31811.99,2810.55 Z" fill="#000000"/></mask><mask id="arch-knockout-1ky5qgb-zg-5" maskUnits="userSpaceOnUse" x="30775.66" y="10872.22" width="2615.18" height="2286"><rect x="30775.66" y="10872.22" width="2615.18" height="2286" fill="#ffffff"/><path d="M 31759.85,11835.22 L 32406.65,11835.22 L 32406.65,12115.22 L 31759.85,12115.22 Z M 31799.79,12076.22 L 32366.7,12076.22 L 32366.7,12314.22 L 31799.79,12314.22 Z" fill="#000000"/></mask></defs>
 <rect x="-5052.86" y="-15258.01" width="42000" height="59400" fill="#ffffff"/>
 <g id="A-FLOR" inkscape:groupmode="layer" inkscape:label="A-FLOR">
 <polygon points="12999.72,1874.52 20467.32,1874.52 20467.32,10792.97 12999.72,10792.97" fill="#fbfaf7"/>
@@ -192,16 +192,16 @@ m-687 -344 c0 -33 -4 -60 -10 -60 -6 0 -10 27 -10 60 0 33 4 60 10 60 6 0 10
 <path d="M 12225.53,23341.58 L 21241.51,23341.58 L 21241.51,26084.78 L 12225.53,26084.78 Z" fill="url(#hatch-paving)" fill-rule="nonzero"/>
 <polygon points="12225.53,23341.58 21241.51,23341.58 21241.51,26084.78 12225.53,26084.78" fill="none" stroke="#9a9488" stroke-width="13"/>
 <polygon points="-12.19,1432.56 2679.19,1432.56 2679.19,3642.36 -12.19,3642.36" fill="#f1efeb"/>
-<path d="M -12.19,1432.56 L 2679.19,1432.56 L 2679.19,3642.36 L -12.19,3642.36 Z" fill="url(#hatch-deck)" fill-rule="nonzero" mask="url(#arch-knockout-1ky5qgb-zg-2)"/>
+<path d="M -12.19,1432.56 L 2679.19,1432.56 L 2679.19,3642.36 L -12.19,3642.36 Z" fill="url(#hatch-paving)" fill-rule="nonzero" mask="url(#arch-knockout-1ky5qgb-zg-2)"/>
 <polygon points="-12.19,1432.56 2679.19,1432.56 2679.19,3642.36 -12.19,3642.36" fill="none" stroke="#9a9488" stroke-width="13"/>
 <polygon points="0,10872.22 2691.38,10872.22 2691.38,13106.4 0,13106.4" fill="#f1efeb"/>
-<path d="M 0,10872.22 L 2691.38,10872.22 L 2691.38,13106.4 L 0,13106.4 Z" fill="url(#hatch-deck)" fill-rule="nonzero" mask="url(#arch-knockout-1ky5qgb-zg-3)"/>
+<path d="M 0,10872.22 L 2691.38,10872.22 L 2691.38,13106.4 L 0,13106.4 Z" fill="url(#hatch-paving)" fill-rule="nonzero" mask="url(#arch-knockout-1ky5qgb-zg-3)"/>
 <polygon points="0,10872.22 2691.38,10872.22 2691.38,13106.4 0,13106.4" fill="none" stroke="#9a9488" stroke-width="13"/>
 <polygon points="30787.85,1380.74 33403.03,1380.74 33403.03,3642.36 30787.85,3642.36" fill="#f1efeb"/>
-<path d="M 30787.85,1380.74 L 33403.03,1380.74 L 33403.03,3642.36 L 30787.85,3642.36 Z" fill="url(#hatch-deck)" fill-rule="nonzero" mask="url(#arch-knockout-1ky5qgb-zg-4)"/>
+<path d="M 30787.85,1380.74 L 33403.03,1380.74 L 33403.03,3642.36 L 30787.85,3642.36 Z" fill="url(#hatch-paving)" fill-rule="nonzero" mask="url(#arch-knockout-1ky5qgb-zg-4)"/>
 <polygon points="30787.85,1380.74 33403.03,1380.74 33403.03,3642.36 30787.85,3642.36" fill="none" stroke="#9a9488" stroke-width="13"/>
 <polygon points="30775.66,10872.22 33390.84,10872.22 33390.84,13158.22 30775.66,13158.22" fill="#f1efeb"/>
-<path d="M 30775.66,10872.22 L 33390.84,10872.22 L 33390.84,13158.22 L 30775.66,13158.22 Z" fill="url(#hatch-deck)" fill-rule="nonzero" mask="url(#arch-knockout-1ky5qgb-zg-5)"/>
+<path d="M 30775.66,10872.22 L 33390.84,10872.22 L 33390.84,13158.22 L 30775.66,13158.22 Z" fill="url(#hatch-paving)" fill-rule="nonzero" mask="url(#arch-knockout-1ky5qgb-zg-5)"/>
 <polygon points="30775.66,10872.22 33390.84,10872.22 33390.84,13158.22 30775.66,13158.22" fill="none" stroke="#9a9488" stroke-width="13"/>
 <text x="16733.52" y="-1242.33" font-size="200" fill="#9a9488" text-anchor="middle" dominant-baseline="central" font-weight="600">Entrance Portico</text>
 <text x="16733.52" y="-1022.33" font-size="170" fill="#9a9488" text-anchor="middle" dominant-baseline="central">47.7 m²</text>
@@ -461,11 +461,11 @@ m-687 -344 c0 -33 -4 -60 -10 -60 -6 0 -10 27 -10 60 0 33 4 60 10 60 6 0 10
 <line x1="182.88" y1="-6400.8" x2="33284.16" y2="-6400.8" stroke="#0E5484" stroke-width="18"/>
 <line x1="267.73" y1="-6315.95" x2="98.03" y2="-6485.65" stroke="#0E5484" stroke-width="18"/>
 <line x1="33369.01" y1="-6315.95" x2="33199.31" y2="-6485.65" stroke="#0E5484" stroke-width="18"/>
-<text x="16733.52" y="-6225.8" font-size="250" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(0 16733.52 -6225.8)">33101.28</text>
+<text x="16733.52" y="-6225.8" font-size="250" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(0 16733.52 -6225.8)">108 ft 7 in</text>
 <line x1="-1508.76" y1="0" x2="-1508.76" y2="19644.36" stroke="#0E5484" stroke-width="18"/>
 <line x1="-1593.61" y1="84.85" x2="-1423.91" y2="-84.85" stroke="#0E5484" stroke-width="18"/>
 <line x1="-1593.61" y1="19729.21" x2="-1423.91" y2="19559.51" stroke="#0E5484" stroke-width="18"/>
-<text x="-1683.76" y="9822.18" font-size="250" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(90 -1683.76 9822.18)">19644.36</text>
+<text x="-1683.76" y="9822.18" font-size="250" fill="#0E5484" text-anchor="middle" dominant-baseline="central" transform="rotate(90 -1683.76 9822.18)">64 ft 5 in</text>
 </g>
 <g id="A-ANNO" inkscape:groupmode="layer" inkscape:label="A-ANNO">
 <polygon points="-1508.76,28464.78 4641.24,28464.78 4641.24,36284.78 -1508.76,36284.78" fill="none" stroke="#333333" stroke-width="18"/>
@@ -582,24 +582,20 @@ m-687 -344 c0 -33 -4 -60 -10 -60 -6 0 -10 27 -10 60 0 33 4 60 10 60 6 0 10
 <text x="-1436.76" y="36114.78" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central" font-weight="600">TOTAL</text>
 <text x="3169.24" y="36114.78" font-size="190" fill="#333333" text-anchor="end" dominant-baseline="central" font-weight="600">458.13</text>
 <text x="4569.24" y="36114.78" font-size="190" fill="#333333" text-anchor="end" dominant-baseline="central" font-weight="600">400.20</text>
-<polygon points="4941.24,28464.78 7641.24,28464.78 7641.24,30164.78 4941.24,30164.78" fill="none" stroke="#333333" stroke-width="18"/>
+<polygon points="4941.24,28464.78 7641.24,28464.78 7641.24,29824.78 4941.24,29824.78" fill="none" stroke="#333333" stroke-width="18"/>
 <text x="4995.24" y="28634.78" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central" font-weight="600">LEGEND</text>
 <line x1="4941.24" y1="28804.78" x2="7641.24" y2="28804.78" stroke="#333333" stroke-width="18"/>
 <path d="M 4995.24,28872.78 L 5387.24,28872.78 L 5387.24,29076.78 L 4995.24,29076.78 Z" fill="url(#hatch-brick)" fill-rule="nonzero"/>
 <polygon points="4995.24,28872.78 5387.24,28872.78 5387.24,29076.78 4995.24,29076.78" fill="none" stroke="#333333" stroke-width="18"/>
 <text x="5495.24" y="28974.78" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">brick</text>
 <line x1="4941.24" y1="29144.78" x2="7641.24" y2="29144.78" stroke="#333333" stroke-width="13"/>
-<path d="M 668,198 L 1060,198 L 1060,402 L 668,402 Z" transform="translate(4327.24 29014.78) scale(1)" fill="url(#hatch-deck)" fill-rule="nonzero"/>
+<path d="M 104,198 L 496,198 L 496,402 L 104,402 Z" transform="translate(4891.24 29014.78) scale(1)" fill="url(#hatch-paving)" fill-rule="nonzero"/>
 <polygon points="4995.24,29212.78 5387.24,29212.78 5387.24,29416.78 4995.24,29416.78" fill="none" stroke="#333333" stroke-width="18"/>
-<text x="5495.24" y="29314.78" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">deck</text>
+<text x="5495.24" y="29314.78" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">paving</text>
 <line x1="4941.24" y1="29484.78" x2="7641.24" y2="29484.78" stroke="#333333" stroke-width="13"/>
-<path d="M 104,198 L 496,198 L 496,402 L 104,402 Z" transform="translate(4891.24 29354.78) scale(1)" fill="url(#hatch-paving)" fill-rule="nonzero"/>
+<path d="M 4995.24,29552.78 L 5387.24,29552.78 L 5387.24,29756.78 L 4995.24,29756.78 Z" fill="url(#poche)" fill-rule="nonzero"/>
 <polygon points="4995.24,29552.78 5387.24,29552.78 5387.24,29756.78 4995.24,29756.78" fill="none" stroke="#333333" stroke-width="18"/>
-<text x="5495.24" y="29654.78" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">paving</text>
-<line x1="4941.24" y1="29824.78" x2="7641.24" y2="29824.78" stroke="#333333" stroke-width="13"/>
-<path d="M 4995.24,29892.78 L 5387.24,29892.78 L 5387.24,30096.78 L 4995.24,30096.78 Z" fill="url(#poche)" fill-rule="nonzero"/>
-<polygon points="4995.24,29892.78 5387.24,29892.78 5387.24,30096.78 4995.24,30096.78" fill="none" stroke="#333333" stroke-width="18"/>
-<text x="5495.24" y="29994.78" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">poche</text>
+<text x="5495.24" y="29654.78" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">poche</text>
 <polygon points="7941.24,28464.78 15291.24,28464.78 15291.24,33224.78 7941.24,33224.78" fill="none" stroke="#333333" stroke-width="18"/>
 <text x="8088.24" y="28634.78" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central" font-weight="600">NOTES</text>
 <line x1="7941.24" y1="28804.78" x2="15291.24" y2="28804.78" stroke="#333333" stroke-width="18"/>
@@ -608,9 +604,9 @@ m-687 -344 c0 -33 -4 -60 -10 -60 -6 0 -10 27 -10 60 0 33 4 60 10 60 6 0 10
 <text x="8291.24" y="29314.78" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">principal floor, Monticello Recording Project</text>
 <text x="8291.24" y="29654.78" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">(1989-1992), Library of Congress.</text>
 <text x="8144.24" y="29994.78" font-size="190" fill="#333333" text-anchor="end" dominant-baseline="central">2.</text>
-<text x="8291.24" y="29994.78" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">From the sheet: the size it prints in every named room,</text>
-<text x="8291.24" y="30334.78" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">the porticos and the porches. One foot is drawn as 304.8</text>
-<text x="8291.24" y="30674.78" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">mm.</text>
+<text x="8291.24" y="29994.78" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">From the sheet: the size it prints in every room it</text>
+<text x="8291.24" y="30334.78" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">sizes, the porticos and the porches. One foot is drawn as</text>
+<text x="8291.24" y="30674.78" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">304.8 mm.</text>
 <text x="8144.24" y="31014.78" font-size="190" fill="#333333" text-anchor="end" dominant-baseline="central">3.</text>
 <text x="8291.24" y="31014.78" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">Read off the sheet by this drawing: where each room sits,</text>
 <text x="8291.24" y="31354.78" font-size="190" fill="#333333" text-anchor="start" dominant-baseline="central">the walls' thicknesses, the angled corners, the columns</text>
@@ -625,37 +621,34 @@ m-687 -344 c0 -33 -4 -60 -10 -60 -6 0 -10 27 -10 60 0 33 4 60 10 60 6 0 10
 <g><rect x="-1508.76" y="26584.78" width="1000" height="140" fill="#333333"/><rect x="-508.76" y="26584.78" width="1000" height="140" fill="none" stroke="#333333" stroke-width="18"/><text x="-1508.76" y="26924.78" font-size="200" fill="#333333" text-anchor="start" dominant-baseline="central">0</text><text x="491.24" y="26924.78" font-size="200" fill="#333333" text-anchor="middle" dominant-baseline="central">2 m</text></g>
 <g><rect x="30003.03" y="26584.78" width="3400" height="1380" fill="none" stroke="#333333" stroke-width="18"/><text x="30173.03" y="26814.78" font-size="152" fill="#888888" dominant-baseline="central">PROJECT</text><text x="33233.03" y="26814.78" font-size="190" fill="#333333" text-anchor="end" dominant-baseline="central">Monticello</text><text x="30173.03" y="27274.78" font-size="152" fill="#888888" dominant-baseline="central">DRAWN BY</text><text x="33233.03" y="27274.78" font-size="190" fill="#333333" text-anchor="end" dominant-baseline="central">ArchLang</text><line x1="30003.03" y1="27044.78" x2="33403.03" y2="27044.78" stroke="#333333" stroke-width="9"/><text x="30173.03" y="27734.78" font-size="152" fill="#888888" dominant-baseline="central">SCALE</text><text x="33233.03" y="27734.78" font-size="190" fill="#333333" text-anchor="end" dominant-baseline="central">1:100</text><line x1="30003.03" y1="27504.78" x2="33403.03" y2="27504.78" stroke="#333333" stroke-width="9"/></g>
 </svg>
-<rect x="1005" y="647.1" width="477" height="123.9" rx="14" fill="#171b23" filter="url(#chipShadow)"/>
-<text x="1023" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="600" fill="#a78bff" text-anchor="start">let</text>
-<text x="1059" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">xn</text>
-<text x="1077" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">(</text>
-<text x="1086" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">u</text>
-<text x="1095" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">)</text>
-<text x="1113" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">=</text>
-<text x="1131" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">AX</text>
-<text x="1158" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">-</text>
-<text x="1176" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">u</text>
-<text x="1194" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">*</text>
-<text x="1212" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">F</text>
-<text x="1023" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="600" fill="#a78bff" text-anchor="start">let</text>
-<text x="1059" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">xs</text>
-<text x="1077" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">(</text>
-<text x="1086" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">u</text>
-<text x="1095" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">)</text>
-<text x="1113" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">=</text>
-<text x="1131" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">AX</text>
-<text x="1158" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">+</text>
-<text x="1176" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">u</text>
-<text x="1194" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">*</text>
-<text x="1212" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">F</text>
-<text x="1023" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="600" fill="#a78bff" text-anchor="start">let</text>
-<text x="1059" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">yy</text>
-<text x="1077" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">(</text>
-<text x="1086" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">v</text>
-<text x="1095" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">)</text>
-<text x="1113" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">=</text>
-<text x="1131" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">v</text>
-<text x="1149" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">*</text>
-<text x="1167" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">F</text>
-<text x="1041" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#7f8896" text-anchor="start"># down the sheet, from the wings' entrance face</text>
+<rect x="933" y="647.1" width="549" height="123.9" rx="14" fill="#171b23" filter="url(#chipShadow)"/>
+<text x="951" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="600" fill="#a78bff" text-anchor="start">let</text>
+<text x="987" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">AX</text>
+<text x="1014" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">=</text>
+<text x="1032" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">54.9</text>
+<text x="1077" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">*</text>
+<text x="1095" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">F</text>
+<text x="969" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#7f8896" text-anchor="start"># the axis, from the outer edge of the north-east porch</text>
+<text x="951" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="600" fill="#a78bff" text-anchor="start">let</text>
+<text x="987" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">xn</text>
+<text x="1005" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">(</text>
+<text x="1014" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">u</text>
+<text x="1023" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">)</text>
+<text x="1041" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">=</text>
+<text x="1059" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">AX</text>
+<text x="1086" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">-</text>
+<text x="1104" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">u</text>
+<text x="1122" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">*</text>
+<text x="1140" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">F</text>
+<text x="951" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="600" fill="#a78bff" text-anchor="start">let</text>
+<text x="987" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">xs</text>
+<text x="1005" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">(</text>
+<text x="1014" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">u</text>
+<text x="1023" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">)</text>
+<text x="1041" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">=</text>
+<text x="1059" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">AX</text>
+<text x="1086" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">+</text>
+<text x="1104" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">u</text>
+<text x="1122" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">*</text>
+<text x="1140" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">F</text>
 </svg>

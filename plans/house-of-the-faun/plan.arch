@@ -1,5 +1,5 @@
 # The House of the Faun, Pompeii (VI.xii). Drawn after August Mau, Pompeii: Its Life and Art,
-# translated by Francis W. Kelsey (1899), chapter XXXVI, Fig. 137, "Plan of the house of the
+# translated by Francis W. Kelsey, revised edition (1902), chapter XXXVI, Fig. 137, "Plan of the house of the
 # Faun", and after Mau's text on the house:
 #
 #   the block (VI.xii)        "approximately 315 by 115 feet"
@@ -12,8 +12,8 @@
 # by that bar: this drawing's reading. Scaled so, the block comes out about 92 by 33 m, a
 # little under Mau's 315 by 115 feet (96 by 35 m), and the atrium, wall to wall, about 14.8
 # by 9.0 m against his 53 by 33 feet; both of his figures are "approximately". The rooms
-# carry the names of Mau's legend; a room his legend leaves unnamed carries its letter, and
-# the two peristyles are called by theirs, G and K.
+# carry the names of Mau's legend; a room his legend leaves unnamed, or too small for its
+# name (the broad niche v), carries its letter, and the two peristyles are called by theirs.
 # The figure prints no north point. Mau's text puts "the street at the north end of the
 # insula" at the rear of the second peristyle, so north is to the right, as the sheet shows.
 #
@@ -36,7 +36,7 @@ plan "The House of the Faun, Pompeii" {
   north right
   schedule rooms
   legend
-  notes "Drawn after August Mau, Pompeii: Its Life and Art, tr. F. W. Kelsey (1899), ch. XXXVI, Fig. 137." "Every size is scaled off Fig. 137 by its printed scale of metres: this drawing's reading. Mau's text gives the block as about 315 by 115 ft and the Tuscan atrium as about 53 by 33 ft." "Room names follow Mau's legend; a room it leaves unnamed carries its letter, and the two peristyles are called G and K." "The street fronts are drawn stepped, square to the block. Not drawn: impluvia, gardens, stairs, fittings."
+  notes "Drawn after August Mau, Pompeii: Its Life and Art, tr. F. W. Kelsey, revised edition (1902), ch. XXXVI, Fig. 137." "Every size is scaled off Fig. 137 by its printed scale of metres: this drawing's reading. Mau's text gives the block as about 315 by 115 ft and the Tuscan atrium as about 53 by 33 ft." "Room names follow Mau's legend; a room it leaves unnamed, or too small for its name, carries its letter, and the two peristyles are called G and K." "The street fronts are drawn stepped, square to the block. Not drawn: impluvia, gardens, stairs, fittings."
   accTitle "The House of the Faun, after Mau's plan"
   accDescr "A house filling a whole Pompeian block, about 92 by 33 metres. From the street on the left, between four shops, the fauces lead into the large Tuscan atrium and a vestibule into the small tetrastyle atrium beside it. Behind the atria the tablinum opens on a peristyle; beyond it the exedra opens on a larger peristyle, a colonnaded garden filling the rear of the block, with a row of small rooms along its far wall."
 
@@ -76,8 +76,8 @@ plan "The House of the Faun, Pompeii" {
   room id=d2 at (26 * M, 30.4 * M) size (4 * M)x(4.2 * M) label "Room d'"
   room id=peristyle1 at (30 * M, 1.9 * M) size (19.6 * M)x(23.4 * M) label "Peristyle G"
   room id=m at (30 * M, 25.3 * M) size (19.6 * M)x(2 * M) label "Room m"
-  room id=n2 at (30 * M, 27.3 * M) size (3.4 * M)x(7.3 * M) label "Room n'"
-  room id=n at (33.4 * M, 27.3 * M) size (2.2 * M)x(7.3 * M) label "Room n"
+  room id=n2 at (30 * M, 27.3 * M) size (3.4 * M)x(7.3 * M) label "n'"
+  room id=n at (33.4 * M, 27.3 * M) size (2.2 * M)x(7.3 * M) label "n"
   room id=bath at (35.6 * M, 27.3 * M) size (3 * M)x(3.7 * M) label "Bath" uses utility
   room id=bath2 at (35.6 * M, 31 * M) size (3 * M)x(3.6 * M) label "Bath" uses utility
   room id=kitchen at (38.6 * M, 27.3 * M) size (9 * M)x(7.3 * M) label "Kitchen" uses utility
@@ -87,11 +87,11 @@ plan "The House of the Faun, Pompeii" {
   room id=dining_i at (49.6 * M, 14.9 * M) size (5.7 * M)x(6.1 * M) label "Dining room" uses hall
   room id=p at (49.6 * M, 21 * M) size (5.7 * M)x(2.3 * M) label "Room p"
   room id=bedroom at (49.6 * M, 23.3 * M) size (5.7 * M)x(4 * M) label "Bedroom" uses hall
-  room id=w at (89.9 * M, 10.2 * M) size (1.8 * M)x(3.4 * M) label "Room w"
-  room id=niche at (89.9 * M, 13.6 * M) size (2.3 * M)x(5 * M) label "Niche"
-  room id=u at (89.9 * M, 18.6 * M) size (2.7 * M)x(2.9 * M) label "Room u"
-  room id=t at (89.9 * M, 21.5 * M) size (3 * M)x(3.5 * M) label "Room t"
-  room id=s at (89.9 * M, 25 * M) size (3.3 * M)x(2.6 * M) label "Room s"
+  room id=w at (89.9 * M, 10.2 * M) size (1.8 * M)x(3.4 * M) label "w"
+  room id=niche at (89.9 * M, 13.6 * M) size (2.3 * M)x(5 * M) label "v"
+  room id=u at (89.9 * M, 18.6 * M) size (2.7 * M)x(2.9 * M) label "u"
+  room id=t at (89.9 * M, 21.5 * M) size (3 * M)x(3.5 * M) label "t"
+  room id=s at (89.9 * M, 25 * M) size (3.3 * M)x(2.6 * M) label "s"
   room id=doorkeeper at (89.9 * M, 27.6 * M) size (3.6 * M)x(3 * M) label "Doorkeeper"
   room id=gardener at (89.9 * M, 30.6 * M) size (3.9 * M)x(4 * M) label "Gardener"
   room id=peristyle2 polygon (55.3 * M, 1.9 * M) (90.9 * M, 1.9 * M) (90.9 * M, 10.2 * M) (89.9 * M, 10.2 * M) (89.9 * M, 34.6 * M) (55.3 * M, 34.6 * M) label "Peristyle K"
@@ -179,14 +179,15 @@ plan "The House of the Faun, Pompeii" {
       pillar((16.4 + 4.8 * i) * M, (23.8 + 3.3 * j) * M, 0.6 * M)
     }
   }
-  # The peristyle G: eight a side across the ends, ten down the long sides, corners shared.
-  for i in 0..8 {
-    pillar((34.4 + 12.2 * i / 7) * M, 5.8 * M, 0.45 * M)
-    pillar((34.4 + 12.2 * i / 7) * M, 21.7 * M, 0.45 * M)
+  # The peristyle G, as Fig. 137 draws it: seven across each end, nine down each long side,
+  # corners shared.
+  for i in 0..7 {
+    pillar((34.4 + 12.2 * i / 6) * M, 5.8 * M, 0.45 * M)
+    pillar((34.4 + 12.2 * i / 6) * M, 21.7 * M, 0.45 * M)
   }
-  for j in 1..9 {
-    pillar(34.4 * M, (5.8 + 15.9 * j / 9) * M, 0.45 * M)
-    pillar(46.6 * M, (5.8 + 15.9 * j / 9) * M, 0.45 * M)
+  for j in 1..8 {
+    pillar(34.4 * M, (5.8 + 15.9 * j / 8) * M, 0.45 * M)
+    pillar(46.6 * M, (5.8 + 15.9 * j / 8) * M, 0.45 * M)
   }
   # The peristyle K: thirteen across each end, eleven down each long side.
   for i in 0..13 {
@@ -199,10 +200,10 @@ plan "The House of the Faun, Pompeii" {
   }
 
   # ---- dimensions --------------------------------------------------------------------------
-  # Along the block, from the front of shop 1 to the far wall of the peristyle K, and across
-  # it at the rear.
-  dim (2.1 * M, -1.2 * M)->(91.2 * M, -1.2 * M) offset 0
-  dim (96 * M, 1.6 * M)->(96 * M, 34.9 * M) offset 0
+  # Along the whole block, from the front of shop 1 to the back of the rear rooms, and across
+  # it at the rear: this drawing's readings, printed to the nearest tenth of a metre.
+  dim (2.1 * M, -1.2 * M)->(94.1 * M, -1.2 * M) offset 0 text "92.0 m"
+  dim (96 * M, 1.6 * M)->(96 * M, 34.9 * M) offset 0 text "33.3 m"
 
   title {
     project "The House of the Faun"

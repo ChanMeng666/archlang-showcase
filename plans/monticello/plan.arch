@@ -1,9 +1,10 @@
 # Monticello, the principal floor. Drawn after HABS VA-241, sheet 3 of 32, the plan of the
-# principal floor, drawn for the Monticello Recording Project (1989-1992) and held by the
+# principal floor (the sheet's own title is "FIRST FLOOR PLAN"), drawn for the Monticello Recording Project (1989-1992) and held by the
 # Library of Congress. The sheet is drawn with the entrance front to the top, as
 # here; north is to the left.
 #
-# FROM THE SHEET. The size it prints in each room, feet and inches, inside the walls:
+# FROM THE SHEET. The size it prints in each room it sizes, feet and inches, inside the walls
+# (the privy is named but not sized, and nor are the stair halls and closets):
 #
 #   Entrance Hall    27'-11" x 23'-9"     Parlour          27'-3" x 23'-8"
 #   North Octagon    14'-10" x 15'-3"     Library          14'-10" x 15'-3"
@@ -41,7 +42,7 @@ plan "Monticello, the principal floor" {
   north left
   schedule rooms
   legend
-  notes "Drawn after HABS VA-241, sheet 3 of 32, the plan of the principal floor, Monticello Recording Project (1989-1992), Library of Congress." "From the sheet: the size it prints in every named room, the porticos and the porches. One foot is drawn as 304.8 mm." "Read off the sheet by this drawing: where each room sits, the walls' thicknesses, the angled corners, the columns and steps, and the stair hall and closets, which the sheet does not size." "The south half's outer walls are drawn as the mirror of the north half. Not drawn: fireplaces, stairs, fittings, and the bed in its alcove."
+  notes "Drawn after HABS VA-241, sheet 3 of 32, the plan of the principal floor, Monticello Recording Project (1989-1992), Library of Congress." "From the sheet: the size it prints in every room it sizes, the porticos and the porches. One foot is drawn as 304.8 mm." "Read off the sheet by this drawing: where each room sits, the walls' thicknesses, the angled corners, the columns and steps, and the stair hall and closets, which the sheet does not size." "The south half's outer walls are drawn as the mirror of the north half. Not drawn: fireplaces, stairs, fittings, and the bed in its alcove."
   accTitle "Monticello's principal floor, after HABS VA-241 sheet 3"
   accDescr "A villa about 110 feet across. A columned portico leads into the entrance hall on the axis, and the hall into the parlour, whose angled bay opens on a second portico. Each side holds two square-ish rooms at the front, a passage, and at the back the dining room and tea room to the north, the bedroom and study cabinet to the south, joined by an open alcove. A piazza and a conservatory close the two ends, with a small porch at each corner."
 
@@ -232,10 +233,10 @@ plan "Monticello, the principal floor" {
       (xs(11.33), yy(59)) (xs(PG), yy(59)) (xs(PG), yy(76.58)) (xn(PG), yy(76.58)) label "Garden Portico"
   outdoor paving id=entrance_steps at (xn(PE), yy(-17.5)) size (2 * PE * F)x(4.78 * F)
   outdoor paving id=garden_steps at (xn(PG), yy(76.58)) size (2 * PG * F)x(9 * F)
-  outdoor deck id=porch_ne at (xn(UO + 0.45 + 8.83), yy(Y2 - 0.45 - 7.25)) size (8.83 * F)x(7.25 * F) label "Porch"
-  outdoor deck id=porch_nw at (xn(UW + 0.45 + 8.83), yy(Y8 + 0.45)) size (8.83 * F)x(7.33 * F) label "Porch"
-  outdoor deck id=porch_se at (xs(UO + 0.45), yy(Y2 - 0.45 - 7.42)) size (8.58 * F)x(7.42 * F) label "Porch"
-  outdoor deck id=porch_sw at (xs(UW + 0.45), yy(Y8 + 0.45)) size (8.58 * F)x(7.5 * F) label "Porch"
+  outdoor paving id=porch_ne at (xn(UO + 0.45 + 8.83), yy(Y2 - 0.45 - 7.25)) size (8.83 * F)x(7.25 * F) label "Porch"
+  outdoor paving id=porch_nw at (xn(UW + 0.45 + 8.83), yy(Y8 + 0.45)) size (8.83 * F)x(7.33 * F) label "Porch"
+  outdoor paving id=porch_se at (xs(UO + 0.45), yy(Y2 - 0.45 - 7.42)) size (8.58 * F)x(7.42 * F) label "Porch"
+  outdoor paving id=porch_sw at (xs(UW + 0.45), yy(Y8 + 0.45)) size (8.58 * F)x(7.5 * F) label "Porch"
 
   # The columns, 2'-7" thick (reading): four across the entrance front, and at the garden four
   # across the front with one more at each back corner.
@@ -255,9 +256,10 @@ plan "Monticello, the principal floor" {
 
   # ---- dimensions --------------------------------------------------------------------------
   # Across the house between the piazza's and the conservatory's outer faces, and down it from
-  # the wings' entrance face to the front of the parlour's bay.
-  dim (xn(UZ + 0.45), yy(-21))->(xs(UZ + 0.45), yy(-21)) offset 0
-  dim (xn(UZ + 6), 0)->(xn(UZ + 6), yy(YF + 0.45)) offset 0
+  # the wings' entrance face to the front of the parlour's bay. Both are this drawing's
+  # readings, printed to the nearest inch.
+  dim (xn(UZ + 0.45), yy(-21))->(xs(UZ + 0.45), yy(-21)) offset 0 text "108 ft 7 in"
+  dim (xn(UZ + 6), 0)->(xn(UZ + 6), yy(YF + 0.45)) offset 0 text "64 ft 5 in"
 
   title {
     project "Monticello"

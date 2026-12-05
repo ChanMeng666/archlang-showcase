@@ -1,28 +1,48 @@
 {
   "highlights": [
     {
-      "rect": [-2231, -2231, 4462, 4462],
+      "rect": [
+        -2231,
+        -250,
+        4462,
+        500
+      ],
       "n": 1,
       "label": "the cella, 12 1/2 feet across",
-      "side": "below",
+      "side": "above",
       "color": "#8052ff"
     },
     {
-      "rect": [650, -2800, 1250, 1100],
+      "rect": [
+        650,
+        -2800,
+        1250,
+        1100
+      ],
       "n": 2,
       "label": "one piece of wall, placed six times",
       "side": "right",
       "color": "#8052ff"
     },
     {
-      "rect": [-1100, -4300, 2200, 720],
+      "rect": [
+        -1100,
+        -4300,
+        2200,
+        720
+      ],
       "n": 3,
       "label": "sixteen columns from one table of sines",
       "side": "above",
       "color": "#8052ff"
     },
     {
-      "rect": [-5050, -700, 820, 1400],
+      "rect": [
+        -5050,
+        -700,
+        820,
+        1400
+      ],
       "n": 4,
       "label": "steps 24, 26 and 28 feet across",
       "side": "left",

@@ -700,6 +700,17 @@
         "w": 9996,
         "h": 4998
       }
+    },
+    {
+      "id": "threshold",
+      "kind": "paving",
+      "area_m2": 0.24,
+      "bbox": {
+        "x": -446.25,
+        "y": 2463.9149614992803,
+        "w": 892.5,
+        "h": 302.83503850071975
+      }
     }
   ],
   "heights": {
@@ -892,7 +903,7 @@
     "gross_internal_area_m2": 19.48,
     "gross_internal_area_all_levels_m2": 19.48,
     "net_floor_area_m2": 19.04,
-    "outdoor_area_m2": 54.28
+    "outdoor_area_m2": 54.52
   },
   "input_graph": {
     "cella": []

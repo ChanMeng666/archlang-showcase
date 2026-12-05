@@ -1355,7 +1355,7 @@
     },
     {
       "id": "porch_ne",
-      "kind": "deck",
+      "kind": "paving",
       "label": "Porch",
       "area_m2": 5.95,
       "bbox": {
@@ -1367,7 +1367,7 @@
     },
     {
       "id": "porch_nw",
-      "kind": "deck",
+      "kind": "paving",
       "label": "Porch",
       "area_m2": 6.01,
       "bbox": {
@@ -1379,7 +1379,7 @@
     },
     {
       "id": "porch_se",
-      "kind": "deck",
+      "kind": "paving",
       "label": "Porch",
       "area_m2": 5.91,
       "bbox": {
@@ -1391,7 +1391,7 @@
     },
     {
       "id": "porch_sw",
-      "kind": "deck",
+      "kind": "paving",
       "label": "Porch",
       "area_m2": 5.98,
       "bbox": {

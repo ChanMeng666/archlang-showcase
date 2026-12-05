@@ -158,7 +158,7 @@ plan "The Pantheon, Rome" {
       arc (0 - H, 0 - (0 - W)) radius RC cw (0 - H, 0 - (0 - XR)) arc (0 - H, 0 - XR) radius RR cw (0 - H, 0 - W)
       arc (s * (0 - W - H), 0 - s * (H + (0 - W))) radius RC cw (s * (0 - XU - H), 0 - s * (H + (0 - XU))) (s * (0 - XU - YU1), 0 - s * (YU1 + (0 - XU))) (s * (XU - YU1), 0 - s * (YU1 + XU)) (s * (XU - H), 0 - s * (H + XU)) (s * (W - H), 0 - s * (H + W))
       arc (0 - W, 0 - H) radius RC cw
-      label "Rotunda" uses hall
+      label "Rotunda" at (0, RI * 0.4) uses hall
 
   # ---- the entrance block ------------------------------------------------------------------
   # Its face stands 102 1/2 ft from the centre, down the sheet, 108 ft wide, with a passage 28 1/2 ft wide
@@ -216,13 +216,14 @@ plan "The Pantheon, Rome" {
       label "Portico"
 
   # ---- dimensions --------------------------------------------------------------------------
-  # The rotunda, 142 ft 6 in across inside: face to face on a line 22 1/2 degrees off the
-  # axes, between the recesses. Outside: the drum, down its right side (the north point takes
-  # the top corner), and the portico's width and the whole depth.
-  dim (0 - RI * 0.923880, RI * 0.382683)->(RI * 0.923880, 0 - RI * 0.382683) offset 0
-  dim (RO + 10 * F, 0 - RO)->(RO + 10 * F, RO) offset 0
-  dim (-56 * F, 160 * F)->(56 * F, 160 * F) offset 0
-  dim (0 - RO - 10 * F, 148.7 * F)->(0 - RO - 10 * F, 0 - RO) offset 0
+  # The rotunda, 142 ft 6 in across inside, straight across the middle between the side
+  # recesses. Outside: the drum, down its right side (the north point takes the top corner),
+  # the portico's width and the whole depth. Each prints in feet: Middleton's figure for the
+  # rotunda, and this drawing's readings, rounded, for the rest.
+  dim (0 - RI, 0)->(RI, 0) offset 0 text "142 ft 6 in"
+  dim (RO + 10 * F, 0 - RO)->(RO + 10 * F, RO) offset 0 text "182 ft 6 in"
+  dim (-56 * F, 160 * F)->(56 * F, 160 * F) offset 0 text "112 ft"
+  dim (0 - RO - 10 * F, 148.7 * F)->(0 - RO - 10 * F, 0 - RO) offset 0 text "240 ft"
 
   title {
     project "The Pantheon, Rome"

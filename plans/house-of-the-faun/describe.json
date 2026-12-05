@@ -1150,7 +1150,7 @@
       "uses": [],
       "room_type": "Room",
       "area_m2": 458.64,
-      "net_area_m2": 432.97,
+      "net_area_m2": 433.6,
       "bbox": {
         "x": 30000,
         "y": 1900,
@@ -1233,7 +1233,7 @@
     },
     {
       "id": "n2",
-      "label": "Room n'",
+      "label": "n'",
       "uses": [],
       "room_type": "Room",
       "area_m2": 24.82,
@@ -1271,7 +1271,7 @@
     },
     {
       "id": "n",
-      "label": "Room n",
+      "label": "n",
       "uses": [],
       "room_type": "Room",
       "area_m2": 16.06,
@@ -1664,7 +1664,7 @@
     },
     {
       "id": "w",
-      "label": "Room w",
+      "label": "w",
       "uses": [],
       "room_type": "Room",
       "area_m2": 6.12,
@@ -1700,7 +1700,7 @@
     },
     {
       "id": "niche",
-      "label": "Niche",
+      "label": "v",
       "uses": [],
       "room_type": "Room",
       "area_m2": 11.5,
@@ -1737,7 +1737,7 @@
     },
     {
       "id": "u",
-      "label": "Room u",
+      "label": "u",
       "uses": [],
       "room_type": "Room",
       "area_m2": 7.83,
@@ -1774,7 +1774,7 @@
     },
     {
       "id": "t",
-      "label": "Room t",
+      "label": "t",
       "uses": [],
       "room_type": "Room",
       "area_m2": 10.5,
@@ -1811,7 +1811,7 @@
     },
     {
       "id": "s",
-      "label": "Room s",
+      "label": "s",
       "uses": [],
       "room_type": "Room",
       "area_m2": 8.58,
@@ -4769,7 +4769,7 @@
     "floor_area_m2": 2889.05,
     "gross_internal_area_m2": 2814.95,
     "gross_internal_area_all_levels_m2": 2814.95,
-    "net_floor_area_m2": 2598.22
+    "net_floor_area_m2": 2598.85
   },
   "input_graph": {
     "shop1": [],
@@ -5526,9 +5526,9 @@
       }
     ],
     "walls": {
-      "total": 193,
+      "total": 189,
       "derived": 113,
-      "absolute": 80
+      "absolute": 76
     }
   },
   "schedule": [
@@ -5740,7 +5740,7 @@
       "id": "peristyle1",
       "name": "Peristyle G",
       "area_m2": 458.64,
-      "net_area_m2": 432.97
+      "net_area_m2": 433.6
     },
     {
       "no": "31",
@@ -5752,14 +5752,14 @@
     {
       "no": "32",
       "id": "n2",
-      "name": "Room n'",
+      "name": "n'",
       "area_m2": 24.82,
       "net_area_m2": 19.99
     },
     {
       "no": "33",
       "id": "n",
-      "name": "Room n",
+      "name": "n",
       "area_m2": 16.06,
       "net_area_m2": 11.86
     },
@@ -5829,35 +5829,35 @@
     {
       "no": "43",
       "id": "w",
-      "name": "Room w",
+      "name": "w",
       "area_m2": 6.12,
       "net_area_m2": 3.7
     },
     {
       "no": "44",
       "id": "niche",
-      "name": "Niche",
+      "name": "v",
       "area_m2": 11.5,
       "net_area_m2": 8.04
     },
     {
       "no": "45",
       "id": "u",
-      "name": "Room u",
+      "name": "u",
       "area_m2": 7.83,
       "net_area_m2": 5.3
     },
     {
       "no": "46",
       "id": "t",
-      "name": "Room t",
+      "name": "t",
       "area_m2": 10.5,
       "net_area_m2": 7.53
     },
     {
       "no": "47",
       "id": "s",
-      "name": "Room s",
+      "name": "s",
       "area_m2": 8.58,
       "net_area_m2": 5.94
     },
