@@ -1,0 +1,2 @@
+  lint coverage: skipped orientation (the plan declares no site).
+✓ ok

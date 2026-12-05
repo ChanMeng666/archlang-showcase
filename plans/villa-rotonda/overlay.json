@@ -1,33 +1,53 @@
 {
   "highlights": [
     {
-      "rect": [19000, 19000, 11000, 11000],
+      "rect": [
+        6203,
+        6203,
+        11156,
+        11156
+      ],
       "n": 1,
-      "label": "true arcs, exact πR²",
-      "side": "above",
+      "label": "the sala, 30 feet across",
+      "side": "below",
       "color": "#8052ff"
     },
     {
-      "rect": [12000, 0, 18000, 19000],
+      "rect": [
+        0,
+        0,
+        10041,
+        10487
+      ],
       "n": 2,
-      "label": "written once; turned three times",
-      "side": "above",
+      "label": "one corner, written once",
+      "side": "left",
       "color": "#8052ff"
     },
     {
-      "rect": [37000, 18900, 12000, 11200],
+      "rect": [
+        13521,
+        268,
+        9773,
+        5846
+      ],
       "n": 3,
-      "label": "hexastyle: 6 across, 2 returning",
+      "label": "a stanza, 15 x 26 feet",
       "side": "right",
       "color": "#8052ff"
     },
     {
-      "rect": [19000, 30000, 18000, 19000],
+      "rect": [
+        5712,
+        -9996,
+        12138,
+        9996
+      ],
       "n": 4,
-      "label": "181.00 m², like all four",
-      "side": "below",
+      "label": "six columns, the middle bay widened",
+      "side": "above",
       "color": "#8052ff"
     }
   ],
-  "note": "Palladio began it outside Vicenza in 1567. 1 — the hall is a `room circle`: its faces never go faceted and its area is exact πR². 2 — everything below the `component` line is written once and placed four times: unturned, 90, 180, 270. 3 — a column is a round wall stub, because only walls, rooms and openings survive a quarter turn exactly. 4 — the four subtotals agree because the geometry does, not because anyone typed them. 25 rooms, 819.03 m²."
+  "note": "Drawn after Palladio's plate in I quattro libri dell'architettura, Book II. 1: the sala is a `room circle`, 30 Vicentine feet across inside, its area computed from the circle. 2: the corner is a component placed four times, by `mirror x`, `mirror y` and `rotate 180`, because the villa is symmetric about both axes. 3: the room sizes the plate prints are drawn as printed, at 357 mm to the foot. 4: the four porticoes are one component turned four ways."
 }

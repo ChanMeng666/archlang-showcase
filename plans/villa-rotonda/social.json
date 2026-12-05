@@ -1,17 +1,14 @@
 {
   "title": "Villa La Rotonda",
-  "hook": "Palladio built a house a quarter turn leaves unchanged. So the source is one quarter, placed four times.",
-  "headline": [
-    "A quarter turn",
-    "changes nothing."
-  ],
-  "features": "{rooms} · {area} · 1 component × 4 · a true circle",
+  "hook": "Palladio's villa is symmetric about both axes, so the source is one corner, placed four times by reflection.",
+  "headline": ["One corner,", "placed four times."],
+  "features": "{rooms} · {area} · after Palladio's plate · {lint}",
   "url": "archlang.uk/showcase",
-  "codeLines": [283, 286],
+  "codeLines": [129, 132],
   "planCrop": {
-    "x": 0.244949,
-    "y": 0.09893,
-    "w": 0.555556,
-    "h": 0.39239
+    "x": 0.13942,
+    "y": 0.17023,
+    "w": 0.75084,
+    "h": 0.53032
   }
 }

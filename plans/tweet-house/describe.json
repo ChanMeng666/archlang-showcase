@@ -1,0 +1,298 @@
+{
+  "ok": true,
+  "plan": "Home",
+  "caption": "\"Home\" — a 2-room floor plan, 24 m² total: Living (16 m²), Bed (8 m²); 1 door, 2 windows, entrance via door_1.",
+  "units": "mm",
+  "bbox": {
+    "w": 6000,
+    "h": 4000
+  },
+  "bbox_outer": {
+    "w": 6200,
+    "h": 4200
+  },
+  "rooms": [
+    {
+      "id": "a",
+      "label": "Living",
+      "uses": [
+        "living"
+      ],
+      "room_type": "LivingRoom",
+      "area_m2": 16,
+      "net_area_m2": 14.63,
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "w": 4000,
+        "h": 4000
+      },
+      "floor_polygon": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 4000,
+          "y": 0
+        },
+        {
+          "x": 4000,
+          "y": 4000
+        },
+        {
+          "x": 0,
+          "y": 4000
+        }
+      ],
+      "adjacent": [
+        "b"
+      ]
+    },
+    {
+      "id": "b",
+      "label": "Bed",
+      "uses": [
+        "bedroom"
+      ],
+      "room_type": "MasterRoom",
+      "area_m2": 8,
+      "net_area_m2": 7.03,
+      "bbox": {
+        "x": 4000,
+        "y": 0,
+        "w": 2000,
+        "h": 4000
+      },
+      "floor_polygon": [
+        {
+          "x": 4000,
+          "y": 0
+        },
+        {
+          "x": 6000,
+          "y": 0
+        },
+        {
+          "x": 6000,
+          "y": 4000
+        },
+        {
+          "x": 4000,
+          "y": 4000
+        }
+      ],
+      "adjacent": [
+        "a"
+      ]
+    }
+  ],
+  "doors": [
+    {
+      "id": "door_1",
+      "between": [
+        "exterior",
+        "a"
+      ],
+      "width": 1000,
+      "relation": "on a.top at center"
+    }
+  ],
+  "windows": [
+    {
+      "id": "window_1",
+      "room": "a",
+      "width": 1000,
+      "relation": "on a.left",
+      "facing": "W"
+    },
+    {
+      "id": "window_2",
+      "room": "b",
+      "width": 1000,
+      "relation": "on b.right",
+      "facing": "E"
+    }
+  ],
+  "openings": [
+    {
+      "id": "a|b:open",
+      "between": [
+        "a",
+        "b"
+      ],
+      "width": 3800
+    }
+  ],
+  "furniture": [
+    {
+      "id": "bed_1",
+      "category": "bed",
+      "room": "b"
+    }
+  ],
+  "derived_walls": [
+    {
+      "from": "rooms",
+      "name": "exterior"
+    },
+    {
+      "from": "rooms",
+      "name": "a|b",
+      "between": [
+        "a",
+        "b"
+      ]
+    }
+  ],
+  "access": {
+    "entrances": [
+      "door_1"
+    ],
+    "hasEntrance": true,
+    "edges": [
+      {
+        "doorId": "door_1",
+        "kind": "door",
+        "between": [
+          "exterior",
+          "a"
+        ],
+        "nominalWidth": 1000,
+        "estimatedClearWidth": 940,
+        "hostCategory": "exterior",
+        "hostWallId": "exterior",
+        "exterior": true,
+        "ambiguous": false
+      },
+      {
+        "doorId": "a|b:open",
+        "kind": "opening",
+        "between": [
+          "a",
+          "b"
+        ],
+        "nominalWidth": 3800,
+        "estimatedClearWidth": 3800,
+        "hostCategory": "partition",
+        "hostWallId": "a|b",
+        "exterior": false,
+        "ambiguous": false
+      }
+    ],
+    "rooms": [
+      {
+        "id": "a",
+        "depthFromEntrance": 1,
+        "reachable": true,
+        "bottleneckClearWidth": 940
+      },
+      {
+        "id": "b",
+        "depthFromEntrance": 2,
+        "reachable": true,
+        "bottleneckClearWidth": 940
+      }
+    ]
+  },
+  "circulation": {
+    "entranceId": "door_1",
+    "cellSizeMm": 100,
+    "bodyRadiusMm": 300,
+    "rooms": [
+      {
+        "roomId": "a",
+        "walkDistanceMm": 1800,
+        "bottleneckClearWidthMm": 940,
+        "detourRatio": 1
+      },
+      {
+        "roomId": "b",
+        "walkDistanceMm": 5200,
+        "bottleneckClearWidthMm": 940,
+        "detourRatio": 1.4
+      }
+    ],
+    "routes": []
+  },
+  "totals": {
+    "rooms": 2,
+    "doors": 1,
+    "windows": 2,
+    "floor_area_m2": 24,
+    "gross_internal_area_m2": 22.04,
+    "gross_internal_area_all_levels_m2": 22.04,
+    "net_floor_area_m2": 21.66
+  },
+  "input_graph": {
+    "a": [
+      "b"
+    ],
+    "b": [
+      "a"
+    ]
+  },
+  "freedom": {
+    "rooms": {
+      "total": 2,
+      "absolute": 2,
+      "relational": 0,
+      "strip": 0
+    },
+    "openings": {
+      "total": 4,
+      "attached": 0,
+      "absolute": 1,
+      "relational": 3
+    },
+    "furniture": {
+      "total": 1,
+      "anchored": 1,
+      "againstWall": 0,
+      "absolute": 0
+    },
+    "elements": [
+      {
+        "id": "a",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "b",
+        "kind": "room",
+        "placement": "absolute"
+      },
+      {
+        "id": "door_1",
+        "kind": "door",
+        "placement": "relational"
+      },
+      {
+        "id": "window_1",
+        "kind": "window",
+        "placement": "relational"
+      },
+      {
+        "id": "window_2",
+        "kind": "window",
+        "placement": "relational"
+      },
+      {
+        "id": "a|b:open",
+        "kind": "opening",
+        "placement": "absolute"
+      },
+      {
+        "id": "bed_1",
+        "kind": "furniture",
+        "placement": "anchored"
+      }
+    ],
+    "walls": {
+      "total": 2,
+      "derived": 2,
+      "absolute": 0
+    }
+  },
+  "diagnostics": []
+}

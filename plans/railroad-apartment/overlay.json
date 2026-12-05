@@ -1,40 +1,26 @@
 {
   "highlights": [
     {
-      "rect": [2300, 0, 1100, 18000],
+      "rect": [2000, 7600, 1400, 2400],
       "n": 1,
-      "label": "a third of the rent walks you to the far end",
+      "label": "the airshaft: three windows",
       "side": "right",
-      "color": "#c1121f"
+      "color": "#8052ff"
     },
     {
-      "rect": [0, 11200, 2300, 1700],
+      "rect": [3250, 5650, 300, 900],
       "n": 2,
-      "label": "the asterisk is doing the work",
-      "side": "left",
-      "color": "#c1121f"
-    },
-    {
-      "rect": [0, 4600, 2300, 2800],
-      "n": 3,
-      "label": "no window, and no facade to put one in",
-      "side": "left",
-      "color": "#c1121f"
-    },
-    {
-      "rect": [0, 12900, 2300, 2100],
-      "n": 4,
-      "label": "the only way in is through Bedroom 2*",
-      "side": "left",
-      "color": "#c1121f"
-    },
-    {
-      "rect": [2350, 17450, 900, 400],
-      "n": 5,
-      "label": "the only place a bicycle fits",
+      "label": "the door from the stair hall",
       "side": "right",
-      "color": "#c1121f"
+      "color": "#8052ff"
+    },
+    {
+      "rect": [2200, 11200, 1200, 3300],
+      "n": 3,
+      "label": "bath and bedroom off a hall",
+      "side": "right",
+      "color": "#8052ff"
     }
   ],
-  "note": "A fictional composite of a familiar genre — not a real listing and not a real address. Every dimension is drawn honestly; the joke is the lint output. W_BATH_VIA_BEDROOM: \"Bathroom 'Bath' is reachable only through a bedroom.\" W_PATH_TOO_NARROW: \"The walk from the entrance to 'Bedroom 1' squeezes to 640 mm (60 mm below the 700 mm minimum).\" Eighteen warnings, eleven codes, and 19.8 of the unit's 61.2 m² is corridor."
+  "note": "An original drawing of a familiar type, not a real listing or address. Only the street and rear walls can hold glass, so 1: an airshaft cut into the east side lights the kitchen, the study and the hall. 2: the door from the stair hall opens into the kitchen, mid-flat. 3: the bath and the bedroom open off a hall, so no route crosses a bedroom."
 }

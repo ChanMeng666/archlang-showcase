@@ -1,7 +1,6 @@
-plan"Home"{wall id=w exterior thickness 200{(4m,0)(0,0)(0,4m)(6m,4m)(6m,0)(4m,0)(4m,4m)}
-room at(0,0)size 4mx4m label"Living"
-room at(4m,0)size 2mx4m label"Bed"
-door on w at 10m width 1m
-door on w at 22m width 1m
-window on w at 16m width 1m
-furniture bed at(5m,100)size 900x2m}
+plan"Home"{room id=a at(0,0)size 4mx4m label"Living"
+room id=b at(4m,0)size 2mx4m label"Bed"
+walls from rooms exterior 200 partition 100{open between a and b}door on a.top at center width 1m
+window on a.left width 1m
+window on b.right width 1m
+furniture bed in b anchor top flush}

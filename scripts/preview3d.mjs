@@ -22,10 +22,7 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const AL = resolve(process.env.ARCHLANG_DIR ?? join(ROOT, "..", "archlang"));
 const MANIFEST = join(ROOT, "assets", "3d-manifest.json");
 const WITH_VIDEO = ["villa-rotonda"];
-const PLANS = [
-  "villa-rotonda", "west-wing", "railroad-apartment", "tweet-house",
-  "dust2", "skeld", "bag-end", "friends-apartments", "evergreen-terrace", "dunder-mifflin", "mccallister-house",
-];
+const PLANS = ["villa-rotonda", "railroad-apartment", "tweet-house"];
 // generator output name -> file in plans/<slug>/
 const RENAME = { "poster.webp": "plan-3d.poster.webp", "poster.png": "plan-3d.poster.png", "glb": "plan.glb", "replay.mp4": "plan-3d.replay.mp4" };
 

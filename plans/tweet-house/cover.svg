@@ -149,7 +149,7 @@ m-687 -344 c0 -33 -4 -60 -10 -60 -6 0 -10 27 -10 60 0 33 4 60 10 60 6 0 10
 <text x="96" y="445.76" font-family="Archivo" font-size="72" font-weight="700" fill="#1c2430" text-anchor="start">This tweet</text>
 <text x="96" y="540.8" font-family="Archivo" font-size="72" font-weight="700" fill="#1c2430" text-anchor="start">is a house.</text>
 <rect x="96" y="592" width="96" height="1.5" fill="#cfc9bb"/>
-<text x="96" y="660" font-family="Public Sans" font-size="26" font-weight="400" fill="#5b6470" text-anchor="start">2 rooms · 24.00 m² · 277 bytes · 1 warning</text>
+<text x="96" y="660" font-family="Public Sans" font-size="26" font-weight="400" fill="#5b6470" text-anchor="start">2 rooms · 24.00 m² · 280 bytes · lint-clean</text>
 <text x="96" y="771" font-family="Public Sans" font-size="26" font-weight="400" fill="#6b3ae0" text-anchor="start">archlang.uk/showcase</text>
 <rect x="872" y="101" width="636" height="696" rx="26" fill="#ffffff" filter="url(#cardShadow)"/>
 <rect x="872" y="101" width="636" height="696" rx="26" fill="none" stroke="#cfc9bb" stroke-width="1" stroke-opacity="0.6"/>
@@ -161,95 +161,105 @@ m-687 -344 c0 -33 -4 -60 -10 -60 -6 0 -10 27 -10 60 0 33 4 60 10 60 6 0 10
 <polygon points="4000,0 6000,0 6000,4000 4000,4000" fill="#fbfaf7"/>
 </g>
 <g id="A-FURN" inkscape:groupmode="layer" inkscape:label="A-FURN">
-<path d="M 5013.5,100 L 5886.5,100 A 13.5 13.5 0 0 1 5900,113.5 L 5900,2086.5 A 13.5 13.5 0 0 1 5886.5,2100 L 5013.5,2100 A 13.5 13.5 0 0 1 5000,2086.5 L 5000,113.5 A 13.5 13.5 0 0 1 5013.5,100 Z" fill="#f4f2ee" stroke="#6c6864" stroke-width="9.92"/>
-<path d="M 5013.5,100 L 5886.5,100 A 13.5 13.5 0 0 1 5900,113.5 L 5900,190 L 5000,190 L 5000,113.5 A 13.5 13.5 0 0 1 5013.5,100 Z" fill="#f4f2ee" stroke="#6c6864" stroke-width="9.92"/>
-<path d="M 5288,250 L 5612,250 A 108 108 0 0 1 5720,358 L 5720,502 A 108 108 0 0 1 5612,610 L 5288,610 A 108 108 0 0 1 5180,502 L 5180,358 A 108 108 0 0 1 5288,250 Z" fill="#ffffff" stroke="#a8a29a" stroke-width="7.16"/>
-<polygon points="5027,700 5873,700 5873,1929 5729,2073 5027,2073" fill="#f4f2ee" stroke="#a8a29a" stroke-width="7.16"/>
-<polygon points="5027,700 5873,700 5873,900 5027,900" fill="#ffffff" stroke="#a8a29a" stroke-width="7.16"/>
-<polygon points="5873,1929 5729,2073 5729,1929" fill="#ffffff" stroke="#a8a29a" stroke-width="7.16"/>
+<path d="M 4272.5,100 L 5727.5,100 A 22.5 22.5 0 0 1 5750,122.5 L 5750,2077.5 A 22.5 22.5 0 0 1 5727.5,2100 L 4272.5,2100 A 22.5 22.5 0 0 1 4250,2077.5 L 4250,122.5 A 22.5 22.5 0 0 1 4272.5,100 Z" fill="#f4f2ee" stroke="#6c6864" stroke-width="9.92"/>
+<path d="M 4272.5,100 L 5727.5,100 A 22.5 22.5 0 0 1 5750,122.5 L 5750,190 L 4250,190 L 4250,122.5 A 22.5 22.5 0 0 1 4272.5,100 Z" fill="#f4f2ee" stroke="#6c6864" stroke-width="9.92"/>
+<path d="M 4438,250 L 4852,250 A 108 108 0 0 1 4960,358 L 4960,502 A 108 108 0 0 1 4852,610 L 4438,610 A 108 108 0 0 1 4330,502 L 4330,358 A 108 108 0 0 1 4438,250 Z" fill="#ffffff" stroke="#a8a29a" stroke-width="7.16"/>
+<path d="M 5148,250 L 5562,250 A 108 108 0 0 1 5670,358 L 5670,502 A 108 108 0 0 1 5562,610 L 5148,610 A 108 108 0 0 1 5040,502 L 5040,358 A 108 108 0 0 1 5148,250 Z" fill="#ffffff" stroke="#a8a29a" stroke-width="7.16"/>
+<polygon points="4295,700 5705,700 5705,1815 5465,2055 4295,2055" fill="#f4f2ee" stroke="#a8a29a" stroke-width="7.16"/>
+<polygon points="4295,700 5705,700 5705,900 4295,900" fill="#ffffff" stroke="#a8a29a" stroke-width="7.16"/>
+<polygon points="5705,1815 5465,2055 5465,1815" fill="#ffffff" stroke="#a8a29a" stroke-width="7.16"/>
 </g>
 <g id="A-WALL" inkscape:groupmode="layer" inkscape:label="A-WALL">
-<path d="M -100,-100 L 6100,-100 L 6100,1500 L 5900,1500 L 5900,100 L 4100,100 L 4100,1500 L 3900,1500 L 3900,100 L 100,100 L 100,3900 L 1500,3900 L 1500,4100 L -100,4100 Z M 2500,3900 L 3900,3900 L 3900,2500 L 4100,2500 L 4100,3900 L 5900,3900 L 5900,2500 L 6100,2500 L 6100,4100 L 2500,4100 Z" fill="url(#poche)" fill-rule="nonzero"/>
-<path d="M -100,-100 L 6100,-100 L 6100,1500 L 5900,1500 L 5900,100 L 4100,100 L 4100,1500 L 3900,1500 L 3900,100 L 100,100 L 100,3900 L 1500,3900 L 1500,4100 L -100,4100 Z M 2500,3900 L 3900,3900 L 3900,2500 L 4100,2500 L 4100,3900 L 5900,3900 L 5900,2500 L 6100,2500 L 6100,4100 L 2500,4100 Z" fill="none" stroke="#1b1b1b" stroke-width="17.36" stroke-linejoin="miter" stroke-miterlimit="4"/>
+<path d="M -100,-100 L 1500,-100 L 1500,100 L 100,100 L 100,1500 L -100,1500 Z M -100,2500 L 100,2500 L 100,3900 L 5900,3900 L 5900,2500 L 6100,2500 L 6100,4100 L -100,4100 Z M 2500,-100 L 6100,-100 L 6100,1500 L 5900,1500 L 5900,100 L 2500,100 Z" fill="url(#poche)" fill-rule="nonzero"/>
+<path d="M -100,-100 L 1500,-100 L 1500,100 L 100,100 L 100,1500 L -100,1500 Z M -100,2500 L 100,2500 L 100,3900 L 5900,3900 L 5900,2500 L 6100,2500 L 6100,4100 L -100,4100 Z M 2500,-100 L 6100,-100 L 6100,1500 L 5900,1500 L 5900,100 L 2500,100 Z" fill="none" stroke="#1b1b1b" stroke-width="17.36" stroke-linejoin="miter" stroke-miterlimit="4"/>
 </g>
 <g id="A-DOOR" inkscape:groupmode="layer" inkscape:label="A-DOOR">
-<polygon points="1500,4100 2500,4100 2500,3900 1500,3900" fill="none"/>
-<polygon points="1500,4000 1500,5000 1540,4999.2 1540,4000" fill="#ffffff" stroke="#555555" stroke-width="12.9"/>
-<path d="M 1500,5000 A 1000 1000 0 0 0 2500,4000" fill="none" stroke="#555555" stroke-width="7.16"/>
-<polygon points="3900,1500 3900,2500 4100,2500 4100,1500" fill="none"/>
-<polygon points="4000,1500 3000,1500 3000.8,1540 4000,1540" fill="#ffffff" stroke="#555555" stroke-width="12.9"/>
-<path d="M 3000,1500 A 1000 1000 0 0 0 4000,2500" fill="none" stroke="#555555" stroke-width="7.16"/>
+<polygon points="1500,100 2500,100 2500,-100 1500,-100" fill="none"/>
+<polygon points="1500,0 1500,1000 1540,999.2 1540,0" fill="#ffffff" stroke="#555555" stroke-width="12.9"/>
+<path d="M 1500,1000 A 1000 1000 0 0 0 2500,0" fill="none" stroke="#555555" stroke-width="7.16"/>
+<polygon points="3950,100 3950,3900 4050,3900 4050,100" fill="none"/>
 </g>
 <g id="A-GLAZ" inkscape:groupmode="layer" inkscape:label="A-GLAZ">
-<polygon points="6117.36,2500 6117.36,1500 5882.64,1500 5882.64,2500" fill="#ffffff"/>
-<line x1="6100" y1="2500" x2="6100" y2="1500" stroke="#1b1b1b" stroke-width="9.92"/>
-<line x1="5900" y1="2500" x2="5900" y2="1500" stroke="#1b1b1b" stroke-width="9.92"/>
-<line x1="6025" y1="2500" x2="6025" y2="1500" stroke="#3a6ea5" stroke-width="9.92"/>
-<line x1="5975" y1="2500" x2="5975" y2="1500" stroke="#3a6ea5" stroke-width="9.92"/>
-<polygon points="6100,2540 6140,2540 6140,1460 6100,1460" fill="none" stroke="#1b1b1b" stroke-width="9.92"/>
+<polygon points="117.36,2500 117.36,1500 -117.36,1500 -117.36,2500" fill="#ffffff"/>
+<line x1="100" y1="2500" x2="100" y2="1500" stroke="#1b1b1b" stroke-width="9.92"/>
+<line x1="-100" y1="2500" x2="-100" y2="1500" stroke="#1b1b1b" stroke-width="9.92"/>
+<line x1="25" y1="2500" x2="25" y2="1500" stroke="#3a6ea5" stroke-width="9.92"/>
+<line x1="-25" y1="2500" x2="-25" y2="1500" stroke="#3a6ea5" stroke-width="9.92"/>
+<polygon points="-100,2540 -140,2540 -140,1460 -100,1460" fill="none" stroke="#1b1b1b" stroke-width="9.92"/>
+<polygon points="5882.64,1500 5882.64,2500 6117.36,2500 6117.36,1500" fill="#ffffff"/>
+<line x1="5900" y1="1500" x2="5900" y2="2500" stroke="#1b1b1b" stroke-width="9.92"/>
+<line x1="6100" y1="1500" x2="6100" y2="2500" stroke="#1b1b1b" stroke-width="9.92"/>
+<line x1="5975" y1="1500" x2="5975" y2="2500" stroke="#3a6ea5" stroke-width="9.92"/>
+<line x1="6025" y1="1500" x2="6025" y2="2500" stroke="#3a6ea5" stroke-width="9.92"/>
+<polygon points="6100,1460 6140,1460 6140,2540 6100,2540" fill="none" stroke="#1b1b1b" stroke-width="9.92"/>
 </g>
 <g id="A-ANNO-TEXT" inkscape:groupmode="layer" inkscape:label="A-ANNO-TEXT">
 <text x="2000" y="1962.8" font-size="186" fill="#222222" text-anchor="middle" dominant-baseline="central" font-weight="600">Living</text>
 <text x="2000" y="2167.4" font-size="136.4" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">16.0 m²</text>
-<text x="4700" y="1962.8" font-size="186" fill="#222222" text-anchor="middle" dominant-baseline="central" font-weight="600">Bed</text>
-<text x="4700" y="2167.4" font-size="136.4" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">8.0 m²</text>
+<text x="5000" y="2562.8" font-size="186" fill="#222222" text-anchor="middle" dominant-baseline="central" font-weight="600">Bed</text>
+<text x="5000" y="2767.4" font-size="136.4" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">8.0 m²</text>
 </g>
 <g><polygon points="5821,-958.7 5681.5,-512.3 5821,-609.95 5960.5,-512.3" fill="#333333" transform="rotate(0 5821 -679.7)"/><text x="5821" y="-1087.66" font-size="161.2" fill="#333333" text-anchor="middle" dominant-baseline="central">N</text></g>
 <g><rect x="-100" y="4410" width="500" height="86.8" fill="#333333"/><rect x="400" y="4410" width="500" height="86.8" fill="none" stroke="#333333" stroke-width="9.92"/><text x="-100" y="4620.8" font-size="124" fill="#333333" text-anchor="start" dominant-baseline="central">0</text><text x="900" y="4620.8" font-size="124" fill="#333333" text-anchor="middle" dominant-baseline="central">1 m</text></g>
 </svg>
-<rect x="1122" y="598.5" width="360" height="172.5" rx="14" fill="#171b23" filter="url(#chipShadow)"/>
-<text x="1140" y="628.2" font-family="IBM Plex Mono" font-size="15" font-weight="600" fill="#f0a45f" text-anchor="start">room</text>
-<text x="1185" y="628.2" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">at</text>
-<text x="1203" y="628.2" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">(</text>
-<text x="1212" y="628.2" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">0</text>
-<text x="1221" y="628.2" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">,</text>
-<text x="1230" y="628.2" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">0</text>
-<text x="1239" y="628.2" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">)</text>
-<text x="1248" y="628.2" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">size</text>
-<text x="1293" y="628.2" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">4mx4m</text>
-<text x="1347" y="628.2" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">label</text>
-<text x="1392" y="628.2" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#e2b95e" text-anchor="start">&quot;Living&quot;</text>
-<text x="1140" y="652.5" font-family="IBM Plex Mono" font-size="15" font-weight="600" fill="#f0a45f" text-anchor="start">room</text>
-<text x="1185" y="652.5" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">at</text>
-<text x="1203" y="652.5" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">(</text>
-<text x="1212" y="652.5" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">4m</text>
-<text x="1230" y="652.5" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">,</text>
-<text x="1239" y="652.5" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">0</text>
-<text x="1248" y="652.5" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">)</text>
-<text x="1257" y="652.5" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">size</text>
-<text x="1302" y="652.5" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">2mx4m</text>
-<text x="1356" y="652.5" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">label</text>
-<text x="1401" y="652.5" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#e2b95e" text-anchor="start">&quot;Bed&quot;</text>
-<text x="1140" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="600" fill="#f0a45f" text-anchor="start">door</text>
-<text x="1185" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">on</text>
-<text x="1212" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">w</text>
-<text x="1230" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">at</text>
-<text x="1257" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">10m</text>
-<text x="1293" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">width</text>
-<text x="1347" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">1m</text>
-<text x="1140" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="600" fill="#f0a45f" text-anchor="start">door</text>
-<text x="1185" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">on</text>
-<text x="1212" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">w</text>
-<text x="1230" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">at</text>
-<text x="1257" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">22m</text>
-<text x="1293" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">width</text>
-<text x="1347" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">1m</text>
-<text x="1140" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="600" fill="#f0a45f" text-anchor="start">window</text>
-<text x="1203" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">on</text>
-<text x="1230" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">w</text>
-<text x="1248" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">at</text>
-<text x="1275" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">16m</text>
-<text x="1311" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">width</text>
-<text x="1365" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">1m</text>
-<text x="1140" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="600" fill="#f0a45f" text-anchor="start">furniture</text>
-<text x="1230" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">bed</text>
-<text x="1266" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">at</text>
-<text x="1284" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">(</text>
-<text x="1293" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">5m</text>
-<text x="1311" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">,</text>
-<text x="1320" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">100</text>
-<text x="1347" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">)</text>
-<text x="1356" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">size</text>
-<text x="1401" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">900x2m</text>
-<text x="1455" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">}</text>
+<rect x="924" y="598.5" width="558" height="172.5" rx="14" fill="#171b23" filter="url(#chipShadow)"/>
+<text x="942" y="628.2" font-family="IBM Plex Mono" font-size="15" font-weight="600" fill="#f0a45f" text-anchor="start">room</text>
+<text x="987" y="628.2" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">id</text>
+<text x="1005" y="628.2" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">=</text>
+<text x="1014" y="628.2" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">b</text>
+<text x="1032" y="628.2" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">at</text>
+<text x="1050" y="628.2" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">(</text>
+<text x="1059" y="628.2" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">4m</text>
+<text x="1077" y="628.2" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">,</text>
+<text x="1086" y="628.2" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">0</text>
+<text x="1095" y="628.2" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">)</text>
+<text x="1104" y="628.2" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">size</text>
+<text x="1149" y="628.2" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">2mx4m</text>
+<text x="1203" y="628.2" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">label</text>
+<text x="1248" y="628.2" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#e2b95e" text-anchor="start">&quot;Bed&quot;</text>
+<text x="942" y="652.5" font-family="IBM Plex Mono" font-size="15" font-weight="600" fill="#f0a45f" text-anchor="start">walls</text>
+<text x="996" y="652.5" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">from</text>
+<text x="1041" y="652.5" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#7fb0ff" text-anchor="start">rooms</text>
+<text x="1095" y="652.5" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">exterior</text>
+<text x="1176" y="652.5" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">200</text>
+<text x="1212" y="652.5" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">partition</text>
+<text x="1302" y="652.5" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">100</text>
+<text x="1329" y="652.5" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">{</text>
+<text x="1338" y="652.5" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">open</text>
+<text x="1383" y="652.5" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">between</text>
+<text x="1455" y="652.5" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">a</text>
+<text x="960" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">and</text>
+<text x="996" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">b</text>
+<text x="1005" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">}</text>
+<text x="1014" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="600" fill="#f0a45f" text-anchor="start">door</text>
+<text x="1059" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">on</text>
+<text x="1086" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">a</text>
+<text x="1095" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">.</text>
+<text x="1104" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#7fb0ff" text-anchor="start">top</text>
+<text x="1140" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">at</text>
+<text x="1167" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#7fb0ff" text-anchor="start">center</text>
+<text x="1230" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">width</text>
+<text x="1284" y="676.8" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">1m</text>
+<text x="942" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="600" fill="#f0a45f" text-anchor="start">window</text>
+<text x="1005" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">on</text>
+<text x="1032" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">a</text>
+<text x="1041" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">.</text>
+<text x="1050" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#7fb0ff" text-anchor="start">left</text>
+<text x="1095" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">width</text>
+<text x="1149" y="701.1" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">1m</text>
+<text x="942" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="600" fill="#f0a45f" text-anchor="start">window</text>
+<text x="1005" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">on</text>
+<text x="1032" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">b</text>
+<text x="1041" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">.</text>
+<text x="1050" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#7fb0ff" text-anchor="start">right</text>
+<text x="1104" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">width</text>
+<text x="1158" y="725.4" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#5fcbd8" text-anchor="start">1m</text>
+<text x="942" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="600" fill="#f0a45f" text-anchor="start">furniture</text>
+<text x="1032" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">bed</text>
+<text x="1068" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#7fb0ff" text-anchor="start">in</text>
+<text x="1095" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#dfe3ea" text-anchor="start">b</text>
+<text x="1113" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">anchor</text>
+<text x="1176" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#7fb0ff" text-anchor="start">top</text>
+<text x="1212" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#72cf90" text-anchor="start">flush</text>
+<text x="1257" y="749.7" font-family="IBM Plex Mono" font-size="15" font-weight="400" fill="#aab2be" text-anchor="start">}</text>
 </svg>
