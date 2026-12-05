@@ -892,9 +892,9 @@
 <rect x="-13894.92" y="37456.93" width="48926.85" height="8764.9" fill="#ffffff"/>
 <rect x="-13307.8" y="38211.8" width="47752.61" height="7255.15" rx="293.56" fill="#ffffff" stroke="#8052ff" stroke-width="114.16"/>
 <text x="-12720.68" y="39407.01" font-size="671" fill="#1b1b1f" dominant-baseline="central">Drawn after Palladio's plate in I quattro libri dell'architettura, Book II. 1: the sala is a</text>
-<text x="-12720.68" y="40623.19" font-size="671" fill="#1b1b1f" dominant-baseline="central">`room circle`, 30 Vicentine feet across inside, its area exact. 2: the corner is a component</text>
-<text x="-12720.68" y="41839.37" font-size="671" fill="#1b1b1f" dominant-baseline="central">placed four times, by `mirror x`, `mirror y` and `rotate 180`, because the villa is symmetric</text>
-<text x="-12720.68" y="43055.55" font-size="671" fill="#1b1b1f" dominant-baseline="central">about both axes. 3: every room size is the plate's own number, at 357 mm to the foot. 4: the</text>
-<text x="-12720.68" y="44271.74" font-size="671" fill="#1b1b1f" dominant-baseline="central">four porticoes are one component turned four ways.</text>
+<text x="-12720.68" y="40623.19" font-size="671" fill="#1b1b1f" dominant-baseline="central">`room circle`, 30 Vicentine feet across inside, its area computed from the circle. 2: the corner</text>
+<text x="-12720.68" y="41839.37" font-size="671" fill="#1b1b1f" dominant-baseline="central">is a component placed four times, by `mirror x`, `mirror y` and `rotate 180`, because the villa</text>
+<text x="-12720.68" y="43055.55" font-size="671" fill="#1b1b1f" dominant-baseline="central">is symmetric about both axes. 3: every room size is the plate's own number, at 357 mm to the</text>
+<text x="-12720.68" y="44271.74" font-size="671" fill="#1b1b1f" dominant-baseline="central">foot. 4: the four porticoes are one component turned four ways.</text>
 </g>
 </svg>

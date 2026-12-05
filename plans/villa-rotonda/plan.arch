@@ -213,7 +213,7 @@ plan "Villa La Rotonda: Piano Nobile" {
     dim (CH[i], S + OUT)->(CH[i + 1], S + OUT) offset 1500
     dim (0 - OUT, CH[i])->(0 - OUT, CH[i + 1]) offset 1500
   }
-  # The sala, 30 feet across inside: measured on the diagonal, from wall face to wall face.
+  # The sala, 30 feet across inside: dimensioned on the diagonal, from wall face to wall face.
   let D45 = 15 * F * sqrt(2) / 2
   dim (C - D45, C + D45)->(C + D45, C - D45) offset 0
 
