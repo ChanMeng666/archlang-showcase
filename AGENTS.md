@@ -5,6 +5,8 @@ The language, its CLI and the 3D package live in the main repository,
 [ChanMeng666/archlang](https://github.com/ChanMeng666/archlang). This repository only holds plans and
 the scripts that render them.
 
+Entry files hold rules and pointers to indexes only; do not add current-state or 'for X read Y' paragraphs here — write state in its home (see the ecosystem topic-home table).
+
 ## Layout
 
 - `plans/<slug>/plan.arch` is the source. `README.md` (the story), `social.json` and `overlay.json`
