@@ -156,4 +156,6 @@ npm run doors:check   # fail if the block or the vendored copy drifted
 (default `../archlang`), `npm run doors` reads it directly and `doors:check` also compares the two.
 The workflow `.github/workflows/doors.yml` does this every day from ArchLang's `main` (and on demand from
 the Actions tab): it vendors the file, regenerates the block, runs `doors:check` and commits to `main`
-only when something changed. Nobody needs to refresh it by hand.
+only when something changed. A hand fix is needed only when that run fails (a doors.json shape
+`scripts/doors.mjs` does not know yet) or GitHub has disabled the schedule after 60 days without
+repository activity (re-enable it in the Actions tab).
