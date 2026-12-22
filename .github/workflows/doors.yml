@@ -1,0 +1,64 @@
+# Keep data/doors.json and the README "Try it" block in step with ArchLang's site-shared/doors.json.
+#
+# This repository owns its vendored copy (CONTRIBUTING.md § Keeping links and the front door fresh), so
+# the refresh runs here: daily and on demand, it fetches doors.json from ArchLang's main branch (a public
+# file, no token), vendors it, regenerates the README block with scripts/doors.mjs, checks the result
+# and commits it to main when anything changed. `main` here is unprotected and the commit is the
+# generator's output from a public source; nothing else is touched. GITHUB_TOKEN is enough: no other
+# workflow needs to run on this commit.
+
+name: Refresh doors
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: doors-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: ${{ github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # commit the refreshed copy to main
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+
+      - name: Fetch ArchLang's doors.json
+        run: |
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/doors.json" \
+            https://raw.githubusercontent.com/ChanMeng666/archlang/main/site-shared/doors.json
+          node -e 'JSON.parse(require("fs").readFileSync(process.argv[1], "utf8"))' "$RUNNER_TEMP/doors.json"
+
+      # ARCHLANG_DIR points at an absent folder so doors.mjs reads the vendored copy, never a sibling.
+      - name: Vendor it and regenerate the README block
+        env:
+          ARCHLANG_DIR: ${{ runner.temp }}/no-archlang-checkout
+        run: |
+          node scripts/doors.mjs --vendor "$RUNNER_TEMP/doors.json"
+          node scripts/doors.mjs
+          node scripts/doors.mjs --check
+
+      - name: Commit when it changed
+        run: |
+          if git diff --quiet -- data/doors.json README.md; then
+            echo "doors: already current"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/doors.json README.md
+          git commit -m "chore(doors): refresh data/doors.json from archlang main"
+          git push origin HEAD:main

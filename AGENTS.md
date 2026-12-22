@@ -40,6 +40,7 @@ Author a plan with the ArchLang loop (`compile`, `describe`, `validate --strict`
   reported but not fatal). With `CLOUD_SIBLINGS=archlang` it also clones and builds ArchLang at
   `$ARCHLANG_DIR` (default `../archlang`) and installs Playwright's Chromium and ffmpeg for
   `npm run preview3d`.
+- `data/doors.json` is refreshed daily by `.github/workflows/doors.yml` (CONTRIBUTING.md).
 - No secrets are needed. `out/` and `assets/fonts/` are regenerated, never only on one machine.
 
 ## Planned change: read before editing plans
