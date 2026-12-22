@@ -5,10 +5,10 @@
  *   node scripts/doors.mjs                    # rewrite the block between the markers
  *   node scripts/doors.mjs --check            # exit 1 if the README block or the vendored copy drifted
  *   node scripts/doors.mjs --vendor [path]    # refresh data/doors.json from a doors.json
- *                                             # (default ../archlang/site-shared/doors.json)
+ *                                             # (default $ARCHLANG_DIR/site-shared/doors.json)
  *
- * Source: `../archlang/site-shared/doors.json` when that checkout sits next to this repo, else the
- * vendored copy `data/doors.json`, so the repo builds standalone. Never retype a URL or command
+ * Source: `site-shared/doors.json` in the ArchLang checkout at $ARCHLANG_DIR (default `../archlang`)
+ * when it exists, else the vendored copy `data/doors.json`, so the repo builds standalone. Never retype a URL or command
  * here: every string in the block comes from the JSON.
  */
 import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -16,7 +16,7 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const SIBLING = resolve(ROOT, "..", "archlang", "site-shared", "doors.json");
+const SIBLING = resolve(process.env.ARCHLANG_DIR ?? join(ROOT, "..", "archlang"), "site-shared", "doors.json");
 const VENDORED = join(ROOT, "data", "doors.json");
 const README = join(ROOT, "README.md");
 export const START = "<!-- doors:start -->";
@@ -99,7 +99,7 @@ function main(args) {
       bad = true;
     }
     if (existsSync(SIBLING) && readFileSync(SIBLING, "utf8") !== readFileSync(VENDORED, "utf8")) {
-      console.error("doors: data/doors.json differs from ../archlang/site-shared/doors.json (run `npm run doors -- --vendor`)");
+      console.error("doors: data/doors.json differs from $ARCHLANG_DIR/site-shared/doors.json (run `npm run doors -- --vendor`)");
       bad = true;
     }
     if (bad) process.exit(1);

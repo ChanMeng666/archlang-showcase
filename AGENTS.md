@@ -32,6 +32,16 @@ Author a plan with the ArchLang loop (`compile`, `describe`, `validate --strict`
 `finish`) through `npx -y @chanmeng666/archlang <cmd>` or the ArchLang MCP server. The language is in
 `npx -y @chanmeng666/archlang spec`.
 
+## Cloud sessions
+
+- Attach this repository alone for plan, card, gallery, link and doors work; attach ChanMeng666/archlang
+  as well (or let setup clone it) to regenerate 3D previews or to compare doors with the live JSON.
+- Setup: `bash scripts/cloud-setup.sh` (npm ci, brand fonts, then the three `*:check` scripts,
+  reported but not fatal). With `CLOUD_SIBLINGS=archlang` it also clones and builds ArchLang at
+  `$ARCHLANG_DIR` (default `../archlang`) and installs Playwright's Chromium and ffmpeg for
+  `npm run preview3d`.
+- No secrets are needed. `out/` and `assets/fonts/` are regenerated, never only on one machine.
+
 ## Planned change: read before editing plans
 
 The main repository's showcase-redesign programme (card SR5, ruling SR-D4) redoes this repository. Its
