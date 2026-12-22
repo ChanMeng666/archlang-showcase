@@ -152,5 +152,5 @@ npm run doors:check   # fail if the block or the vendored copy drifted
 ```
 
 `data/doors.json` is a vendored copy of ArchLang's `site-shared/doors.json`; refresh it with
-`npm run doors -- --vendor <path to doors.json>`. When the ArchLang checkout sits next to this repo
-(`../archlang`), `npm run doors` reads it directly and `doors:check` also compares the two.
+`npm run doors -- --vendor <path to doors.json>`. When an ArchLang checkout exists at `$ARCHLANG_DIR`
+(default `../archlang`), `npm run doors` reads it directly and `doors:check` also compares the two.
