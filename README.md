@@ -3,7 +3,7 @@
 [<img src="plans/villa-rotonda/cover.png" alt="Villa La Rotonda, compiled from ArchLang source" width="100%">](plans/villa-rotonda/README.md)
 
 <!-- canonical:start -->
-**Floor plans as code. Your AI writes ArchLang; the compiler draws a precise, dimensioned plan and tells it what's wrong.**
+**ArchLang turns a short text file into a floor plan with exact sizes, and points out problems such as a room with no way in. Change one number and it redraws.**
 <!-- canonical:end -->
 
 Historic and original buildings, written as text and compiled, not drawn. Every drawing in this
